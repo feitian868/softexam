@@ -1,0 +1,37 @@
+question_id: "2024-03-case5-q1"
+source: "2024 年 3 月高项案例五第 1 问"
+stem: |
+  某公司决定启动一个新产品研发项目，但在立项阶段，领导直接口头指派了项目经理，
+  没有编制项目章程，也没有正式的可行性分析报告。项目启动会后，团队成员对项目目标、
+  预算范围、交付时间等关键信息各有各的理解，导致前两周几乎没有实质进展。
+stem_anchors:
+  - "立项阶段"
+  - "领导直接口头指派了项目经理"
+  - "没有编制项目章程"
+  - "没有正式的可行性分析报告"
+  - "对项目目标各有各的理解"
+points:
+  - point_id: "integration_project_charter"
+    error_type: "错ITTO"
+    core_terms: ["项目章程"]
+    logic_terms: ["没有编制", "未制定", "缺少", "未形成"]
+    synonym_accept: ["项目 charter", "正式立项文件"]
+    synonym_reject: []
+    context_anchors_required: 1
+    score: 5
+  - point_id: "integration_project_brief"
+    error_type: "错流程"
+    core_terms: ["可行性研究", "可行性分析"]
+    logic_terms: ["没有进行", "未开展", "缺少", "跳过"]
+    synonym_accept: ["立项报告", "商业论证", "business case"]
+    synonym_reject: []
+    context_anchors_required: 1
+    score: 4
+  - point_id: "integration_team_kickoff"
+    error_type: "错情景"
+    core_terms: ["启动大会", "开工会", "Kick-off"]
+    logic_terms: ["没有召开", "未组织", "缺少"]
+    synonym_accept: ["项目启动会"]
+    synonym_reject: []
+    context_anchors_required: 0
+    score: 3

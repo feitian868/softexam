@@ -1,0 +1,360 @@
+- question_id: "ch24-001"
+  chapter_id: "ch24"
+  section_id: "ch24-s1"
+  type: "single"
+  source: "chapter"
+  difficulty: 1
+  stem: "软件测试中，单元测试的测试对象通常是？"
+  options:
+    - "A. 整个系统"
+    - "B. 模块或函数级别的最小单元"
+    - "C. 用户界面"
+    - "D. 数据库服务器"
+  answer: "B"
+  explanation: "单元测试针对程序中最小可测试单元，如函数、类方法等，验证其正确性。"
+  knowledge_point: "测试分类"
+  exam_year: ""
+
+
+
+- question_id: "ch24-002"
+  chapter_id: "ch24"
+  section_id: "ch24-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 1
+  stem: "ITIL框架中，事件管理和问题管理的主要区别是？"
+  options:
+    - "A. 事件管理针对单个故障，问题管理查找故障根因"
+    - "B. 事件管理是长期活动，问题管理是短期"
+    - "C. 两者完全相同"
+    - "D. 事件管理只管硬件，问题管理只管软件"
+  answer: "A"
+  explanation: "事件管理快速恢复服务，问题管理深入分析根因防止同类事件再发生。"
+  knowledge_point: "ITIL框架"
+  exam_year: ""
+
+
+
+- question_id: "ch24-003"
+  chapter_id: "ch24"
+  section_id: "ch24-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 2
+  stem: "DevOps中的CI/CD分别指什么？"
+  options:
+    - "A. 持续集成和持续部署/交付"
+    - "B. 成本核算和客户服务"
+    - "C. 代码检查和文档编写"
+    - "D. 配置管理和变更管理"
+  answer: "A"
+  explanation: "CI=Continuous Integration持续集成，CD=Continuous Deployment/Delivery持续部署/交付。"
+  knowledge_point: "CI/CD"
+  exam_year: ""
+
+
+
+- question_id: "ch24-004"
+  chapter_id: "ch24"
+  section_id: "ch24-s1"
+  type: "single"
+  source: "chapter"
+  difficulty: 1
+  stem: "关于测试与运维的基本概念，以下说法正确的是？"
+  options:
+    - "A. 定义就是规范，不同组织完全一致"
+    - "B. 不同行业/标准可能有差异，核心内涵一致"
+    - "C. 只适用于政府项目"
+    - "D. 不需要结合实际"
+  answer: "B"
+  explanation: "测试与运维作为一个领域，不同行业、标准体系的定义可能有差异，但核心内涵是一致的。项目中应结合行业标准和组织实际理解。"
+  knowledge_point: "测试与运维 基础"
+  exam_year: ""
+
+
+
+- question_id: "ch24-005"
+  chapter_id: "ch24"
+  section_id: "ch24-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 1
+  stem: "以下不属于测试与运维领域实践范畴的是？"
+  options:
+    - "A. 规划与标准化"
+    - "B. 实施与运行"
+    - "C. 评估与改进"
+    - "D. 随机执行不做规划"
+  answer: "D"
+  explanation: "测试与运维领域的实践应遵循规划→实施→评估→改进的 PDCA 循环。随机执行不做规划不是规范的实践方式。"
+  knowledge_point: "测试与运维 基础"
+  exam_year: ""
+
+
+
+- question_id: "ch24-006"
+  chapter_id: "ch24"
+  section_id: "ch24-s3"
+  type: "single"
+  source: "real_exam"
+  difficulty: 2
+  stem: "在2024-05年高项考试中，关于测试与运维的考查，以下说法正确的是？"
+  options:
+    - "A. 只考理论不考应用"
+    - "B. 以结合场景的应用考查为主，兼顾理论"
+    - "C. 只考计算题"
+    - "D. 不考案例"
+  answer: "B"
+  explanation: "高项2024-05年起基于第 4 版教材机考，考查以场景化应用为主，理论与实践结合。"
+  knowledge_point: "测试与运维 真题"
+  exam_year: "2024-05"
+
+
+
+- question_id: "ch24-007"
+  chapter_id: "ch24"
+  section_id: "ch24-s3"
+  type: "single"
+  source: "real_exam"
+  difficulty: 2
+  stem: "某项目在测试与运维方面做得不到位，导致项目风险加大。最可能的原因是？"
+  options:
+    - "A. 完全没有相关实践"
+    - "B. 有实践但未系统化、未对齐战略"
+    - "C. 预算太少"
+    - "D. 团队太大"
+  answer: "B"
+  explanation: "测试与运维实践需要系统化、规范化、对齐组织战略。零散的、孤立的实践难以持续产生价值。"
+  knowledge_point: "测试与运维 真题"
+  exam_year: "2024-05"
+
+
+
+- question_id: "ch24-008"
+  chapter_id: "ch24"
+  section_id: "ch24-s3"
+  type: "single"
+  source: "real_exam"
+  difficulty: 2
+  stem: "以下关于测试与运维领域常见最佳实践的说法，正确的是？"
+  options:
+    - "A. 不需要文档"
+    - "B. 结合标准框架、文档化、持续改进"
+    - "C. 一次性做完不用更新"
+    - "D. 只靠工具不靠人"
+  answer: "B"
+  explanation: "测试与运维的最佳实践：结合标准框架（如 PMBOK/PRINCE2/等保）、过程文档化、定期评估改进。"
+  knowledge_point: "测试与运维 真题"
+  exam_year: "2024-05"
+
+
+
+- question_id: "ch24-009"
+  chapter_id: "ch24"
+  section_id: "ch24-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "软件测试的 V 模型，描述正确的是？"
+  options:
+    - "A. 左边是测试，右边是开发"
+    - "B. 左边开发阶段与右边测试阶段一一对应"
+    - "C. V 模型只用于单元测试"
+    - "D. 敏捷不适用 V 模型"
+  answer: "B"
+  explanation: "V 模型：左边开发阶段（需求→设计→编码）与右边测试阶段（验收→集成→单元）一一对应，强调测试提前介入。敏捷可以吸收其核心思想。"
+  knowledge_point: "测试与运维 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch24-010"
+  chapter_id: "ch24"
+  section_id: "ch24-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "以下关于自动化测试的说法，正确的是？"
+  options:
+    - "A. 自动化测试能完全替代人工测试"
+    - "B. 自动化适合回归测试和重复性高的场景"
+    - "C. 自动化不需要维护"
+    - "D. 自动化只能测接口"
+  answer: "B"
+  explanation: "自动化测试适合回归测试、重复性高的场景、持续集成流水线。需要定期维护更新测试脚本，不能完全替代探索性/体验性人工测试。"
+  knowledge_point: "测试与运维 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch24-011"
+  chapter_id: "ch24"
+  section_id: "ch24-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "DevOps 的核心实践不包括？"
+  options:
+    - "A. 持续集成/持续部署（CI/CD）"
+    - "B. 基础设施即代码（IaC）"
+    - "C. 快速交付、快速反馈"
+    - "D. 只靠人工运维"
+  answer: "D"
+  explanation: "DevOps 核心：CI/CD、IaC、监控告警、快速迭代、文化变革。目标是打破开发和运维的墙，实现自动化、快速交付和持续反馈。"
+  knowledge_point: "测试与运维 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch24-012"
+  chapter_id: "ch24"
+  section_id: "ch24-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "以下关于 SRE（站点可靠性工程）的说法，正确的是？"
+  options:
+    - "A. SRE 就是运维"
+    - "B. 用软件工程方法做运维，定义 SLO/SLA/SLI、错误预算"
+    - "C. 只负责开发"
+    - "D. 不需要写代码"
+  answer: "B"
+  explanation: "SRE（Site Reliability Engineering）：Google 提出，用软件工程方法解决运维问题，核心概念 SLI（指标）/SLO（目标）/SLA（承诺）/错误预算（Error Budget）。"
+  knowledge_point: "测试与运维 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch24-013"
+  chapter_id: "ch24"
+  section_id: "ch24-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "以下关于容器编排 Kubernetes 的说法，正确的是？"
+  options:
+    - "A. 只管理单机容器"
+    - "B. 分布式容器编排：调度、扩缩容、自愈、服务发现"
+    - "C. 只能用 Docker"
+    - "D. 不需要节点"
+  answer: "B"
+  explanation: "Kubernetes（K8s）：分布式容器编排平台，核心能力：调度、自动扩缩容、自愈、服务发现、配置管理、滚动升级。可运行多种容器运行时（Docker/containerd）。"
+  knowledge_point: "测试与运维 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch24-014"
+  chapter_id: "ch24"
+  section_id: "ch24-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "测试与运维领域常见的挑战或痛点不包括？"
+  options:
+    - "A. 需求不清、职责不明"
+    - "B. 技术选型失误"
+    - "C. 没有挑战"
+    - "D. 跨部门协同困难"
+  answer: "C"
+  explanation: "测试与运维实践必然面临挑战，包括需求、技术、组织、流程、资源等方面。"
+  knowledge_point: "测试与运维 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch24-015"
+  chapter_id: "ch24"
+  section_id: "ch24-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "测试与运维与相关领域的边界和关系，以下说法正确的是？"
+  options:
+    - "A. 与其他领域完全独立"
+    - "B. 与上下游领域紧密关联，需要协同"
+    - "C. 只竞争不合作"
+    - "D. 没有边界"
+  answer: "B"
+  explanation: "测试与运维是系统工程的一部分，与上下游领域紧密关联、需要协同配合。"
+  knowledge_point: "测试与运维 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch24-016"
+  chapter_id: "ch24"
+  section_id: "ch24-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "以下哪个是测试与运维领域的典型工具或方法？"
+  options:
+    - "A. 拍脑袋决策"
+    - "B. 业界公认的方法论、框架或标准"
+    - "C. 完全随机"
+    - "D. 只有一种工具"
+  answer: "B"
+  explanation: "测试与运维领域有成熟的方法论、框架和工具（如 PMBOK、ISO、敏捷框架等）。"
+  knowledge_point: "测试与运维 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch24-017"
+  chapter_id: "ch24"
+  section_id: "ch24-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "测试与运维领域的量化指标通常不包括？"
+  options:
+    - "A. 关键绩效指标（KPI）"
+    - "B. 过程度量"
+    - "C. 纯主观感觉"
+    - "D. 质量指标"
+  answer: "C"
+  explanation: "测试与运维应建立可量化的指标体系（进度/质量/成本/风险等），而非主观判断。"
+  knowledge_point: "测试与运维 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch24-018"
+  chapter_id: "ch24"
+  section_id: "ch24-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "以下关于测试与运维风险的说法，正确的是？"
+  options:
+    - "A. 不需要识别风险"
+    - "B. 主动识别、评估、应对、监控风险"
+    - "C. 风险只靠运气"
+    - "D. 风险不可管理"
+  answer: "B"
+  explanation: "测试与运维需要主动进行风险管理：识别→评估→应对→监控，形成闭环。"
+  knowledge_point: "测试与运维 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch24-019"
+  chapter_id: "ch24"
+  section_id: "ch24-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "测试与运维实践成功的关键因素不包括？"
+  options:
+    - "A. 领导支持和资源保障"
+    - "B. 合理的流程和方法论"
+    - "C. 完全没有规划"
+    - "D. 人才和能力"
+  answer: "C"
+  explanation: "测试与运维成功需要：战略对齐、领导支持、合理流程、人才保障、持续改进。"
+  knowledge_point: "测试与运维 综合"
+  exam_year: ""
+
+

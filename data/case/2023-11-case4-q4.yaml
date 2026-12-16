@@ -1,0 +1,38 @@
+question_id: "2023-11-case4-q4"
+source: "2023 年下半年高项案例四第 4 问"
+stem: |
+  某软件项目进入测试阶段后，测试人员发现了大量缺陷，严重缺陷就有二十多个。
+  项目经理陈某为了赶上原定的上线日期，决定缩减测试用例数量，只执行核心功能的冒烟测试，
+  同时要求开发人员"快速修复"而非规范地走缺陷处理流程。上线后不久，系统出现多次服务中断，
+  数据一致性也出现问题，用户投诉不断。
+stem_anchors:
+  - "发现了大量缺陷"
+  - "严重缺陷就有二十多个"
+  - "缩减测试用例数量"
+  - "只执行核心功能的冒烟测试"
+  - "要求开发人员快速修复"
+points:
+  - point_id: "quality_control_tool"
+    error_type: "错工具"
+    core_terms: ["控制图", "帕累托图", "因果图", "石川图"]
+    logic_terms: ["没有使用", "未采用", "缺少"]
+    synonym_accept: ["质量控制工具", "QC工具", "鱼骨图", "排列图"]
+    synonym_reject: []
+    context_anchors_required: 1
+    score: 5
+  - point_id: "quality_exit_criteria"
+    error_type: "错流程"
+    core_terms: ["质量门禁", "退出标准", "完成标准"]
+    logic_terms: ["没有设定", "未执行", "绕过", "跳过"]
+    synonym_accept: ["质量标准", "验收标准"]
+    synonym_reject: []
+    context_anchors_required: 1
+    score: 5
+  - point_id: "quality_assurance"
+    error_type: "错流程"
+    core_terms: ["质量保证", "QA"]
+    logic_terms: ["没有执行", "未开展", "缺少"]
+    synonym_accept: ["过程审计", "质量审计"]
+    synonym_reject: []
+    context_anchors_required: 0
+    score: 4

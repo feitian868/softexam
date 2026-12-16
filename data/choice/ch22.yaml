@@ -1,0 +1,360 @@
+- question_id: "ch22-001"
+  chapter_id: "ch22"
+  section_id: "ch22-s1"
+  type: "single"
+  source: "chapter"
+  difficulty: 1
+  stem: "数据库设计中，第二范式（2NF）要求满足什么？"
+  options:
+    - "A. 消除非主属性对主键的部分函数依赖"
+    - "B. 消除非主属性对主键的传递函数依赖"
+    - "C. 所有属性都是原子的"
+    - "D. 消除主属性对主键的部分依赖"
+  answer: "A"
+  explanation: "2NF在1NF基础上，要求非主属性完全依赖于主键，消除部分函数依赖。"
+  knowledge_point: "数据库设计范式"
+  exam_year: ""
+
+
+
+- question_id: "ch22-002"
+  chapter_id: "ch22"
+  section_id: "ch22-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 1
+  stem: "数据仓库ETL流程中，「L」代表什么？"
+  options:
+    - "A. Load（加载）"
+    - "B. Link（连接）"
+    - "C. Look（查询）"
+    - "D. List（列表）"
+  answer: "A"
+  explanation: "ETL即Extract（抽取）、Transform（转换）、Load（加载）。"
+  knowledge_point: "ETL流程"
+  exam_year: ""
+
+
+
+- question_id: "ch22-003"
+  chapter_id: "ch22"
+  section_id: "ch22-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 2
+  stem: "下列哪一项属于NoSQL数据库？"
+  options:
+    - "A. Oracle"
+    - "B. MySQL"
+    - "C. MongoDB"
+    - "D. PostgreSQL"
+  answer: "C"
+  explanation: "MongoDB是文档型NoSQL数据库，其余三者均为传统关系型数据库。"
+  knowledge_point: "NoSQL数据库"
+  exam_year: ""
+
+
+
+- question_id: "ch22-004"
+  chapter_id: "ch22"
+  section_id: "ch22-s1"
+  type: "single"
+  source: "chapter"
+  difficulty: 1
+  stem: "关于数据库与数据仓库的基本概念，以下说法正确的是？"
+  options:
+    - "A. 定义就是规范，不同组织完全一致"
+    - "B. 不同行业/标准可能有差异，核心内涵一致"
+    - "C. 只适用于政府项目"
+    - "D. 不需要结合实际"
+  answer: "B"
+  explanation: "数据库与数据仓库作为一个领域，不同行业、标准体系的定义可能有差异，但核心内涵是一致的。项目中应结合行业标准和组织实际理解。"
+  knowledge_point: "数据库与数据仓库 基础"
+  exam_year: ""
+
+
+
+- question_id: "ch22-005"
+  chapter_id: "ch22"
+  section_id: "ch22-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 1
+  stem: "以下不属于数据库与数据仓库领域实践范畴的是？"
+  options:
+    - "A. 规划与标准化"
+    - "B. 实施与运行"
+    - "C. 评估与改进"
+    - "D. 随机执行不做规划"
+  answer: "D"
+  explanation: "数据库与数据仓库领域的实践应遵循规划→实施→评估→改进的 PDCA 循环。随机执行不做规划不是规范的实践方式。"
+  knowledge_point: "数据库与数据仓库 基础"
+  exam_year: ""
+
+
+
+- question_id: "ch22-006"
+  chapter_id: "ch22"
+  section_id: "ch22-s3"
+  type: "single"
+  source: "real_exam"
+  difficulty: 2
+  stem: "在2024-05年高项考试中，关于数据库与数据仓库的考查，以下说法正确的是？"
+  options:
+    - "A. 只考理论不考应用"
+    - "B. 以结合场景的应用考查为主，兼顾理论"
+    - "C. 只考计算题"
+    - "D. 不考案例"
+  answer: "B"
+  explanation: "高项2024-05年起基于第 4 版教材机考，考查以场景化应用为主，理论与实践结合。"
+  knowledge_point: "数据库与数据仓库 真题"
+  exam_year: "2024-05"
+
+
+
+- question_id: "ch22-007"
+  chapter_id: "ch22"
+  section_id: "ch22-s3"
+  type: "single"
+  source: "real_exam"
+  difficulty: 2
+  stem: "某项目在数据库与数据仓库方面做得不到位，导致项目风险加大。最可能的原因是？"
+  options:
+    - "A. 完全没有相关实践"
+    - "B. 有实践但未系统化、未对齐战略"
+    - "C. 预算太少"
+    - "D. 团队太大"
+  answer: "B"
+  explanation: "数据库与数据仓库实践需要系统化、规范化、对齐组织战略。零散的、孤立的实践难以持续产生价值。"
+  knowledge_point: "数据库与数据仓库 真题"
+  exam_year: "2024-05"
+
+
+
+- question_id: "ch22-008"
+  chapter_id: "ch22"
+  section_id: "ch22-s3"
+  type: "single"
+  source: "real_exam"
+  difficulty: 2
+  stem: "以下关于数据库与数据仓库领域常见最佳实践的说法，正确的是？"
+  options:
+    - "A. 不需要文档"
+    - "B. 结合标准框架、文档化、持续改进"
+    - "C. 一次性做完不用更新"
+    - "D. 只靠工具不靠人"
+  answer: "B"
+  explanation: "数据库与数据仓库的最佳实践：结合标准框架（如 PMBOK/PRINCE2/等保）、过程文档化、定期评估改进。"
+  knowledge_point: "数据库与数据仓库 真题"
+  exam_year: "2024-05"
+
+
+
+- question_id: "ch22-009"
+  chapter_id: "ch22"
+  section_id: "ch22-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "关系数据库范式化，第三范式（3NF）的要求是？"
+  options:
+    - "A. 属性不可分"
+    - "B. 消除非主属性对主键的部分函数依赖"
+    - "C. 消除非主属性对主键的传递函数依赖"
+    - "D. 消除主属性之间的依赖"
+  answer: "C"
+  explanation: "范式：1NF（属性不可分）→ 2NF（消除部分依赖）→ 3NF（消除传递依赖）。3NF 要求非主属性既不部分也不传递依赖于主键。"
+  knowledge_point: "数据库与数据仓库 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch22-010"
+  chapter_id: "ch22"
+  section_id: "ch22-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "数据仓库与操作型数据库的主要区别是？"
+  options:
+    - "A. 数据仓库更小"
+    - "B. 数据仓库面向分析决策（OLAP），数据库面向事务处理（OLTP）"
+    - "C. 两者数据结构相同"
+    - "D. 数据仓库只存实时数据"
+  answer: "B"
+  explanation: "数据库（OLTP）面向事务处理、实时、规范化；数据仓库（OLAP）面向分析决策、历史数据、星型/雪花模型。E/M/C（抽取/转换/加载）是数据仓库的核心流程。"
+  knowledge_point: "数据库与数据仓库 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch22-011"
+  chapter_id: "ch22"
+  section_id: "ch22-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "以下关于数据挖掘的说法，正确的是？"
+  options:
+    - "A. 只做数据统计"
+    - "B. 从大量数据中发现隐含的模式、关联、趋势"
+    - "C. 必须有人工标注"
+    - "D. 只能用 Python"
+  answer: "B"
+  explanation: "数据挖掘：从海量数据中用统计学/机器学习算法发现隐含模式（分类/聚类/关联规则/预测）。可无监督（聚类），可用多种工具实现。"
+  knowledge_point: "数据库与数据仓库 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch22-012"
+  chapter_id: "ch22"
+  section_id: "ch22-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "大数据存储方案，以下不属于的是？"
+  options:
+    - "A. HDFS"
+    - "B. HBase"
+    - "C. MySQL 单机"
+    - "D. MongoDB 分片集群"
+  answer: "C"
+  explanation: "大数据存储：HDFS（分布式文件系统）、HBase（列族数据库）、MongoDB 分片、Cassandra 等。单机 MySQL 不是分布式大数据存储。"
+  knowledge_point: "数据库与数据仓库 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch22-013"
+  chapter_id: "ch22"
+  section_id: "ch22-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "以下关于数据湖（Data Lake）的说法，正确的是？"
+  options:
+    - "A. 比数据仓库结构更严格"
+    - "B. 以原始格式存储海量数据，无需预先建模，灵活分析"
+    - "C. 只能存结构化数据"
+    - "D. 就是数据仓库"
+  answer: "B"
+  explanation: "数据湖（Data Lake）：以原始格式（结构化/半结构化/非结构化）存储数据，无需预先建模、低成本、高灵活性；与预先建模、结构化的数据仓库互补。"
+  knowledge_point: "数据库与数据仓库 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch22-014"
+  chapter_id: "ch22"
+  section_id: "ch22-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "数据库与数据仓库领域常见的挑战或痛点不包括？"
+  options:
+    - "A. 需求不清、职责不明"
+    - "B. 技术选型失误"
+    - "C. 没有挑战"
+    - "D. 跨部门协同困难"
+  answer: "C"
+  explanation: "数据库与数据仓库实践必然面临挑战，包括需求、技术、组织、流程、资源等方面。"
+  knowledge_point: "数据库与数据仓库 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch22-015"
+  chapter_id: "ch22"
+  section_id: "ch22-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "数据库与数据仓库与相关领域的边界和关系，以下说法正确的是？"
+  options:
+    - "A. 与其他领域完全独立"
+    - "B. 与上下游领域紧密关联，需要协同"
+    - "C. 只竞争不合作"
+    - "D. 没有边界"
+  answer: "B"
+  explanation: "数据库与数据仓库是系统工程的一部分，与上下游领域紧密关联、需要协同配合。"
+  knowledge_point: "数据库与数据仓库 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch22-016"
+  chapter_id: "ch22"
+  section_id: "ch22-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "以下哪个是数据库与数据仓库领域的典型工具或方法？"
+  options:
+    - "A. 拍脑袋决策"
+    - "B. 业界公认的方法论、框架或标准"
+    - "C. 完全随机"
+    - "D. 只有一种工具"
+  answer: "B"
+  explanation: "数据库与数据仓库领域有成熟的方法论、框架和工具（如 PMBOK、ISO、敏捷框架等）。"
+  knowledge_point: "数据库与数据仓库 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch22-017"
+  chapter_id: "ch22"
+  section_id: "ch22-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "数据库与数据仓库领域的量化指标通常不包括？"
+  options:
+    - "A. 关键绩效指标（KPI）"
+    - "B. 过程度量"
+    - "C. 纯主观感觉"
+    - "D. 质量指标"
+  answer: "C"
+  explanation: "数据库与数据仓库应建立可量化的指标体系（进度/质量/成本/风险等），而非主观判断。"
+  knowledge_point: "数据库与数据仓库 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch22-018"
+  chapter_id: "ch22"
+  section_id: "ch22-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "以下关于数据库与数据仓库风险的说法，正确的是？"
+  options:
+    - "A. 不需要识别风险"
+    - "B. 主动识别、评估、应对、监控风险"
+    - "C. 风险只靠运气"
+    - "D. 风险不可管理"
+  answer: "B"
+  explanation: "数据库与数据仓库需要主动进行风险管理：识别→评估→应对→监控，形成闭环。"
+  knowledge_point: "数据库与数据仓库 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch22-019"
+  chapter_id: "ch22"
+  section_id: "ch22-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "数据库与数据仓库实践成功的关键因素不包括？"
+  options:
+    - "A. 领导支持和资源保障"
+    - "B. 合理的流程和方法论"
+    - "C. 完全没有规划"
+    - "D. 人才和能力"
+  answer: "C"
+  explanation: "数据库与数据仓库成功需要：战略对齐、领导支持、合理流程、人才保障、持续改进。"
+  knowledge_point: "数据库与数据仓库 综合"
+  exam_year: ""
+
+

@@ -1,0 +1,47 @@
+question_id: "2021-11-case12-q12"
+source: "2021 年下半年高项案例十二第 1 问"
+stem: |
+  某银行核心系统改造项目，采用敏捷开发模式，每两周一个 Sprint。
+    产品负责人何某在 Sprint 进行到第 8 天时，突然把 10 个新需求塞进了当前 Sprint Backlog。
+    团队原本承诺的 15 个 Story Points 任务变成了 25 个，开发人员王工抱怨"根本做不完"。
+    何某却说"这是领导要求的，你们应该加班完成"。
+    Sprint 结束时，团队只完成了 18 个点，Scrum Master 李某提议延期，但何某说"必须按期交付"。
+stem_anchors:
+  - "突然塞进 10 个新需求到当前 Sprint"
+  - "承诺 15 个点变成 25 个"
+  - "让团队加班完成"
+  - "只完成 18 个点"
+  - "提议延期但必须按期交付"
+points:
+  - point_id: "agile_sprint_scope_change"
+    error_type: "错流程"
+    core_terms: ["Sprint 目标", "Sprint 范围变更"]
+    logic_terms: ["突然", "没有评估", "硬塞"]
+    synonym_accept: ["Sprint 目标", "范围冻结原则"]
+    synonym_reject: []
+    context_anchors_required: 1
+    score: 5
+  - point_id: "agile_velocity_ignore"
+    error_type: "错概念"
+    core_terms: ["团队速率", "Velocity"]
+    logic_terms: ["不考虑", "忽略"]
+    synonym_accept: ["团队速率", "Velocity"]
+    synonym_reject: []
+    context_anchors_required: 0
+    score: 4
+  - point_id: "agile_po_role_conflict"
+    error_type: "错角色"
+    core_terms: ["产品负责人职责", "PM 与 PO 职责"]
+    logic_terms: ["超越", "混用"]
+    synonym_accept: ["产品负责人职责", "边界"]
+    synonym_reject: []
+    context_anchors_required: 0
+    score: 4
+  - point_id: "agile_no_retrospective"
+    error_type: "错流程"
+    core_terms: ["迭代回顾", "复盘"]
+    logic_terms: ["没有", "跳过"]
+    synonym_accept: ["迭代回顾", "复盘"]
+    synonym_reject: []
+    context_anchors_required: 0
+    score: 3

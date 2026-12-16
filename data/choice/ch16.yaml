@@ -1,0 +1,379 @@
+- question_id: "ch16-001"
+  chapter_id: "ch16"
+  section_id: "ch16-s1"
+  type: "single"
+  source: "chapter"
+  difficulty: 1
+  stem: "当项目范围明确、合同金额较小时，最适合的合同类型是？"
+  options:
+    - "A. 固定总价合同"
+    - "B. 成本补偿合同"
+    - "C. 工料合同"
+    - "D. 百分比合同"
+  answer: "A"
+  explanation: "固定总价合同适用于范围清晰、风险可控的项目，买方成本固定。"
+  knowledge_point: "合同类型"
+  exam_year: ""
+
+
+
+- question_id: "ch16-002"
+  chapter_id: "ch16"
+  section_id: "ch16-s1"
+  type: "single"
+  source: "chapter"
+  difficulty: 2
+  stem: "下列哪种合同类型中，成本超支的风险主要由买方承担？"
+  options:
+    - "A. 固定总价合同"
+    - "B. 成本加固定费用合同"
+    - "C. 总价加激励费用合同"
+    - "D. 固定单价合同"
+  answer: "B"
+  explanation: "成本补偿类合同中，实际成本由买方承担，卖方仅获得约定费用。"
+  knowledge_point: "合同类型风险分配"
+  exam_year: ""
+
+
+
+- question_id: "ch16-003"
+  chapter_id: "ch16"
+  section_id: "ch16-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 1
+  stem: "采购合同收尾时，需要正式完成什么工作？"
+  options:
+    - "A. 更新工作分解结构"
+    - "B. 向卖方发出正式的合同完成通知"
+    - "C. 重新谈判价格"
+    - "D. 增加合同范围"
+  answer: "B"
+  explanation: "合同收尾需要正式确认卖方完成全部义务，发出合同完成通知。"
+  knowledge_point: "合同收尾"
+  exam_year: ""
+
+
+
+- question_id: "ch16-004"
+  chapter_id: "ch16"
+  section_id: "ch16-s1"
+  type: "single"
+  source: "real_exam"
+  difficulty: 2
+  stem: "某软件开发项目范围无法精确界定，需要供应商边做边调整需求，最适合的合同类型是？"
+  options:
+    - "A. 固定总价合同"
+    - "B. 固定单价合同"
+    - "C. 成本加奖励费合同"
+    - "D. 总价加经济价格调整合同"
+  answer: "C"
+  explanation: "成本补偿类合同适合范围不确定的情况，奖励费可以激励卖方控制成本。"
+  knowledge_point: "合同类型选择"
+  exam_year: "2024-05"
+
+
+
+- question_id: "ch16-005"
+  chapter_id: "ch16"
+  section_id: "ch16-s1"
+  type: "single"
+  source: "real_exam"
+  difficulty: 2
+  stem: "成本补偿合同（CPFF/CPPF）中，成本超支风险主要由谁承担？"
+  options:
+    - "A. 卖方"
+    - "B. 买方"
+    - "C. 双方各半"
+    - "D. 视合同条款而定"
+  answer: "B"
+  explanation: "成本补偿合同（Cost-Plus）：买方报销卖方的成本（实报实销），再加固定费或激励费。成本超支风险主要由买方承担。适合范围不清、技术风险高的项目。"
+  knowledge_point: "成本补偿合同（CPF..."
+  exam_year: "2024-05"
+
+
+
+- question_id: "ch16-006"
+  chapter_id: "ch16"
+  section_id: "ch16-s2"
+  type: "single"
+  source: "real_exam"
+  difficulty: 2
+  stem: "关于固定总价加激励费合同（FPIF），以下说法正确的是？"
+  options:
+    - "A. 价格绝对固定无调整"
+    - "B. 有成本分享机制，双方分担超支/节约"
+    - "C. 成本超支全由买方承担"
+    - "D. 没有价格上限"
+  answer: "B"
+  explanation: "FPIF：设定目标成本和目标利润，实际成本低于目标则节约部分按比例分给卖方（激励），高于目标则超支部分双方分担，且有价格上限（Ceiling Price）保护买方。"
+  knowledge_point: "关于固定总价加激励费..."
+  exam_year: "2024-05"
+
+
+
+- question_id: "ch16-007"
+  chapter_id: "ch16"
+  section_id: "ch16-s3"
+  type: "single"
+  source: "real_exam"
+  difficulty: 2
+  stem: "以下关于采购文件的描述，正确的是？"
+  options:
+    - "A. RFP（建议邀请书）用于技术简单项目"
+    - "B. IFB（投标邀请书）用于价格为主要选择标准的项目"
+    - "C. RFQ（报价邀请书）用于复杂技术项目"
+    - "D. SOW 只在采购完成后编写"
+  answer: "B"
+  explanation: "采购文件：IFB（价格为主，标准化项目）、RFP（技术方案为主，复杂项目）、RFQ（询价）。SOW（工作说明书）是规划采购时编写，作为采购文件的一部分发给潜在卖方。"
+  knowledge_point: "以下关于采购文件的描..."
+  exam_year: "2024-05"
+
+
+
+- question_id: "ch16-008"
+  chapter_id: "ch16"
+  section_id: "ch16-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "合同类型中，以下关于固定总价合同（FFP）的说法正确的是？"
+  options:
+    - "A. 成本超支风险由买方承担"
+    - "B. 范围明确时适用，成本超支风险由卖方承担"
+    - "C. 适合需求频繁变更的项目"
+    - "D. 通常包含成本激励条款"
+  answer: "B"
+  explanation: "固定总价合同（Firm Fixed Price）：价格固定，范围变更需走变更控制。买方成本风险小，卖方承担成本超支风险。适合需求明确、范围稳定的项目。"
+  knowledge_point: "合同类型中，以下关于..."
+  exam_year: ""
+
+
+
+- question_id: "ch16-009"
+  chapter_id: "ch16"
+  section_id: "ch16-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "自制或外购分析（Make-or-Buy Analysis）的输入不包括？"
+  options:
+    - "A. 项目范围"
+    - "B. 市场供应情况"
+    - "C. 项目团队能力"
+    - "D. 干系人数量"
+  answer: "D"
+  explanation: "自制或外购分析输入：项目范围、成本估算（自制vs外购）、市场供应、团队能力、时间约束、风险等。干系人数量不影响决策。"
+  knowledge_point: "自制或外购分析（Ma..."
+  exam_year: ""
+
+
+
+- question_id: "ch16-010"
+  chapter_id: "ch16"
+  section_id: "ch16-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "招投标过程中，以下关于投标人会议（Bidder Conference）的说法正确的是？"
+  options:
+    - "A. 只与中标候选人召开"
+    - "B. 在投标截止日期前召开，所有投标人参加，公开解答疑问"
+    - "C. 会后单独向投标人发送答疑"
+    - "D. 可以讨论其他投标人的报价"
+  answer: "B"
+  explanation: "投标人会议在投标截止日前、公开举行，所有潜在投标人参加，所有问题和答复公开，确保公平竞争。不得单独给某投标人特殊信息。"
+  knowledge_point: "招投标过程中，以下关..."
+  exam_year: ""
+
+
+
+- question_id: "ch16-011"
+  chapter_id: "ch16"
+  section_id: "ch16-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "合同变更控制的原则，以下描述不正确的是？"
+  options:
+    - "A. 所有变更必须书面记录"
+    - "B. 变更必须经合同双方授权代表同意"
+    - "C. 紧急情况下可以先执行变更后补流程"
+    - "D. 变更内容应同步更新相关基准"
+  answer: "C"
+  explanation: "合同变更控制的核心：书面化、双方书面同意、影响评估、同步更新基准。紧急变更也需要事先的口头授权+事后书面确认，不能\"先斩后奏\"。"
+  knowledge_point: "合同变更控制的原则，..."
+  exam_year: ""
+
+
+
+- question_id: "ch16-012"
+  chapter_id: "ch16"
+  section_id: "ch16-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "索赔管理的描述，下列哪项正确？"
+  options:
+    - "A. 索赔必须在合同结束后提出"
+    - "B. 索赔应书面记录、说明依据、在合同规定时限内提出"
+    - "C. 只有买方可以提出索赔"
+    - "D. 索赔不需要任何证据"
+  answer: "B"
+  explanation: "索赔（Claim）是合同一方向另一方请求补偿或调整的正式行为。要求：书面、依据合同条款、附证据、在合同规定时限内提出。双方都可提出。"
+  knowledge_point: "索赔管理的描述，下列..."
+  exam_year: ""
+
+
+
+- question_id: "ch16-013"
+  chapter_id: "ch16"
+  section_id: "ch16-s3"
+  type: "single"
+  source: "real_exam"
+  difficulty: 2
+  stem: "以下关于项目采购管理领域最佳实践的说法，正确的是？"
+  options:
+    - "A. 不需要文档化"
+    - "B. 结合标准、流程文档化、持续改进"
+    - "C. 一劳永逸"
+    - "D. 只靠工具"
+  answer: "B"
+  explanation: "项目采购管理最佳实践：结合标准框架、流程文档化、定期评估、持续改进。"
+  knowledge_point: "项目采购管理 真题"
+  exam_year: "2024-05"
+
+
+
+- question_id: "ch16-014"
+  chapter_id: "ch16"
+  section_id: "ch16-s3"
+  type: "single"
+  source: "real_exam"
+  difficulty: 2
+  stem: "项目采购管理在项目管理中通常属于哪个知识领域？"
+  options:
+    - "A. 不属于任何领域"
+    - "B. 属于 PMBOK 的相关知识领域"
+    - "C. 完全不属于项目管理"
+    - "D. 属于财务会计"
+  answer: "B"
+  explanation: "项目采购管理属于 PMBOK 第 4 版指南定义的相关知识领域，有系统的过程组和工具技术。"
+  knowledge_point: "项目采购管理 真题"
+  exam_year: "2024-05"
+
+
+
+- question_id: "ch16-015"
+  chapter_id: "ch16"
+  section_id: "ch16-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "项目采购管理领域常见的挑战或痛点不包括？"
+  options:
+    - "A. 需求不清、职责不明"
+    - "B. 技术选型失误"
+    - "C. 没有挑战"
+    - "D. 跨部门协同困难"
+  answer: "C"
+  explanation: "项目采购管理实践必然面临挑战，包括需求、技术、组织、流程、资源等方面。"
+  knowledge_point: "项目采购管理 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch16-016"
+  chapter_id: "ch16"
+  section_id: "ch16-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "项目采购管理与相关领域的边界和关系，以下说法正确的是？"
+  options:
+    - "A. 与其他领域完全独立"
+    - "B. 与上下游领域紧密关联，需要协同"
+    - "C. 只竞争不合作"
+    - "D. 没有边界"
+  answer: "B"
+  explanation: "项目采购管理是系统工程的一部分，与上下游领域紧密关联、需要协同配合。"
+  knowledge_point: "项目采购管理 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch16-017"
+  chapter_id: "ch16"
+  section_id: "ch16-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "以下哪个是项目采购管理领域的典型工具或方法？"
+  options:
+    - "A. 拍脑袋决策"
+    - "B. 业界公认的方法论、框架或标准"
+    - "C. 完全随机"
+    - "D. 只有一种工具"
+  answer: "B"
+  explanation: "项目采购管理领域有成熟的方法论、框架和工具（如 PMBOK、ISO、敏捷框架等）。"
+  knowledge_point: "项目采购管理 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch16-018"
+  chapter_id: "ch16"
+  section_id: "ch16-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "项目采购管理领域的量化指标通常不包括？"
+  options:
+    - "A. 关键绩效指标（KPI）"
+    - "B. 过程度量"
+    - "C. 纯主观感觉"
+    - "D. 质量指标"
+  answer: "C"
+  explanation: "项目采购管理应建立可量化的指标体系（进度/质量/成本/风险等），而非主观判断。"
+  knowledge_point: "项目采购管理 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch16-019"
+  chapter_id: "ch16"
+  section_id: "ch16-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "以下关于项目采购管理风险的说法，正确的是？"
+  options:
+    - "A. 不需要识别风险"
+    - "B. 主动识别、评估、应对、监控风险"
+    - "C. 风险只靠运气"
+    - "D. 风险不可管理"
+  answer: "B"
+  explanation: "项目采购管理需要主动进行风险管理：识别→评估→应对→监控，形成闭环。"
+  knowledge_point: "项目采购管理 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch16-020"
+  chapter_id: "ch16"
+  section_id: "ch16-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "项目采购管理实践成功的关键因素不包括？"
+  options:
+    - "A. 领导支持和资源保障"
+    - "B. 合理的流程和方法论"
+    - "C. 完全没有规划"
+    - "D. 人才和能力"
+  answer: "C"
+  explanation: "项目采购管理成功需要：战略对齐、领导支持、合理流程、人才保障、持续改进。"
+  knowledge_point: "项目采购管理 综合"
+  exam_year: ""
+
+

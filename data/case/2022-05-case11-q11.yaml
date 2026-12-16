@@ -1,0 +1,47 @@
+question_id: "2022-05-case11-q11"
+source: "2022 年上半年高项案例十一第 1 问"
+stem: |
+  某集团总部 OA 系统升级项目，涉及 5 个子公司、2 个研发中心的同步切换。
+    项目经理周某只在集团总部做了一次上线发布会，没有要求各子公司按计划开展切换演练和用户培训。
+    上线当天，子公司 A 的 VPN 连接异常导致无法访问新系统，子公司 B 的用户因不会操作新界面而集体停工。
+    集团总部应急响应中心只有周某一个人值班，根本忙不过来。
+stem_anchors:
+  - "只在集团总部做发布会"
+  - "没有要求子公司做切换演练"
+  - "没有做用户培训"
+  - "子公司 VPN 连接异常"
+  - "用户不会操作集体停工"
+  - "应急中心只有一个人值班"
+points:
+  - point_id: "ops_cutover_plan"
+    error_type: "错流程"
+    core_terms: ["切换计划", "迁移演练"]
+    logic_terms: ["没有", "缺少", "只做"]
+    synonym_accept: ["切换计划", "迁移演练"]
+    synonym_reject: []
+    context_anchors_required: 1
+    score: 5
+  - point_id: "training_missing"
+    error_type: "错流程"
+    core_terms: ["用户培训", "变更管理"]
+    logic_terms: ["没有", "缺少"]
+    synonym_accept: ["用户培训", "变更管理"]
+    synonym_reject: []
+    context_anchors_required: 0
+    score: 4
+  - point_id: "ops_responseless"
+    error_type: "错ITTO"
+    core_terms: ["应急预案", "应急响应团队"]
+    logic_terms: ["没有预案", "团队不足"]
+    synonym_accept: ["应急预案", "应急团队"]
+    synonym_reject: []
+    context_anchors_required: 1
+    score: 4
+  - point_id: "communication_local"
+    error_type: "错流程"
+    core_terms: ["沟通管理计划", "干系人同步"]
+    logic_terms: ["只在总部", "没有同步子公司"]
+    synonym_accept: ["沟通管理计划", "子公司同步"]
+    synonym_reject: []
+    context_anchors_required: 1
+    score: 3

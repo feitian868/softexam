@@ -1,0 +1,39 @@
+question_id: "2024-11-case7-q7"
+source: "2024 年下半年高项案例七第 1 问"
+stem: |
+  某市政务云项目采用公开招标方式，中标方为 A 公司。合同签订时，甲方要求加入一个关键功能模块，
+    A 公司口头同意但未写入合同条款。项目交付时，甲方以"合同隐含要求"为由，要求 A 公司免费实现该模块。
+    A 公司拒绝后，甲方发出律师函并暂停了全部项目款项支付。项目经理张某既拿不出书面证据，
+    也无法推动双方坐下来协商，项目陷入僵局。
+stem_anchors:
+  - "口头同意未写入合同"
+  - "合同隐含要求"
+  - "免费实现模块"
+  - "发出律师函"
+  - "暂停项目款项"
+  - "拿不出书面证据"
+points:
+  - point_id: "procurement_oral_change"
+    error_type: "错流程"
+    core_terms: ["合同变更", "书面变更协议"]
+    logic_terms: ["口头", "未写入", "没有书面"]
+    synonym_accept: ["书面变更", "合同变更协议", "补充合同"]
+    synonym_reject: []
+    context_anchors_required: 0
+    score: 5
+  - point_id: "procurement_claim"
+    error_type: "错流程"
+    core_terms: ["索赔", "争议解决"]
+    logic_terms: ["没有", "未启动", "未按"]
+    synonym_accept: ["索赔程序", "争议调解", "商务谈判"]
+    synonym_reject: []
+    context_anchors_required: 0
+    score: 4
+  - point_id: "stakeholder_communication"
+    error_type: "错流程"
+    core_terms: ["干系人沟通计划", "沟通管理"]
+    logic_terms: ["没有推动", "无法推动"]
+    synonym_accept: ["沟通管理计划", "正式沟通渠道"]
+    synonym_reject: []
+    context_anchors_required: 0
+    score: 4

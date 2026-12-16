@@ -1,0 +1,360 @@
+- question_id: "ch18-001"
+  chapter_id: "ch18"
+  section_id: "ch18-s1"
+  type: "single"
+  source: "chapter"
+  difficulty: 1
+  stem: "Scrum框架中，每个Sprint的典型时长是？"
+  options:
+    - "A. 1天"
+    - "B. 2-4周"
+    - "C. 3-6个月"
+    - "D. 1年"
+  answer: "B"
+  explanation: "Scrum中Sprint通常为2-4周的固定时长迭代周期。"
+  knowledge_point: "Scrum框架"
+  exam_year: ""
+
+
+
+- question_id: "ch18-002"
+  chapter_id: "ch18"
+  section_id: "ch18-s1"
+  type: "single"
+  source: "chapter"
+  difficulty: 1
+  stem: "Scrum中Product Backlog由谁负责排序和优先级管理？"
+  options:
+    - "A. Scrum Master"
+    - "B. 开发团队"
+    - "C. Product Owner"
+    - "D. 项目发起人"
+  answer: "C"
+  explanation: "Product Owner负责Product Backlog的排序、优先级确定和价值最大化。"
+  knowledge_point: "Scrum角色"
+  exam_year: ""
+
+
+
+- question_id: "ch18-003"
+  chapter_id: "ch18"
+  section_id: "ch18-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 2
+  stem: "与瀑布模型相比，敏捷方法的主要优势是？"
+  options:
+    - "A. 文档更少"
+    - "B. 更适合需求频繁变化的项目"
+    - "C. 成本更低"
+    - "D. 团队规模可以更大"
+  answer: "B"
+  explanation: "敏捷通过短迭代和持续反馈，更能适应需求变化，快速交付可用增量。"
+  knowledge_point: "传统与敏捷对比"
+  exam_year: ""
+
+
+
+- question_id: "ch18-004"
+  chapter_id: "ch18"
+  section_id: "ch18-s1"
+  type: "single"
+  source: "chapter"
+  difficulty: 1
+  stem: "关于项目管理方法论的基本概念，以下说法正确的是？"
+  options:
+    - "A. 定义就是规范，不同组织完全一致"
+    - "B. 不同行业/标准可能有差异，核心内涵一致"
+    - "C. 只适用于政府项目"
+    - "D. 不需要结合实际"
+  answer: "B"
+  explanation: "项目管理方法论作为一个领域，不同行业、标准体系的定义可能有差异，但核心内涵是一致的。项目中应结合行业标准和组织实际理解。"
+  knowledge_point: "项目管理方法论 基础"
+  exam_year: ""
+
+
+
+- question_id: "ch18-005"
+  chapter_id: "ch18"
+  section_id: "ch18-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 1
+  stem: "以下不属于项目管理方法论领域实践范畴的是？"
+  options:
+    - "A. 规划与标准化"
+    - "B. 实施与运行"
+    - "C. 评估与改进"
+    - "D. 随机执行不做规划"
+  answer: "D"
+  explanation: "项目管理方法论领域的实践应遵循规划→实施→评估→改进的 PDCA 循环。随机执行不做规划不是规范的实践方式。"
+  knowledge_point: "项目管理方法论 基础"
+  exam_year: ""
+
+
+
+- question_id: "ch18-006"
+  chapter_id: "ch18"
+  section_id: "ch18-s2"
+  type: "single"
+  source: "real_exam"
+  difficulty: 2
+  stem: "在2024-05年高项考试中，关于项目管理方法论的考查，以下说法正确的是？"
+  options:
+    - "A. 只考理论不考应用"
+    - "B. 以结合场景的应用考查为主，兼顾理论"
+    - "C. 只考计算题"
+    - "D. 不考案例"
+  answer: "B"
+  explanation: "高项2024-05年起基于第 4 版教材机考，考查以场景化应用为主，理论与实践结合。"
+  knowledge_point: "项目管理方法论 真题"
+  exam_year: "2024-05"
+
+
+
+- question_id: "ch18-007"
+  chapter_id: "ch18"
+  section_id: "ch18-s2"
+  type: "single"
+  source: "real_exam"
+  difficulty: 2
+  stem: "某项目在项目管理方法论方面做得不到位，导致项目风险加大。最可能的原因是？"
+  options:
+    - "A. 完全没有相关实践"
+    - "B. 有实践但未系统化、未对齐战略"
+    - "C. 预算太少"
+    - "D. 团队太大"
+  answer: "B"
+  explanation: "项目管理方法论实践需要系统化、规范化、对齐组织战略。零散的、孤立的实践难以持续产生价值。"
+  knowledge_point: "项目管理方法论 真题"
+  exam_year: "2024-05"
+
+
+
+- question_id: "ch18-008"
+  chapter_id: "ch18"
+  section_id: "ch18-s2"
+  type: "single"
+  source: "real_exam"
+  difficulty: 2
+  stem: "以下关于项目管理方法论领域常见最佳实践的说法，正确的是？"
+  options:
+    - "A. 不需要文档"
+    - "B. 结合标准框架、文档化、持续改进"
+    - "C. 一次性做完不用更新"
+    - "D. 只靠工具不靠人"
+  answer: "B"
+  explanation: "项目管理方法论的最佳实践：结合标准框架（如 PMBOK/PRINCE2/等保）、过程文档化、定期评估改进。"
+  knowledge_point: "项目管理方法论 真题"
+  exam_year: "2024-05"
+
+
+
+- question_id: "ch18-009"
+  chapter_id: "ch18"
+  section_id: "ch18-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "瀑布模型与敏捷开发的主要区别是？"
+  options:
+    - "A. 瀑布模型更灵活"
+    - "B. 瀑布模型顺序迭代少，敏捷按迭代增量交付"
+    - "C. 敏捷不写文档"
+    - "D. 两者完全相同"
+  answer: "B"
+  explanation: "瀑布模型顺序、文档驱动、一次性交付；敏捷（Scrum/XP）按迭代增量交付、拥抱变化、强调可运行软件。"
+  knowledge_point: "项目管理方法论 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch18-010"
+  chapter_id: "ch18"
+  section_id: "ch18-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "Scrum 框架中的角色不包括？"
+  options:
+    - "A. 产品负责人（Product Owner）"
+    - "B. 团队（Development Team）"
+    - "C. Scrum Master"
+    - "D. 项目经理"
+  answer: "D"
+  explanation: "Scrum 三角色：Product Owner、Scrum Master、Development Team，没有传统项目经理。"
+  knowledge_point: "项目管理方法论 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch18-011"
+  chapter_id: "ch18"
+  section_id: "ch18-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "PMBOK（PMBOK 指南）的核心内容是？"
+  options:
+    - "A. 敏捷开发技术"
+    - "B. 项目管理 10 个知识领域 + 5 个过程组"
+    - "C. 只有计算机相关项目"
+    - "D. 只有成本管理"
+  answer: "B"
+  explanation: "PMBOK 指南定义项目管理 5 个过程组（启动→规划→执行→监控→收尾）和 10 个知识领域（整合/范围/进度/成本/质量/资源/沟通/风险/采购/干系人）。"
+  knowledge_point: "项目管理方法论 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch18-012"
+  chapter_id: "ch18"
+  section_id: "ch18-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "PRINCE2 方法论的主要特点是？"
+  options:
+    - "A. 只适用于 IT 项目"
+    - "B. 基于产品、分阶段、强调商业论证和组织治理"
+    - "C. 完全代替 PMBOK"
+    - "D. 是敏捷方法"
+  answer: "B"
+  explanation: "PRINCE2（受控环境下的项目管理）：基于产品、分阶段管理、强调商业论证、明确角色和治理。与 PMBOK 互补而非替代。"
+  knowledge_point: "项目管理方法论 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch18-013"
+  chapter_id: "ch18"
+  section_id: "ch18-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "以下关于看板方法（Kanban）的说法，正确的是？"
+  options:
+    - "A. 看板是 Scrum 的别名"
+    - "B. 看板是可视化工作流、限制在制品、持续改进的管理方法"
+    - "C. 看板要求固定迭代周期"
+    - "D. 看板不适用软件开发"
+  answer: "B"
+  explanation: "看板（Kanban）核心：可视化工作流、限制在制品数量（WIP Limit）、管理流动、持续改进。与 Scrum 的固定迭代不同。"
+  knowledge_point: "项目管理方法论 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch18-014"
+  chapter_id: "ch18"
+  section_id: "ch18-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "项目管理方法论领域常见的挑战或痛点不包括？"
+  options:
+    - "A. 需求不清、职责不明"
+    - "B. 技术选型失误"
+    - "C. 没有挑战"
+    - "D. 跨部门协同困难"
+  answer: "C"
+  explanation: "项目管理方法论实践必然面临挑战，包括需求、技术、组织、流程、资源等方面。"
+  knowledge_point: "项目管理方法论 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch18-015"
+  chapter_id: "ch18"
+  section_id: "ch18-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "项目管理方法论与相关领域的边界和关系，以下说法正确的是？"
+  options:
+    - "A. 与其他领域完全独立"
+    - "B. 与上下游领域紧密关联，需要协同"
+    - "C. 只竞争不合作"
+    - "D. 没有边界"
+  answer: "B"
+  explanation: "项目管理方法论是系统工程的一部分，与上下游领域紧密关联、需要协同配合。"
+  knowledge_point: "项目管理方法论 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch18-016"
+  chapter_id: "ch18"
+  section_id: "ch18-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "以下哪个是项目管理方法论领域的典型工具或方法？"
+  options:
+    - "A. 拍脑袋决策"
+    - "B. 业界公认的方法论、框架或标准"
+    - "C. 完全随机"
+    - "D. 只有一种工具"
+  answer: "B"
+  explanation: "项目管理方法论领域有成熟的方法论、框架和工具（如 PMBOK、ISO、敏捷框架等）。"
+  knowledge_point: "项目管理方法论 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch18-017"
+  chapter_id: "ch18"
+  section_id: "ch18-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "项目管理方法论领域的量化指标通常不包括？"
+  options:
+    - "A. 关键绩效指标（KPI）"
+    - "B. 过程度量"
+    - "C. 纯主观感觉"
+    - "D. 质量指标"
+  answer: "C"
+  explanation: "项目管理方法论应建立可量化的指标体系（进度/质量/成本/风险等），而非主观判断。"
+  knowledge_point: "项目管理方法论 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch18-018"
+  chapter_id: "ch18"
+  section_id: "ch18-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "以下关于项目管理方法论风险的说法，正确的是？"
+  options:
+    - "A. 不需要识别风险"
+    - "B. 主动识别、评估、应对、监控风险"
+    - "C. 风险只靠运气"
+    - "D. 风险不可管理"
+  answer: "B"
+  explanation: "项目管理方法论需要主动进行风险管理：识别→评估→应对→监控，形成闭环。"
+  knowledge_point: "项目管理方法论 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch18-019"
+  chapter_id: "ch18"
+  section_id: "ch18-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "项目管理方法论实践成功的关键因素不包括？"
+  options:
+    - "A. 领导支持和资源保障"
+    - "B. 合理的流程和方法论"
+    - "C. 完全没有规划"
+    - "D. 人才和能力"
+  answer: "C"
+  explanation: "项目管理方法论成功需要：战略对齐、领导支持、合理流程、人才保障、持续改进。"
+  knowledge_point: "项目管理方法论 综合"
+  exam_year: ""
+
+

@@ -1,0 +1,398 @@
+- question_id: "ch05-001"
+  chapter_id: "ch05"
+  section_id: "ch05-s1"
+  type: "multiple"
+  source: "chapter"
+  difficulty: 2
+  stem: "云计算的基本特征包括以下哪些？"
+  options:
+    - "A. 按需自助服务"
+    - "B. 广泛网络访问"
+    - "C. 资源池化"
+    - "D. 静态配置"
+  answer: "ABC"
+  explanation: "云计算五大特征包括按需自助、广泛网络访问、资源池化、快速弹性和可度量服务。"
+  knowledge_point: "云计算特征"
+  exam_year: ""
+
+
+
+- question_id: "ch05-002"
+  chapter_id: "ch05"
+  section_id: "ch05-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 1
+  stem: "大数据的4V特征不包括下列哪一项？"
+  options:
+    - "A. Volume（海量）"
+    - "B. Velocity（高速）"
+    - "C. Veracity（真实）"
+    - "D. Vertical（垂直）"
+  answer: "D"
+  explanation: "大数据4V指Volume、Velocity、Variety、Value，不包括Vertical。"
+  knowledge_point: "大数据特征"
+  exam_year: ""
+
+
+
+- question_id: "ch05-003"
+  chapter_id: "ch05"
+  section_id: "ch05-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 1
+  stem: "物联网的三层架构中，负责感知和采集数据的是哪一层？"
+  options:
+    - "A. 应用层"
+    - "B. 网络层"
+    - "C. 感知层"
+    - "D. 平台层"
+  answer: "C"
+  explanation: "感知层由RFID、传感器等组成，负责物理世界数据的采集。"
+  knowledge_point: "物联网架构"
+  exam_year: ""
+
+
+
+- question_id: "ch05-004"
+  chapter_id: "ch05"
+  section_id: "ch05-s4"
+  type: "single"
+  source: "chapter"
+  difficulty: 2
+  stem: "人工智能中，机器学习与深度学习的关系是？"
+  options:
+    - "A. 两者完全独立"
+    - "B. 深度学习是机器学习的一个子集"
+    - "C. 机器学习是深度学习的一个子集"
+    - "D. 两者是同一概念"
+  answer: "B"
+  explanation: "深度学习是基于神经网络的机器学习方法，是机器学习的重要分支。"
+  knowledge_point: "AI基本概念"
+  exam_year: ""
+
+
+
+- question_id: "ch05-005"
+  chapter_id: "ch05"
+  section_id: "ch05-s5"
+  type: "single"
+  source: "chapter"
+  difficulty: 1
+  stem: "区块链技术的核心机制是什么？"
+  options:
+    - "A. 中心化存储"
+    - "B. 分布式账本与共识机制"
+    - "C. 单点验证"
+    - "D. 集中式加密"
+  answer: "B"
+  explanation: "区块链通过分布式账本和共识机制实现去中心化的可信记录。"
+  knowledge_point: "区块链原理"
+  exam_year: ""
+
+
+
+- question_id: "ch05-006"
+  chapter_id: "ch05"
+  section_id: "ch05-s1"
+  type: "single"
+  source: "chapter"
+  difficulty: 1
+  stem: "关于新一代信息技术的基本概念，以下说法正确的是？"
+  options:
+    - "A. 定义就是规范，不同组织完全一致"
+    - "B. 不同行业/标准可能有差异，核心内涵一致"
+    - "C. 只适用于政府项目"
+    - "D. 不需要结合实际"
+  answer: "B"
+  explanation: "新一代信息技术作为一个领域，不同行业、标准体系的定义可能有差异，但核心内涵是一致的。项目中应结合行业标准和组织实际理解。"
+  knowledge_point: "新一代信息技术 基础"
+  exam_year: ""
+
+
+
+- question_id: "ch05-007"
+  chapter_id: "ch05"
+  section_id: "ch05-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 1
+  stem: "以下不属于新一代信息技术领域实践范畴的是？"
+  options:
+    - "A. 规划与标准化"
+    - "B. 实施与运行"
+    - "C. 评估与改进"
+    - "D. 随机执行不做规划"
+  answer: "D"
+  explanation: "新一代信息技术领域的实践应遵循规划→实施→评估→改进的 PDCA 循环。随机执行不做规划不是规范的实践方式。"
+  knowledge_point: "新一代信息技术 基础"
+  exam_year: ""
+
+
+
+- question_id: "ch05-008"
+  chapter_id: "ch05"
+  section_id: "ch05-s3"
+  type: "single"
+  source: "real_exam"
+  difficulty: 2
+  stem: "在2024-05年高项考试中，关于新一代信息技术的考查，以下说法正确的是？"
+  options:
+    - "A. 只考理论不考应用"
+    - "B. 以结合场景的应用考查为主，兼顾理论"
+    - "C. 只考计算题"
+    - "D. 不考案例"
+  answer: "B"
+  explanation: "高项2024-05年起基于第 4 版教材机考，考查以场景化应用为主，理论与实践结合。"
+  knowledge_point: "新一代信息技术 真题"
+  exam_year: "2024-05"
+
+
+
+- question_id: "ch05-009"
+  chapter_id: "ch05"
+  section_id: "ch05-s4"
+  type: "single"
+  source: "real_exam"
+  difficulty: 2
+  stem: "某项目在新一代信息技术方面做得不到位，导致项目风险加大。最可能的原因是？"
+  options:
+    - "A. 完全没有相关实践"
+    - "B. 有实践但未系统化、未对齐战略"
+    - "C. 预算太少"
+    - "D. 团队太大"
+  answer: "B"
+  explanation: "新一代信息技术实践需要系统化、规范化、对齐组织战略。零散的、孤立的实践难以持续产生价值。"
+  knowledge_point: "新一代信息技术 真题"
+  exam_year: "2024-05"
+
+
+
+- question_id: "ch05-010"
+  chapter_id: "ch05"
+  section_id: "ch05-s5"
+  type: "single"
+  source: "real_exam"
+  difficulty: 2
+  stem: "以下关于新一代信息技术领域常见最佳实践的说法，正确的是？"
+  options:
+    - "A. 不需要文档"
+    - "B. 结合标准框架、文档化、持续改进"
+    - "C. 一次性做完不用更新"
+    - "D. 只靠工具不靠人"
+  answer: "B"
+  explanation: "新一代信息技术的最佳实践：结合标准框架（如 PMBOK/PRINCE2/等保）、过程文档化、定期评估改进。"
+  knowledge_point: "新一代信息技术 真题"
+  exam_year: "2024-05"
+
+
+
+- question_id: "ch05-011"
+  chapter_id: "ch05"
+  section_id: "ch05-s5"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "云计算 IaaS / PaaS / SaaS 的区别，以下说法正确的是？"
+  options:
+    - "A. IaaS 提供软件服务"
+    - "B. PaaS 提供基础硬件"
+    - "C. SaaS 用户无需关心底层基础设施"
+    - "D. 三者完全相同"
+  answer: "C"
+  explanation: "IaaS（基础设施即服务）提供计算/存储/网络；PaaS（平台即服务）提供开发运行平台；SaaS（软件即服务）用户直接用应用，不关心底层。"
+  knowledge_point: "新一代信息技术 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch05-012"
+  chapter_id: "ch05"
+  section_id: "ch05-s5"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "大数据的 4V 特征指的是？"
+  options:
+    - "A. Volume（规模）/ Velocity（高速）/ Variety（多样）/ Value（价值）"
+    - "B. Volume / Variety / Veracity / Visualization"
+    - "C. Volume / Velocity / Variety / Vulnerability"
+    - "D. Value / Volume / Visualization / Variety"
+  answer: "A"
+  explanation: "大数据 4V：Volume 海量、Velocity 高速、Variety 多样、Value 价值密度低。Veracity（真实性）是常被提到的第 5V。"
+  knowledge_point: "新一代信息技术 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch05-013"
+  chapter_id: "ch05"
+  section_id: "ch05-s5"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "以下关于容器化技术（Docker）的说法，正确的是？"
+  options:
+    - "A. 比虚拟机更重，启动更慢"
+    - "B. 共享宿主机内核，启动快、资源占用少"
+    - "C. 只能运行 Linux 应用"
+    - "D. 不需要镜像仓库"
+  answer: "B"
+  explanation: "Docker 容器共享宿主机内核（轻量），秒级启动、资源占用少；镜像存于仓库（Docker Hub/私有仓库）；Windows Server 也支持容器。"
+  knowledge_point: "新一代信息技术 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch05-014"
+  chapter_id: "ch05"
+  section_id: "ch05-s5"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "AI 机器学习中，监督学习与无监督学习的主要区别是？"
+  options:
+    - "A. 监督学习用标注数据训练"
+    - "B. 无监督学习必须有标签"
+    - "C. 监督学习只能处理图像"
+    - "D. 两者使用完全不同的算法"
+  answer: "A"
+  explanation: "监督学习用带标签数据训练（如分类、回归）；无监督学习处理无标签数据（如聚类、降维）。"
+  knowledge_point: "新一代信息技术 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch05-015"
+  chapter_id: "ch05"
+  section_id: "ch05-s5"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "区块链技术的核心特征是？"
+  options:
+    - "A. 由单一权威机构控制"
+    - "B. 分布式账本、不可篡改、共识机制"
+    - "C. 只能用于加密货币"
+    - "D. 交易必须匿名"
+  answer: "B"
+  explanation: "区块链核心：分布式账本、不可篡改、共识机制（PoW/PoS）、智能合约。可用于供应链、版权、金融等多场景。"
+  knowledge_point: "新一代信息技术 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch05-016"
+  chapter_id: "ch05"
+  section_id: "ch05-s5"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "新一代信息技术领域常见的挑战或痛点不包括？"
+  options:
+    - "A. 需求不清、职责不明"
+    - "B. 技术选型失误"
+    - "C. 没有挑战"
+    - "D. 跨部门协同困难"
+  answer: "C"
+  explanation: "新一代信息技术实践必然面临挑战，包括需求、技术、组织、流程、资源等方面。"
+  knowledge_point: "新一代信息技术 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch05-017"
+  chapter_id: "ch05"
+  section_id: "ch05-s5"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "新一代信息技术与相关领域的边界和关系，以下说法正确的是？"
+  options:
+    - "A. 与其他领域完全独立"
+    - "B. 与上下游领域紧密关联，需要协同"
+    - "C. 只竞争不合作"
+    - "D. 没有边界"
+  answer: "B"
+  explanation: "新一代信息技术是系统工程的一部分，与上下游领域紧密关联、需要协同配合。"
+  knowledge_point: "新一代信息技术 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch05-018"
+  chapter_id: "ch05"
+  section_id: "ch05-s5"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "以下哪个是新一代信息技术领域的典型工具或方法？"
+  options:
+    - "A. 拍脑袋决策"
+    - "B. 业界公认的方法论、框架或标准"
+    - "C. 完全随机"
+    - "D. 只有一种工具"
+  answer: "B"
+  explanation: "新一代信息技术领域有成熟的方法论、框架和工具（如 PMBOK、ISO、敏捷框架等）。"
+  knowledge_point: "新一代信息技术 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch05-019"
+  chapter_id: "ch05"
+  section_id: "ch05-s5"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "新一代信息技术领域的量化指标通常不包括？"
+  options:
+    - "A. 关键绩效指标（KPI）"
+    - "B. 过程度量"
+    - "C. 纯主观感觉"
+    - "D. 质量指标"
+  answer: "C"
+  explanation: "新一代信息技术应建立可量化的指标体系（进度/质量/成本/风险等），而非主观判断。"
+  knowledge_point: "新一代信息技术 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch05-020"
+  chapter_id: "ch05"
+  section_id: "ch05-s5"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "以下关于新一代信息技术风险的说法，正确的是？"
+  options:
+    - "A. 不需要识别风险"
+    - "B. 主动识别、评估、应对、监控风险"
+    - "C. 风险只靠运气"
+    - "D. 风险不可管理"
+  answer: "B"
+  explanation: "新一代信息技术需要主动进行风险管理：识别→评估→应对→监控，形成闭环。"
+  knowledge_point: "新一代信息技术 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch05-021"
+  chapter_id: "ch05"
+  section_id: "ch05-s5"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "新一代信息技术实践成功的关键因素不包括？"
+  options:
+    - "A. 领导支持和资源保障"
+    - "B. 合理的流程和方法论"
+    - "C. 完全没有规划"
+    - "D. 人才和能力"
+  answer: "C"
+  explanation: "新一代信息技术成功需要：战略对齐、领导支持、合理流程、人才保障、持续改进。"
+  knowledge_point: "新一代信息技术 综合"
+  exam_year: ""
+
+

@@ -1,0 +1,360 @@
+- question_id: "ch07-001"
+  chapter_id: "ch07"
+  section_id: "ch07-s1"
+  type: "single"
+  source: "chapter"
+  difficulty: 1
+  stem: "《个人信息保护法》中，个人信息处理的合法性基础不包括？"
+  options:
+    - "A. 取得个人同意"
+    - "B. 为了学术研究"
+    - "C. 为了自身利益随意处理"
+    - "D. 履行合同义务"
+  answer: "C"
+  explanation: "个人信息处理必须具备合法基础，自身利益不能作为随意处理的依据。"
+  knowledge_point: "个人信息保护法"
+  exam_year: ""
+
+
+
+- question_id: "ch07-002"
+  chapter_id: "ch07"
+  section_id: "ch07-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 1
+  stem: "软件著作权自软件开发完成之日起产生，保护期限为？"
+  options:
+    - "A. 25年"
+    - "B. 50年"
+    - "C. 作者终生及死后50年"
+    - "D. 永久保护"
+  answer: "C"
+  explanation: "软件著作权保护期限为作者终生及死亡后50年。"
+  knowledge_point: "软件著作权"
+  exam_year: ""
+
+
+
+- question_id: "ch07-003"
+  chapter_id: "ch07"
+  section_id: "ch07-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 2
+  stem: "我国国家标准分为国家标准、行业标准、地方标准和？"
+  options:
+    - "A. 企业标准"
+    - "B. 区域标准"
+    - "C. 国际标准"
+    - "D. 个人标准"
+  answer: "A"
+  explanation: "我国标准体系分为国家标准、行业标准、地方标准和企业标准四级。"
+  knowledge_point: "国家标准体系"
+  exam_year: ""
+
+
+
+- question_id: "ch07-004"
+  chapter_id: "ch07"
+  section_id: "ch07-s1"
+  type: "single"
+  source: "chapter"
+  difficulty: 1
+  stem: "关于法律法规与标准的基本概念，以下说法正确的是？"
+  options:
+    - "A. 定义就是规范，不同组织完全一致"
+    - "B. 不同行业/标准可能有差异，核心内涵一致"
+    - "C. 只适用于政府项目"
+    - "D. 不需要结合实际"
+  answer: "B"
+  explanation: "法律法规与标准作为一个领域，不同行业、标准体系的定义可能有差异，但核心内涵是一致的。项目中应结合行业标准和组织实际理解。"
+  knowledge_point: "法律法规与标准 基础"
+  exam_year: ""
+
+
+
+- question_id: "ch07-005"
+  chapter_id: "ch07"
+  section_id: "ch07-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 1
+  stem: "以下不属于法律法规与标准领域实践范畴的是？"
+  options:
+    - "A. 规划与标准化"
+    - "B. 实施与运行"
+    - "C. 评估与改进"
+    - "D. 随机执行不做规划"
+  answer: "D"
+  explanation: "法律法规与标准领域的实践应遵循规划→实施→评估→改进的 PDCA 循环。随机执行不做规划不是规范的实践方式。"
+  knowledge_point: "法律法规与标准 基础"
+  exam_year: ""
+
+
+
+- question_id: "ch07-006"
+  chapter_id: "ch07"
+  section_id: "ch07-s3"
+  type: "single"
+  source: "real_exam"
+  difficulty: 2
+  stem: "在2024-05年高项考试中，关于法律法规与标准的考查，以下说法正确的是？"
+  options:
+    - "A. 只考理论不考应用"
+    - "B. 以结合场景的应用考查为主，兼顾理论"
+    - "C. 只考计算题"
+    - "D. 不考案例"
+  answer: "B"
+  explanation: "高项2024-05年起基于第 4 版教材机考，考查以场景化应用为主，理论与实践结合。"
+  knowledge_point: "法律法规与标准 真题"
+  exam_year: "2024-05"
+
+
+
+- question_id: "ch07-007"
+  chapter_id: "ch07"
+  section_id: "ch07-s3"
+  type: "single"
+  source: "real_exam"
+  difficulty: 2
+  stem: "某项目在法律法规与标准方面做得不到位，导致项目风险加大。最可能的原因是？"
+  options:
+    - "A. 完全没有相关实践"
+    - "B. 有实践但未系统化、未对齐战略"
+    - "C. 预算太少"
+    - "D. 团队太大"
+  answer: "B"
+  explanation: "法律法规与标准实践需要系统化、规范化、对齐组织战略。零散的、孤立的实践难以持续产生价值。"
+  knowledge_point: "法律法规与标准 真题"
+  exam_year: "2024-05"
+
+
+
+- question_id: "ch07-008"
+  chapter_id: "ch07"
+  section_id: "ch07-s3"
+  type: "single"
+  source: "real_exam"
+  difficulty: 2
+  stem: "以下关于法律法规与标准领域常见最佳实践的说法，正确的是？"
+  options:
+    - "A. 不需要文档"
+    - "B. 结合标准框架、文档化、持续改进"
+    - "C. 一次性做完不用更新"
+    - "D. 只靠工具不靠人"
+  answer: "B"
+  explanation: "法律法规与标准的最佳实践：结合标准框架（如 PMBOK/PRINCE2/等保）、过程文档化、定期评估改进。"
+  knowledge_point: "法律法规与标准 真题"
+  exam_year: "2024-05"
+
+
+
+- question_id: "ch07-009"
+  chapter_id: "ch07"
+  section_id: "ch07-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "《网络安全法》规定的网络安全等级保护制度，以下说法正确的是？"
+  options:
+    - "A. 自愿参与"
+    - "B. 网络运营者应当按照等级保护要求履行安全保护义务"
+    - "C. 只保护国家机密"
+    - "D. 由公安部门独家负责"
+  answer: "B"
+  explanation: "网络安全法明确网络运营者应当建立等级保护制度、履行安全保护义务；分五级，三级以上需测评。"
+  knowledge_point: "法律法规与标准 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch07-010"
+  chapter_id: "ch07"
+  section_id: "ch07-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "《数据安全法》的核心原则不包括？"
+  options:
+    - "A. 数据分类分级保护"
+    - "B. 风险评估"
+    - "C. 鼓励数据自由流动不受监管"
+    - "D. 数据安全审查"
+  answer: "C"
+  explanation: "数据安全法核心：分类分级保护、风险评估、安全审查、重要数据出境管理，不是鼓励不受监管的自由流动。"
+  knowledge_point: "法律法规与标准 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch07-011"
+  chapter_id: "ch07"
+  section_id: "ch07-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "《个人信息保护法》中个人信息处理的合法性基础不包括？"
+  options:
+    - "A. 知情同意"
+    - "B. 合同履行"
+    - "C. 为公共利益"
+    - "D. 处理者单方决定"
+  answer: "D"
+  explanation: "个保法合法性基础：知情同意、合同履行、法定义务、正当利益、公共利益。单方决定不合法。"
+  knowledge_point: "法律法规与标准 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch07-012"
+  chapter_id: "ch07"
+  section_id: "ch07-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "以下关于标准化组织的说法，正确的是？"
+  options:
+    - "A. ISO 是国际标准化组织"
+    - "B. IEEE 只做电气标准"
+    - "C. W3C 负责 ISO 认证"
+    - "D. 中国国家标准代号是 Q"
+  answer: "A"
+  explanation: "ISO（International Organization for Standardization）是国际标准化组织；IEEE 涉及计算机/通信；W3C 制定 Web 标准；中国国家标准代号 GB。"
+  knowledge_point: "法律法规与标准 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch07-013"
+  chapter_id: "ch07"
+  section_id: "ch07-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "软件著作权保护的对象是？"
+  options:
+    - "A. 思想、概念、原理"
+    - "B. 程序代码及其文档的表达"
+    - "C. 软件的功能"
+    - "D. 算法"
+  answer: "B"
+  explanation: "著作权保护表达（程序代码、文档），不保护思想、概念、原理、功能、算法本身。专利保护技术方案。"
+  knowledge_point: "法律法规与标准 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch07-014"
+  chapter_id: "ch07"
+  section_id: "ch07-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "法律法规与标准领域常见的挑战或痛点不包括？"
+  options:
+    - "A. 需求不清、职责不明"
+    - "B. 技术选型失误"
+    - "C. 没有挑战"
+    - "D. 跨部门协同困难"
+  answer: "C"
+  explanation: "法律法规与标准实践必然面临挑战，包括需求、技术、组织、流程、资源等方面。"
+  knowledge_point: "法律法规与标准 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch07-015"
+  chapter_id: "ch07"
+  section_id: "ch07-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "法律法规与标准与相关领域的边界和关系，以下说法正确的是？"
+  options:
+    - "A. 与其他领域完全独立"
+    - "B. 与上下游领域紧密关联，需要协同"
+    - "C. 只竞争不合作"
+    - "D. 没有边界"
+  answer: "B"
+  explanation: "法律法规与标准是系统工程的一部分，与上下游领域紧密关联、需要协同配合。"
+  knowledge_point: "法律法规与标准 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch07-016"
+  chapter_id: "ch07"
+  section_id: "ch07-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "以下哪个是法律法规与标准领域的典型工具或方法？"
+  options:
+    - "A. 拍脑袋决策"
+    - "B. 业界公认的方法论、框架或标准"
+    - "C. 完全随机"
+    - "D. 只有一种工具"
+  answer: "B"
+  explanation: "法律法规与标准领域有成熟的方法论、框架和工具（如 PMBOK、ISO、敏捷框架等）。"
+  knowledge_point: "法律法规与标准 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch07-017"
+  chapter_id: "ch07"
+  section_id: "ch07-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "法律法规与标准领域的量化指标通常不包括？"
+  options:
+    - "A. 关键绩效指标（KPI）"
+    - "B. 过程度量"
+    - "C. 纯主观感觉"
+    - "D. 质量指标"
+  answer: "C"
+  explanation: "法律法规与标准应建立可量化的指标体系（进度/质量/成本/风险等），而非主观判断。"
+  knowledge_point: "法律法规与标准 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch07-018"
+  chapter_id: "ch07"
+  section_id: "ch07-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "以下关于法律法规与标准风险的说法，正确的是？"
+  options:
+    - "A. 不需要识别风险"
+    - "B. 主动识别、评估、应对、监控风险"
+    - "C. 风险只靠运气"
+    - "D. 风险不可管理"
+  answer: "B"
+  explanation: "法律法规与标准需要主动进行风险管理：识别→评估→应对→监控，形成闭环。"
+  knowledge_point: "法律法规与标准 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch07-019"
+  chapter_id: "ch07"
+  section_id: "ch07-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "法律法规与标准实践成功的关键因素不包括？"
+  options:
+    - "A. 领导支持和资源保障"
+    - "B. 合理的流程和方法论"
+    - "C. 完全没有规划"
+    - "D. 人才和能力"
+  answer: "C"
+  explanation: "法律法规与标准成功需要：战略对齐、领导支持、合理流程、人才保障、持续改进。"
+  knowledge_point: "法律法规与标准 综合"
+  exam_year: ""
+
+

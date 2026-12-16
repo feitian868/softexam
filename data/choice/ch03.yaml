@@ -1,0 +1,360 @@
+- question_id: "ch03-001"
+  chapter_id: "ch03"
+  section_id: "ch03-s1"
+  type: "single"
+  source: "chapter"
+  difficulty: 1
+  stem: "电子政务的G2C模式指的是政府与哪个主体之间的电子政务？"
+  options:
+    - "A. 政府与政府"
+    - "B. 政府与企业"
+    - "C. 政府与公众"
+    - "D. 政府与国际组织"
+  answer: "C"
+  explanation: "G2C即Government to Citizen，指政府面向公众的服务。"
+  knowledge_point: "电子政务模式"
+  exam_year: ""
+
+
+
+- question_id: "ch03-002"
+  chapter_id: "ch03"
+  section_id: "ch03-s1"
+  type: "single"
+  source: "chapter"
+  difficulty: 1
+  stem: "电子政务建设中，OA系统主要用于实现什么目标？"
+  options:
+    - "A. 在线交易"
+    - "B. 办公自动化"
+    - "C. 科学计算"
+    - "D. 远程教学"
+  answer: "B"
+  explanation: "OA系统即办公自动化系统，旨在提升政府内部办公效率。"
+  knowledge_point: "电子政务建设"
+  exam_year: ""
+
+
+
+- question_id: "ch03-003"
+  chapter_id: "ch03"
+  section_id: "ch03-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 2
+  stem: "电子商务中，B2B模式的代表性平台是？"
+  options:
+    - "A. 天猫"
+    - "B. 京东"
+    - "C. 阿里巴巴1688"
+    - "D. 拼多多"
+  answer: "C"
+  explanation: "阿里巴巴1688是典型的企业对企业(B2B)交易平台。"
+  knowledge_point: "电子商务模式"
+  exam_year: ""
+
+
+
+- question_id: "ch03-004"
+  chapter_id: "ch03"
+  section_id: "ch03-s1"
+  type: "single"
+  source: "chapter"
+  difficulty: 1
+  stem: "关于电子政务与电子商务的基本概念，以下说法正确的是？"
+  options:
+    - "A. 定义就是规范，不同组织完全一致"
+    - "B. 不同行业/标准可能有差异，核心内涵一致"
+    - "C. 只适用于政府项目"
+    - "D. 不需要结合实际"
+  answer: "B"
+  explanation: "电子政务与电子商务作为一个领域，不同行业、标准体系的定义可能有差异，但核心内涵是一致的。项目中应结合行业标准和组织实际理解。"
+  knowledge_point: "电子政务与电子商务 基础"
+  exam_year: ""
+
+
+
+- question_id: "ch03-005"
+  chapter_id: "ch03"
+  section_id: "ch03-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 1
+  stem: "以下不属于电子政务与电子商务领域实践范畴的是？"
+  options:
+    - "A. 规划与标准化"
+    - "B. 实施与运行"
+    - "C. 评估与改进"
+    - "D. 随机执行不做规划"
+  answer: "D"
+  explanation: "电子政务与电子商务领域的实践应遵循规划→实施→评估→改进的 PDCA 循环。随机执行不做规划不是规范的实践方式。"
+  knowledge_point: "电子政务与电子商务 基础"
+  exam_year: ""
+
+
+
+- question_id: "ch03-006"
+  chapter_id: "ch03"
+  section_id: "ch03-s2"
+  type: "single"
+  source: "real_exam"
+  difficulty: 2
+  stem: "在2024-05年高项考试中，关于电子政务与电子商务的考查，以下说法正确的是？"
+  options:
+    - "A. 只考理论不考应用"
+    - "B. 以结合场景的应用考查为主，兼顾理论"
+    - "C. 只考计算题"
+    - "D. 不考案例"
+  answer: "B"
+  explanation: "高项2024-05年起基于第 4 版教材机考，考查以场景化应用为主，理论与实践结合。"
+  knowledge_point: "电子政务与电子商务 真题"
+  exam_year: "2024-05"
+
+
+
+- question_id: "ch03-007"
+  chapter_id: "ch03"
+  section_id: "ch03-s2"
+  type: "single"
+  source: "real_exam"
+  difficulty: 2
+  stem: "某项目在电子政务与电子商务方面做得不到位，导致项目风险加大。最可能的原因是？"
+  options:
+    - "A. 完全没有相关实践"
+    - "B. 有实践但未系统化、未对齐战略"
+    - "C. 预算太少"
+    - "D. 团队太大"
+  answer: "B"
+  explanation: "电子政务与电子商务实践需要系统化、规范化、对齐组织战略。零散的、孤立的实践难以持续产生价值。"
+  knowledge_point: "电子政务与电子商务 真题"
+  exam_year: "2024-05"
+
+
+
+- question_id: "ch03-008"
+  chapter_id: "ch03"
+  section_id: "ch03-s2"
+  type: "single"
+  source: "real_exam"
+  difficulty: 2
+  stem: "以下关于电子政务与电子商务领域常见最佳实践的说法，正确的是？"
+  options:
+    - "A. 不需要文档"
+    - "B. 结合标准框架、文档化、持续改进"
+    - "C. 一次性做完不用更新"
+    - "D. 只靠工具不靠人"
+  answer: "B"
+  explanation: "电子政务与电子商务的最佳实践：结合标准框架（如 PMBOK/PRINCE2/等保）、过程文档化、定期评估改进。"
+  knowledge_point: "电子政务与电子商务 真题"
+  exam_year: "2024-05"
+
+
+
+- question_id: "ch03-009"
+  chapter_id: "ch03"
+  section_id: "ch03-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "电子政务的\"四模型\"分类，G2C 指的是？"
+  options:
+    - "A. 政府对企业"
+    - "B. 政府对公务员"
+    - "C. 政府对公众"
+    - "D. 政府对政府"
+  answer: "C"
+  explanation: "电子政务交互模式：G2G（政府间）、G2B（政府对企业）、G2C（政府对公众）、G2E（政府对公务员）。"
+  knowledge_point: "电子政务与电子商务 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch03-010"
+  chapter_id: "ch03"
+  section_id: "ch03-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "电子政务建设中，\"整合、共享、协同\"的主要目的是？"
+  options:
+    - "A. 降低服务器采购成本"
+    - "B. 打破部门信息孤岛，提供\"一站式\"服务"
+    - "C. 减少政府部门数量"
+    - "D. 统一所有政务系统技术栈"
+  answer: "B"
+  explanation: "电子政务的核心是打破部门信息孤岛、实现数据共享和业务协同，为公众/企业提供一站式在线服务。"
+  knowledge_point: "电子政务与电子商务 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch03-011"
+  chapter_id: "ch03"
+  section_id: "ch03-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "电子商务中 B2B、B2C、C2C、O2O 的含义，以下正确的是？"
+  options:
+    - "A. B2B 是企业对企业"
+    - "B. B2C 是客户对企业"
+    - "C. C2C 是企业对客户"
+    - "D. O2O 只在线下交易"
+  answer: "A"
+  explanation: "B2B 企业对企业；B2C 企业对消费者；C2C 消费者对消费者；O2O 线上引流、线下体验。"
+  knowledge_point: "电子政务与电子商务 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch03-012"
+  chapter_id: "ch03"
+  section_id: "ch03-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "以下关于\"互联网+政务服务\"的说法，不正确的是？"
+  options:
+    - "A. 推动政务服务线上化"
+    - "B. 要求所有政务服务必须线下办理"
+    - "C. 目标是\"一网通办\""
+    - "D. 包含移动端政务服务"
+  answer: "B"
+  explanation: "互联网+政务服务推动政务服务线上化、一网通办、移动端办理，方便群众办事。"
+  knowledge_point: "电子政务与电子商务 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch03-013"
+  chapter_id: "ch03"
+  section_id: "ch03-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "跨境电子商务面临的主要挑战不包括？"
+  options:
+    - "A. 不同国家的监管政策差异"
+    - "B. 物流配送时效和成本"
+    - "C. 支付体系互联互通"
+    - "D. 完全没有消费者需求"
+  answer: "D"
+  explanation: "跨境电商的挑战：监管政策、物流、支付、语言文化差异。消费者需求是推动因素不是挑战。"
+  knowledge_point: "电子政务与电子商务 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch03-014"
+  chapter_id: "ch03"
+  section_id: "ch03-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "电子政务建设的核心框架通常包含？"
+  options:
+    - "A. 只建网站"
+    - "B. 统一身份、数据共享、业务协同、监督评价"
+    - "C. 各部门独立建"
+    - "D. 只靠 app"
+  answer: "B"
+  explanation: "电子政务框架：统一身份认证、政务数据共享、业务协同、政务服务平台、监督评价体系。"
+  knowledge_point: "电子政务与电子商务 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch03-015"
+  chapter_id: "ch03"
+  section_id: "ch03-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "以下关于电子商务法的说法，正确的是？"
+  options:
+    - "A. 只管淘宝不管小程序"
+    - "B. 适用于境内所有通过网络从事商品交易和服务活动的经营者"
+    - "C. 只管 B2C 不管 B2B"
+    - "D. 只管个人不管企业"
+  answer: "B"
+  explanation: "电子商务法覆盖境内所有网络交易经营者（平台、自营、小商家），包括 B2B、B2C、C2C、O2O 等。"
+  knowledge_point: "电子政务与电子商务 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch03-016"
+  chapter_id: "ch03"
+  section_id: "ch03-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "电子政务与数字政府的关系，说法正确的是？"
+  options:
+    - "A. 电子政务等于数字政府"
+    - "B. 电子政务是数字政府的一部分，数字政府涵盖治理全流程数字化"
+    - "C. 两者没有关系"
+    - "D. 数字政府更窄"
+  answer: "B"
+  explanation: "电子政务侧重政府业务数字化；数字政府范围更广，包括治理理念、组织形态、决策方式、社会治理全面数字化。"
+  knowledge_point: "电子政务与电子商务 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch03-017"
+  chapter_id: "ch03"
+  section_id: "ch03-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "电子商务中的\"新实体经济\"是指？"
+  options:
+    - "A. 纯线上电商"
+    - "B. 线上线下融合、数据驱动的新型实体经济业态"
+    - "C. 完全没有门店"
+    - "D. 传统批发商"
+  answer: "B"
+  explanation: "新实体经济：线上线下融合（新零售）、数据驱动、个性化生产、产业互联网，不是简单\"去实体\"。"
+  knowledge_point: "电子政务与电子商务 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch03-018"
+  chapter_id: "ch03"
+  section_id: "ch03-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "电子政务建设中的\"重建设轻应用\"问题主要表现为？"
+  options:
+    - "A. 系统建成后没人用、数据孤岛、流程未打通"
+    - "B. 没有系统可建"
+    - "C. 预算太少"
+    - "D. 硬件太差"
+  answer: "A"
+  explanation: "重建设轻应用：追求硬件/系统数量、建成后使用率低、数据孤岛、流程僵化、服务不可用。"
+  knowledge_point: "电子政务与电子商务 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch03-019"
+  chapter_id: "ch03"
+  section_id: "ch03-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "以下关于\"互联网+政务服务\"的发展方向，说法正确的是？"
+  options:
+    - "A. 停留在信息公开"
+    - "B. 从信息公开→在线办理→移动化→智能化（AI 辅助决策）→一网通办"
+    - "C. 不做移动端"
+    - "D. 只建 PC 网站"
+  answer: "B"
+  explanation: "发展：政务上网 → 在线办事 → 移动政务 → 一网通办 → AI 智能辅助（智能客服/审批/分析）。"
+  knowledge_point: "电子政务与电子商务 综合"
+  exam_year: ""
+
+

@@ -1,0 +1,360 @@
+- question_id: "ch20-001"
+  chapter_id: "ch20"
+  section_id: "ch20-s1"
+  type: "single"
+  source: "chapter"
+  difficulty: 1
+  stem: "OPM3模型的成熟度共分为几个等级？"
+  options:
+    - "A. 3级"
+    - "B. 4级"
+    - "C. 5级"
+    - "D. 6级"
+  answer: "B"
+  explanation: "OPM3成熟度分为标准化、计量、控制、持续优化四个等级。"
+  knowledge_point: "OPM3成熟度"
+  exam_year: ""
+
+
+
+- question_id: "ch20-002"
+  chapter_id: "ch20"
+  section_id: "ch20-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 1
+  stem: "PMO的主要类型不包括？"
+  options:
+    - "A. 支持型PMO"
+    - "B. 控制型PMO"
+    - "C. 指令型PMO"
+    - "D. 执行型PMO"
+  answer: "D"
+  explanation: "PMO分为支持型、控制型、指令型三类，没有执行型的分类。"
+  knowledge_point: "PMO类型与职责"
+  exam_year: ""
+
+
+
+- question_id: "ch20-003"
+  chapter_id: "ch20"
+  section_id: "ch20-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 2
+  stem: "下列哪项是PMO的典型职责？"
+  options:
+    - "A. 编写项目源代码"
+    - "B. 制定和推广项目管理标准与方法论"
+    - "C. 执行系统测试"
+    - "D. 运维服务器"
+  answer: "B"
+  explanation: "PMO负责建立组织级项目管理标准、提供方法论指导和最佳实践。"
+  knowledge_point: "PMO职责"
+  exam_year: ""
+
+
+
+- question_id: "ch20-004"
+  chapter_id: "ch20"
+  section_id: "ch20-s1"
+  type: "single"
+  source: "chapter"
+  difficulty: 1
+  stem: "关于OPM3 与组织级项目管理的基本概念，以下说法正确的是？"
+  options:
+    - "A. 定义就是规范，不同组织完全一致"
+    - "B. 不同行业/标准可能有差异，核心内涵一致"
+    - "C. 只适用于政府项目"
+    - "D. 不需要结合实际"
+  answer: "B"
+  explanation: "OPM3 与组织级项目管理作为一个领域，不同行业、标准体系的定义可能有差异，但核心内涵是一致的。项目中应结合行业标准和组织实际理解。"
+  knowledge_point: "OPM3 与组织级项目管理 基础"
+  exam_year: ""
+
+
+
+- question_id: "ch20-005"
+  chapter_id: "ch20"
+  section_id: "ch20-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 1
+  stem: "以下不属于OPM3 与组织级项目管理领域实践范畴的是？"
+  options:
+    - "A. 规划与标准化"
+    - "B. 实施与运行"
+    - "C. 评估与改进"
+    - "D. 随机执行不做规划"
+  answer: "D"
+  explanation: "OPM3 与组织级项目管理领域的实践应遵循规划→实施→评估→改进的 PDCA 循环。随机执行不做规划不是规范的实践方式。"
+  knowledge_point: "OPM3 与组织级项目管理 基础"
+  exam_year: ""
+
+
+
+- question_id: "ch20-006"
+  chapter_id: "ch20"
+  section_id: "ch20-s2"
+  type: "single"
+  source: "real_exam"
+  difficulty: 2
+  stem: "在2024-05年高项考试中，关于OPM3 与组织级项目管理的考查，以下说法正确的是？"
+  options:
+    - "A. 只考理论不考应用"
+    - "B. 以结合场景的应用考查为主，兼顾理论"
+    - "C. 只考计算题"
+    - "D. 不考案例"
+  answer: "B"
+  explanation: "高项2024-05年起基于第 4 版教材机考，考查以场景化应用为主，理论与实践结合。"
+  knowledge_point: "OPM3 与组织级项目管理 真题"
+  exam_year: "2024-05"
+
+
+
+- question_id: "ch20-007"
+  chapter_id: "ch20"
+  section_id: "ch20-s2"
+  type: "single"
+  source: "real_exam"
+  difficulty: 2
+  stem: "某项目在OPM3 与组织级项目管理方面做得不到位，导致项目风险加大。最可能的原因是？"
+  options:
+    - "A. 完全没有相关实践"
+    - "B. 有实践但未系统化、未对齐战略"
+    - "C. 预算太少"
+    - "D. 团队太大"
+  answer: "B"
+  explanation: "OPM3 与组织级项目管理实践需要系统化、规范化、对齐组织战略。零散的、孤立的实践难以持续产生价值。"
+  knowledge_point: "OPM3 与组织级项目管理 真题"
+  exam_year: "2024-05"
+
+
+
+- question_id: "ch20-008"
+  chapter_id: "ch20"
+  section_id: "ch20-s2"
+  type: "single"
+  source: "real_exam"
+  difficulty: 2
+  stem: "以下关于OPM3 与组织级项目管理领域常见最佳实践的说法，正确的是？"
+  options:
+    - "A. 不需要文档"
+    - "B. 结合标准框架、文档化、持续改进"
+    - "C. 一次性做完不用更新"
+    - "D. 只靠工具不靠人"
+  answer: "B"
+  explanation: "OPM3 与组织级项目管理的最佳实践：结合标准框架（如 PMBOK/PRINCE2/等保）、过程文档化、定期评估改进。"
+  knowledge_point: "OPM3 与组织级项目管理 真题"
+  exam_year: "2024-05"
+
+
+
+- question_id: "ch20-009"
+  chapter_id: "ch20"
+  section_id: "ch20-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "OPM3 成熟度模型的三个维度是？"
+  options:
+    - "A. 知识领域/过程组/成熟度等级"
+    - "B. 人/流程/工具"
+    - "C. 启动/规划/执行"
+    - "D. 成本/进度/质量"
+  answer: "A"
+  explanation: "OPM3（组织级项目管理成熟度模型）三维：项目管理知识领域（10）、过程组（5）、成熟度等级（1-5）。评估组织在每个过程的成熟度。"
+  knowledge_point: "OPM3 与组织级项目管理 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch20-010"
+  chapter_id: "ch20"
+  section_id: "ch20-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "组织级项目管理（OPM）的核心是？"
+  options:
+    - "A. 管单个项目"
+    - "B. 把项目管理能力提升到组织层面，实现战略对齐和能力复用"
+    - "C. 制定项目进度计划"
+    - "D. 编写项目章程"
+  answer: "B"
+  explanation: "组织级项目管理（OPM）：在组织层面建立统一的项目管理方法论、流程、工具和治理结构，实现战略对齐、能力复用、持续改进。"
+  knowledge_point: "OPM3 与组织级项目管理 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch20-011"
+  chapter_id: "ch20"
+  section_id: "ch20-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "以下关于 PMO 类型的说法，正确的是？"
+  options:
+    - "A. 支持型 PMO 直接管理项目"
+    - "B. 控制型 PMO 提供方法论和支持"
+    - "C. 战略型 PMO 对齐战略、优化组合、推动变革"
+    - "D. 三种 PMO 职能相同"
+  answer: "C"
+  explanation: "PMO 三种类型：支持型（提供方法/模板/培训）、控制型（要求遵循标准）、战略型（对齐战略、组合管理、推动组织变革）。"
+  knowledge_point: "OPM3 与组织级项目管理 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch20-012"
+  chapter_id: "ch20"
+  section_id: "ch20-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "组织项目管理成熟度评估的目的不包括？"
+  options:
+    - "A. 识别当前能力水平"
+    - "B. 发现改进机会"
+    - "C. 制定提升路线图"
+    - "D. 增加项目数量"
+  answer: "D"
+  explanation: "成熟度评估目的：识别当前能力、发现差距、规划改进路线、衡量进展。增加项目数量不是评估目的。"
+  knowledge_point: "OPM3 与组织级项目管理 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch20-013"
+  chapter_id: "ch20"
+  section_id: "ch20-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "以下关于治理框架的说法，不正确的是？"
+  options:
+    - "A. 定义决策权限和责任"
+    - "B. 确保项目/项目集与战略对齐"
+    - "C. 可以代替所有项目管理流程"
+    - "D. 提供升级和争议解决机制"
+  answer: "C"
+  explanation: "治理框架：定义决策权限、明确责任、对齐战略、提供升级机制。是管理框架不是执行流程，不能代替具体项目管理活动。"
+  knowledge_point: "OPM3 与组织级项目管理 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch20-014"
+  chapter_id: "ch20"
+  section_id: "ch20-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "OPM3与组织级项目管理领域常见的挑战或痛点不包括？"
+  options:
+    - "A. 需求不清、职责不明"
+    - "B. 技术选型失误"
+    - "C. 没有挑战"
+    - "D. 跨部门协同困难"
+  answer: "C"
+  explanation: "OPM3与组织级项目管理实践必然面临挑战，包括需求、技术、组织、流程、资源等方面。"
+  knowledge_point: "OPM3与组织级项目管理 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch20-015"
+  chapter_id: "ch20"
+  section_id: "ch20-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "OPM3与组织级项目管理与相关领域的边界和关系，以下说法正确的是？"
+  options:
+    - "A. 与其他领域完全独立"
+    - "B. 与上下游领域紧密关联，需要协同"
+    - "C. 只竞争不合作"
+    - "D. 没有边界"
+  answer: "B"
+  explanation: "OPM3与组织级项目管理是系统工程的一部分，与上下游领域紧密关联、需要协同配合。"
+  knowledge_point: "OPM3与组织级项目管理 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch20-016"
+  chapter_id: "ch20"
+  section_id: "ch20-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "以下哪个是OPM3与组织级项目管理领域的典型工具或方法？"
+  options:
+    - "A. 拍脑袋决策"
+    - "B. 业界公认的方法论、框架或标准"
+    - "C. 完全随机"
+    - "D. 只有一种工具"
+  answer: "B"
+  explanation: "OPM3与组织级项目管理领域有成熟的方法论、框架和工具（如 PMBOK、ISO、敏捷框架等）。"
+  knowledge_point: "OPM3与组织级项目管理 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch20-017"
+  chapter_id: "ch20"
+  section_id: "ch20-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "OPM3与组织级项目管理领域的量化指标通常不包括？"
+  options:
+    - "A. 关键绩效指标（KPI）"
+    - "B. 过程度量"
+    - "C. 纯主观感觉"
+    - "D. 质量指标"
+  answer: "C"
+  explanation: "OPM3与组织级项目管理应建立可量化的指标体系（进度/质量/成本/风险等），而非主观判断。"
+  knowledge_point: "OPM3与组织级项目管理 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch20-018"
+  chapter_id: "ch20"
+  section_id: "ch20-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "以下关于OPM3与组织级项目管理风险的说法，正确的是？"
+  options:
+    - "A. 不需要识别风险"
+    - "B. 主动识别、评估、应对、监控风险"
+    - "C. 风险只靠运气"
+    - "D. 风险不可管理"
+  answer: "B"
+  explanation: "OPM3与组织级项目管理需要主动进行风险管理：识别→评估→应对→监控，形成闭环。"
+  knowledge_point: "OPM3与组织级项目管理 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch20-019"
+  chapter_id: "ch20"
+  section_id: "ch20-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "OPM3与组织级项目管理实践成功的关键因素不包括？"
+  options:
+    - "A. 领导支持和资源保障"
+    - "B. 合理的流程和方法论"
+    - "C. 完全没有规划"
+    - "D. 人才和能力"
+  answer: "C"
+  explanation: "OPM3与组织级项目管理成功需要：战略对齐、领导支持、合理流程、人才保障、持续改进。"
+  knowledge_point: "OPM3与组织级项目管理 综合"
+  exam_year: ""
+
+

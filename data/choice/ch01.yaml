@@ -1,0 +1,322 @@
+- question_id: "ch01-001"
+  chapter_id: "ch01"
+  section_id: "ch01-s1"
+  type: "single"
+  source: "chapter"
+  difficulty: 1
+  stem: "下列哪一项不属于信息的基本特征？"
+  options:
+    - "A. 客观性"
+    - "B. 时效性"
+    - "C. 不可传递性"
+    - "D. 价值性"
+  answer: "C"
+  explanation: "信息可以被传递、存储和共享，不可传递性不是信息的特征。"
+  knowledge_point: "信息的特征"
+  exam_year: ""
+
+
+
+- question_id: "ch01-002"
+  chapter_id: "ch01"
+  section_id: "ch01-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 1
+  stem: "在信息技术发展历程中，以互联网为代表的计算机应用普及始于哪个阶段？"
+  options:
+    - "A. 计算机诞生初期"
+    - "B. 主机与终端时代"
+    - "C. 个人计算机普及期"
+    - "D. 网络与云计算时代"
+  answer: "C"
+  explanation: "个人计算机普及期为后续互联网和网络时代奠定了用户基础。"
+  knowledge_point: "IT演进历程"
+  exam_year: ""
+
+
+
+- question_id: "ch01-003"
+  chapter_id: "ch01"
+  section_id: "ch01-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 2
+  stem: "国家信息化战略规划中，「两化融合」是指哪两个方面的融合？"
+  options:
+    - "A. 信息化与城市化"
+    - "B. 信息化与工业化"
+    - "C. 信息化与农业现代化"
+    - "D. 信息化与国防建设"
+  answer: "B"
+  explanation: "两化融合特指工业化与信息化深度融合发展。"
+  knowledge_point: "国家信息化战略"
+  exam_year: ""
+
+
+
+- question_id: "ch01-004"
+  chapter_id: "ch01"
+  section_id: "ch01-s3"
+  type: "single"
+  source: "real_exam"
+  difficulty: 2
+  stem: "在2024-05年高项考试中，关于信息化发展的考查，以下说法正确的是？"
+  options:
+    - "A. 只考理论不考应用"
+    - "B. 以结合场景的应用考查为主，兼顾理论"
+    - "C. 只考计算题"
+    - "D. 不考案例"
+  answer: "B"
+  explanation: "高项2024-05年起基于第 4 版教材机考，考查以场景化应用为主，理论与实践结合。"
+  knowledge_point: "信息化发展 真题"
+  exam_year: "2024-05"
+
+
+
+- question_id: "ch01-005"
+  chapter_id: "ch01"
+  section_id: "ch01-s3"
+  type: "single"
+  source: "real_exam"
+  difficulty: 2
+  stem: "某项目在信息化发展方面做得不到位，导致项目风险加大。最可能的原因是？"
+  options:
+    - "A. 完全没有相关实践"
+    - "B. 有实践但未系统化、未对齐战略"
+    - "C. 预算太少"
+    - "D. 团队太大"
+  answer: "B"
+  explanation: "信息化发展实践需要系统化、规范化、对齐组织战略。零散的、孤立的实践难以持续产生价值。"
+  knowledge_point: "信息化发展 真题"
+  exam_year: "2024-05"
+
+
+
+- question_id: "ch01-006"
+  chapter_id: "ch01"
+  section_id: "ch01-s3"
+  type: "single"
+  source: "real_exam"
+  difficulty: 2
+  stem: "以下关于信息化发展领域常见最佳实践的说法，正确的是？"
+  options:
+    - "A. 不需要文档"
+    - "B. 结合标准框架、文档化、持续改进"
+    - "C. 一次性做完不用更新"
+    - "D. 只靠工具不靠人"
+  answer: "B"
+  explanation: "信息化发展的最佳实践：结合标准框架（如 PMBOK/PRINCE2/等保）、过程文档化、定期评估改进。"
+  knowledge_point: "信息化发展 真题"
+  exam_year: "2024-05"
+
+
+
+- question_id: "ch01-007"
+  chapter_id: "ch01"
+  section_id: "ch01-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "以下关于信息化与工业化融合的关系，说法正确的是？"
+  options:
+    - "A. 两者独立发展互不影响"
+    - "B. 信息化带动工业化，工业化促进信息化"
+    - "C. 工业化完成后才能搞信息化"
+    - "D. 信息化就是IT建设"
+  answer: "B"
+  explanation: "两化融合是新型工业化道路：信息化带动工业化、工业化促进信息化，深度融合、协同发展。"
+  knowledge_point: "信息化发展 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch01-008"
+  chapter_id: "ch01"
+  section_id: "ch01-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "信息化发展指数的构成，通常不包括？"
+  options:
+    - "A. 基础设施"
+    - "B. 应用水平"
+    - "C. 人力资源"
+    - "D. 军费开支"
+  answer: "D"
+  explanation: "信息化发展指数包含基础设施、应用水平、知识能力、发展环境等维度；军费开支与信息化无直接关联。"
+  knowledge_point: "信息化发展 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch01-009"
+  chapter_id: "ch01"
+  section_id: "ch01-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "以下哪项不属于数字经济的范畴？"
+  options:
+    - "A. 数字产业化"
+    - "B. 产业数字化"
+    - "C. 数字治理"
+    - "D. 传统制造业产能扩张"
+  answer: "D"
+  explanation: "数字经济包括数字产业化、产业数字化、数据要素市场化、数字治理。传统制造业单纯扩产能不是数字经济。"
+  knowledge_point: "信息化发展 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch01-010"
+  chapter_id: "ch01"
+  section_id: "ch01-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "\"互联网+\"行动计划的核心是？"
+  options:
+    - "A. 建超大规模数据中心"
+    - "B. 以互联网平台为基础，促进各行业融合创新"
+    - "C. 推动IPv6全面替代IPv4"
+    - "D. 建设全国统一云计算平台"
+  answer: "B"
+  explanation: "互联网+：以互联网平台为基础，利用移动互联网、云计算、大数据、物联网推动各行业融合创新。"
+  knowledge_point: "信息化发展 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch01-011"
+  chapter_id: "ch01"
+  section_id: "ch01-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "新型基础设施（新基建）的内容，以下不属于的是？"
+  options:
+    - "A. 5G网络"
+    - "B. 特高压"
+    - "C. 大型数据中心"
+    - "D. 传统铁路"
+  answer: "D"
+  explanation: "新基建包括信息基础设施（5G、数据中心、AI）、融合基础设施（智能交通、充电桩）、创新基础设施。传统铁路不属于。"
+  knowledge_point: "信息化发展 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch01-012"
+  chapter_id: "ch01"
+  section_id: "ch01-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "以下关于两化融合发展历程的说法，正确的是？"
+  options:
+    - "A. 信息化与工业化完全独立发展"
+    - "B. 从信息技术应用→业务整合→战略融合逐步深化"
+    - "C. 只在制造业适用"
+    - "D. 两化融合就是建 ERP"
+  answer: "B"
+  explanation: "两化融合发展：起步期（单项 IT 应用）→ 集成期（业务系统整合）→ 深度融合期（战略级、全流程）。不限于 ERP。"
+  knowledge_point: "信息化发展 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch01-013"
+  chapter_id: "ch01"
+  section_id: "ch01-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "数字化转型成熟度模型通常包含哪些层次？"
+  options:
+    - "A. 只看 IT 投入金额"
+    - "B. 业务数字化、流程数字化、组织数字化、文化数字化多层"
+    - "C. 只看是否上云"
+    - "D. 只看员工数量"
+  answer: "B"
+  explanation: "数字化转型成熟度评估：技术、数据、业务流程、组织、文化等多层维度，不是单一指标。"
+  knowledge_point: "信息化发展 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch01-014"
+  chapter_id: "ch01"
+  section_id: "ch01-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "以下关于\"数字鸿沟\"的说法，正确的是？"
+  options:
+    - "A. 发达国家和发展中国家之间不存在数字鸿沟"
+    - "B. 不同地区、行业、群体间的信息获取和应用能力差距"
+    - "C. 年轻人之间没有数字鸿沟"
+    - "D. 数字鸿沟无法缩小"
+  answer: "B"
+  explanation: "数字鸿沟：不同地区、行业、年龄、收入群体在信息基础设施、数字素养、应用能力上的差距。可通过普及教育和基础设施缩小。"
+  knowledge_point: "信息化发展 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch01-015"
+  chapter_id: "ch01"
+  section_id: "ch01-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "\"东数西算\"工程的主要目的是？"
+  options:
+    - "A. 把东部数据中心搬到西部"
+    - "B. 优化数据中心布局、促进西部算力资源集约利用、拉动西部投资"
+    - "C. 只在贵州建数据中心"
+    - "D. 让东部不用再上网"
+  answer: "B"
+  explanation: "东数西算：把东部\"算\"的需求引导到西部\"数\"的优势地区（电价低、气候适宜），优化算力布局。"
+  knowledge_point: "信息化发展 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch01-016"
+  chapter_id: "ch01"
+  section_id: "ch01-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "以下关于数据安全与隐私保护在数字化中的关系，说法正确的是？"
+  options:
+    - "A. 数据安全是发展的保障，需要平衡利用和保护"
+    - "B. 数据保护越严越好，宁可不用"
+    - "C. 个人信息保护会阻碍数字经济"
+    - "D. 数据安全只靠技术"
+  answer: "A"
+  explanation: "数据安全是数字经济健康发展的前提。需要在安全保护和价值利用之间取得平衡，安全、合规、发展并举。"
+  knowledge_point: "信息化发展 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch01-017"
+  chapter_id: "ch01"
+  section_id: "ch01-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "数字经济监管面临的新挑战不包括？"
+  options:
+    - "A. 平台市场垄断"
+    - "B. 算法歧视"
+    - "C. 数据跨境流动"
+    - "D. 传统制造业产能不足"
+  answer: "D"
+  explanation: "数字经济监管新挑战：平台垄断、算法黑箱、数据安全、跨境流动。传统制造业产能是另一个问题。"
+  knowledge_point: "信息化发展 综合"
+  exam_year: ""
+
+

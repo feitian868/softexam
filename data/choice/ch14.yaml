@@ -1,0 +1,379 @@
+- question_id: "ch14-001"
+  chapter_id: "ch14"
+  section_id: "ch14-s1"
+  type: "single"
+  source: "chapter"
+  difficulty: 1
+  stem: "沟通管理计划中应不包括下列哪一项？"
+  options:
+    - "A. 干系人的沟通需求"
+    - "B. 沟通方法与频率"
+    - "C. 项目工作分解结构"
+    - "D. 沟通责任人"
+  answer: "C"
+  explanation: "WBS是范围管理的产出，不属于沟通管理计划内容。"
+  knowledge_point: "沟通管理计划"
+  exam_year: ""
+
+
+
+- question_id: "ch14-002"
+  chapter_id: "ch14"
+  section_id: "ch14-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 1
+  stem: "以下哪项属于正式的书面沟通？"
+  options:
+    - "A. 即时消息"
+    - "B. 项目状态报告"
+    - "C. 非正式会议"
+    - "D. 电话沟通"
+  answer: "B"
+  explanation: "项目状态报告是正式书面沟通，用于向干系人定期汇报项目进展。"
+  knowledge_point: "沟通方法"
+  exam_year: ""
+
+
+
+- question_id: "ch14-003"
+  chapter_id: "ch14"
+  section_id: "ch14-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 2
+  stem: "沟通模型中，接收方对信息进行的解码环节容易受什么因素影响？"
+  options:
+    - "A. 信息发送速度"
+    - "B. 发送方的编码能力"
+    - "C. 接收方的知识背景和经验"
+    - "D. 信道带宽"
+  answer: "C"
+  explanation: "接收方的解码受其自身知识、经验、文化背景等因素影响，可能产生理解偏差。"
+  knowledge_point: "沟通模型"
+  exam_year: ""
+
+
+
+- question_id: "ch14-004"
+  chapter_id: "ch14"
+  section_id: "ch14-s1"
+  type: "single"
+  source: "real_exam"
+  difficulty: 2
+  stem: "某项目有20名干系人，项目经理需要确定沟通渠道数量，应为多少？"
+  options:
+    - "A. 20条"
+    - "B. 190条"
+    - "C. 380条"
+    - "D. 400条"
+  answer: "B"
+  explanation: "沟通渠道数=n(n-1)/2=20×19/2=190条。"
+  knowledge_point: "沟通渠道数计算"
+  exam_year: "2024-05"
+
+
+
+- question_id: "ch14-005"
+  chapter_id: "ch14"
+  section_id: "ch14-s1"
+  type: "single"
+  source: "real_exam"
+  difficulty: 2
+  stem: "项目团队有 8 名成员 + 1 名项目经理 + 2 名核心干系人，总沟通渠道数是？"
+  options:
+    - "A. 28"
+    - "B. 36"
+    - "C. 55"
+    - "D. 66"
+  answer: "C"
+  explanation: "沟通人数 n=8+1+2=11；渠道数 = 11×10/2 = 55 条。项目经理也应纳入计算，因为他参与和所有人的沟通。"
+  knowledge_point: "项目团队有 8 名成..."
+  exam_year: "2024-05"
+
+
+
+- question_id: "ch14-006"
+  chapter_id: "ch14"
+  section_id: "ch14-s2"
+  type: "single"
+  source: "real_exam"
+  difficulty: 2
+  stem: "沟通管理计划中，\"内部vs外部沟通\"的划分依据是？"
+  options:
+    - "A. 沟通内容重要性"
+    - "B. 干系人是否为项目团队/组织内部"
+    - "C. 沟通频率"
+    - "D. 传递媒介"
+  answer: "B"
+  explanation: "内部沟通（Internal）：项目团队、PMO、组织内部相关部门；外部沟通（External）：客户、供应商、监管机构、公众等。两者策略不同（正式程度、敏感信息处理）。"
+  knowledge_point: "沟通管理计划中，\"内..."
+  exam_year: "2024-05"
+
+
+
+- question_id: "ch14-007"
+  chapter_id: "ch14"
+  section_id: "ch14-s3"
+  type: "single"
+  source: "real_exam"
+  difficulty: 2
+  stem: "以下关于沟通方法的描述，正确的是？"
+  options:
+    - "A. 交互式沟通适合大规模信息广播"
+    - "B. 推式沟通确保接收方一定看到"
+    - "C. 拉式沟通由接收方主动获取信息"
+    - "D. 视频会议属于拉式沟通"
+  answer: "C"
+  explanation: "三种沟通方法：交互式（双方实时交换，如会议、电话）、推式（发送方推送给接收方，如邮件、报告，不保证看）、拉式（接收方主动获取，如知识库、内网、文档库）。"
+  knowledge_point: "以下关于沟通方法的描..."
+  exam_year: "2024-05"
+
+
+
+- question_id: "ch14-008"
+  chapter_id: "ch14"
+  section_id: "ch14-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "沟通渠道数量计算公式 n(n-1)/2 的应用，下列说法正确的是？"
+  options:
+    - "A. n 是沟通方法数量"
+    - "B. 项目 10 人时沟通渠道 = 45 条"
+    - "C. 增加 1 人渠道只增加 1 条"
+    - "D. 渠道数量与沟通复杂度无关"
+  answer: "B"
+  explanation: "沟通渠道数 = n(n-1)/2，n 是参与沟通的人数。10 人：10×9/2=45 条。增加 1 人（11 人）：11×10/2=55 条，新增 10 条。渠道越多，沟通管理越复杂。"
+  knowledge_point: "沟通渠道数量计算公式..."
+  exam_year: ""
+
+
+
+- question_id: "ch14-009"
+  chapter_id: "ch14"
+  section_id: "ch14-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "沟通模型中，\"编码→传输→解码→反馈\"各环节，以下描述正确的是？"
+  options:
+    - "A. 编码由接收方完成"
+    - "B. 解码由发送方完成"
+    - "C. 反馈是接收方确认理解的信号"
+    - "D. 噪声只存在于传输环节"
+  answer: "C"
+  explanation: "沟通模型：发送方编码→通过媒介传输→接收方解码→反馈（接收方确认理解）。噪声可能存在于任何环节。编码是发送方，解码是接收方。"
+  knowledge_point: "沟通模型中，\"编码→..."
+  exam_year: ""
+
+
+
+- question_id: "ch14-010"
+  chapter_id: "ch14"
+  section_id: "ch14-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "沟通管理计划应包含的内容，下列哪项不正确？"
+  options:
+    - "A. 干系人的沟通需求"
+    - "B. 信息发送频率和格式"
+    - "C. 沟通的责任人"
+    - "D. 项目预算"
+  answer: "D"
+  explanation: "沟通管理计划包含：干系人沟通需求、信息类型与内容、频率与格式、沟通责任人、沟通对象等。项目预算不属于沟通计划，属于成本基准。"
+  knowledge_point: "沟通管理计划应包含的..."
+  exam_year: ""
+
+
+
+- question_id: "ch14-011"
+  chapter_id: "ch14"
+  section_id: "ch14-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "状态会议（Status Meeting）与评审会议的主要区别是？"
+  options:
+    - "A. 状态会议更频繁、关注执行进度"
+    - "B. 评审会议只在项目收尾时开"
+    - "C. 状态会议需要客户参加"
+    - "D. 评审会议只讨论技术细节"
+  answer: "A"
+  explanation: "状态会议（站会、周会）定期（每日/每周）举行，关注执行进度、风险、阻塞；评审会议在里程碑点召开，展示成果、获得验收确认。两者频率、目标和参会者都不同。"
+  knowledge_point: "状态会议（Statu..."
+  exam_year: ""
+
+
+
+- question_id: "ch14-012"
+  chapter_id: "ch14"
+  section_id: "ch14-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "有效沟通的障碍，以下哪项属于\"接收方\"的障碍？"
+  options:
+    - "A. 发送方表达模糊"
+    - "B. 接收方有预设立场、选择性倾听"
+    - "C. 沟通渠道不合适"
+    - "D. 文档格式混乱"
+  answer: "B"
+  explanation: "有效沟通障碍分三类：发送方（表达不清）、接收方（预设立场、情绪、不感兴趣）、媒介（渠道不合适、噪声）。接收方选择性倾听和预设立场是典型的接收方障碍。"
+  knowledge_point: "有效沟通的障碍，以下..."
+  exam_year: ""
+
+
+
+- question_id: "ch14-013"
+  chapter_id: "ch14"
+  section_id: "ch14-s3"
+  type: "single"
+  source: "real_exam"
+  difficulty: 2
+  stem: "以下关于项目沟通管理领域最佳实践的说法，正确的是？"
+  options:
+    - "A. 不需要文档化"
+    - "B. 结合标准、流程文档化、持续改进"
+    - "C. 一劳永逸"
+    - "D. 只靠工具"
+  answer: "B"
+  explanation: "项目沟通管理最佳实践：结合标准框架、流程文档化、定期评估、持续改进。"
+  knowledge_point: "项目沟通管理 真题"
+  exam_year: "2024-05"
+
+
+
+- question_id: "ch14-014"
+  chapter_id: "ch14"
+  section_id: "ch14-s3"
+  type: "single"
+  source: "real_exam"
+  difficulty: 2
+  stem: "项目沟通管理在项目管理中通常属于哪个知识领域？"
+  options:
+    - "A. 不属于任何领域"
+    - "B. 属于 PMBOK 的相关知识领域"
+    - "C. 完全不属于项目管理"
+    - "D. 属于财务会计"
+  answer: "B"
+  explanation: "项目沟通管理属于 PMBOK 第 4 版指南定义的相关知识领域，有系统的过程组和工具技术。"
+  knowledge_point: "项目沟通管理 真题"
+  exam_year: "2024-05"
+
+
+
+- question_id: "ch14-015"
+  chapter_id: "ch14"
+  section_id: "ch14-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "项目沟通管理领域常见的挑战或痛点不包括？"
+  options:
+    - "A. 需求不清、职责不明"
+    - "B. 技术选型失误"
+    - "C. 没有挑战"
+    - "D. 跨部门协同困难"
+  answer: "C"
+  explanation: "项目沟通管理实践必然面临挑战，包括需求、技术、组织、流程、资源等方面。"
+  knowledge_point: "项目沟通管理 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch14-016"
+  chapter_id: "ch14"
+  section_id: "ch14-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "项目沟通管理与相关领域的边界和关系，以下说法正确的是？"
+  options:
+    - "A. 与其他领域完全独立"
+    - "B. 与上下游领域紧密关联，需要协同"
+    - "C. 只竞争不合作"
+    - "D. 没有边界"
+  answer: "B"
+  explanation: "项目沟通管理是系统工程的一部分，与上下游领域紧密关联、需要协同配合。"
+  knowledge_point: "项目沟通管理 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch14-017"
+  chapter_id: "ch14"
+  section_id: "ch14-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "以下哪个是项目沟通管理领域的典型工具或方法？"
+  options:
+    - "A. 拍脑袋决策"
+    - "B. 业界公认的方法论、框架或标准"
+    - "C. 完全随机"
+    - "D. 只有一种工具"
+  answer: "B"
+  explanation: "项目沟通管理领域有成熟的方法论、框架和工具（如 PMBOK、ISO、敏捷框架等）。"
+  knowledge_point: "项目沟通管理 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch14-018"
+  chapter_id: "ch14"
+  section_id: "ch14-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "项目沟通管理领域的量化指标通常不包括？"
+  options:
+    - "A. 关键绩效指标（KPI）"
+    - "B. 过程度量"
+    - "C. 纯主观感觉"
+    - "D. 质量指标"
+  answer: "C"
+  explanation: "项目沟通管理应建立可量化的指标体系（进度/质量/成本/风险等），而非主观判断。"
+  knowledge_point: "项目沟通管理 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch14-019"
+  chapter_id: "ch14"
+  section_id: "ch14-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "以下关于项目沟通管理风险的说法，正确的是？"
+  options:
+    - "A. 不需要识别风险"
+    - "B. 主动识别、评估、应对、监控风险"
+    - "C. 风险只靠运气"
+    - "D. 风险不可管理"
+  answer: "B"
+  explanation: "项目沟通管理需要主动进行风险管理：识别→评估→应对→监控，形成闭环。"
+  knowledge_point: "项目沟通管理 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch14-020"
+  chapter_id: "ch14"
+  section_id: "ch14-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "项目沟通管理实践成功的关键因素不包括？"
+  options:
+    - "A. 领导支持和资源保障"
+    - "B. 合理的流程和方法论"
+    - "C. 完全没有规划"
+    - "D. 人才和能力"
+  answer: "C"
+  explanation: "项目沟通管理成功需要：战略对齐、领导支持、合理流程、人才保障、持续改进。"
+  knowledge_point: "项目沟通管理 综合"
+  exam_year: ""
+
+

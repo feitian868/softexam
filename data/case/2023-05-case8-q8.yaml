@@ -1,0 +1,47 @@
+question_id: "2023-05-case8-q8"
+source: "2023 年上半年高项案例八第 1 问"
+stem: |
+  某电力公司 ERP 升级项目，项目经理李某在启动阶段就发现供应商交付能力存在严重风险，
+    但他既没有登记风险台账，也没有在周会上提出来讨论，更没有制定任何风险应对措施。
+    结果供应商按时交付承诺一再落空，项目整体进度延误 3 个月，管理层对此非常震怒，
+    质问李某"为什么不早说"。李某则辩称"我说过但没人重视"。
+stem_anchors:
+  - "发现供应商风险"
+  - "没有登记风险台账"
+  - "没有在周会上讨论"
+  - "没有制定风险应对措施"
+  - "进度延误 3 个月"
+  - "辩称没人重视"
+points:
+  - point_id: "risk_register_missing"
+    error_type: "错流程"
+    core_terms: ["风险登记册", "风险台账"]
+    logic_terms: ["没有登记", "未建立"]
+    synonym_accept: ["风险登记册", "风险台账"]
+    synonym_reject: []
+    context_anchors_required: 0
+    score: 5
+  - point_id: "risk_response_missing"
+    error_type: "错ITTO"
+    core_terms: ["风险应对措施", "风险应对计划"]
+    logic_terms: ["没有制定", "未制定"]
+    synonym_accept: ["风险应对措施", "应对计划"]
+    synonym_reject: []
+    context_anchors_required: 0
+    score: 4
+  - point_id: "communication_risk_report"
+    error_type: "错流程"
+    core_terms: ["风险沟通", "风险上报"]
+    logic_terms: ["没有提出来", "沟通不畅"]
+    synonym_accept: ["风险报告", "向上汇报"]
+    synonym_reject: []
+    context_anchors_required: 1
+    score: 4
+  - point_id: "integration_pm_role"
+    error_type: "错流程"
+    core_terms: ["项目经理职责", "问题上报机制"]
+    logic_terms: ["没有上报", "不主动"]
+    synonym_accept: ["项目经理职责", "问题升级"]
+    synonym_reject: []
+    context_anchors_required: 0
+    score: 3

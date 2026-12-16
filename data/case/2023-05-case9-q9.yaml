@@ -1,0 +1,47 @@
+question_id: "2023-05-case9-q9"
+source: "2023 年上半年高项案例九第 1 问"
+stem: |
+  某电商平台项目进行到测试阶段时，测试人员刘某发现了 12 个严重 Bug 和 35 个一般 Bug。
+    项目经理赵某为了赶进度，要求测试团队"先测核心流程，其他 Bug 记录下来但不阻塞上线"。
+    上线后用户反馈发现多个非核心流程无法使用，售后工单激增。
+    质量保证负责人陈某指责赵某"违反了质量管理计划"，但赵某认为"赶进度优先，事后修复"。
+stem_anchors:
+  - "发现 12 个严重 Bug"
+  - "要求先测核心流程"
+  - "Bug 记录但不阻塞上线"
+  - "上线后发现非核心流程无法使用"
+  - "指责违反质量管理计划"
+  - "认为赶进度优先"
+points:
+  - point_id: "quality_gate_skip"
+    error_type: "错流程"
+    core_terms: ["质量门禁", "阶段退出准则"]
+    logic_terms: ["跳过", "不阻塞", "绕过"]
+    synonym_accept: ["质量门禁", "阶段退出准则"]
+    synonym_reject: []
+    context_anchors_required: 0
+    score: 5
+  - point_id: "quality_plan_violate"
+    error_type: "错ITTO"
+    core_terms: ["质量管理计划", "质量标准"]
+    logic_terms: ["违反", "不遵守"]
+    synonym_accept: ["质量管理计划", "质量标准"]
+    synonym_reject: []
+    context_anchors_required: 1
+    score: 4
+  - point_id: "tradeoff_unmanaged"
+    error_type: "错流程"
+    core_terms: ["平衡制约", "约束管理"]
+    logic_terms: ["没有评估", "随意", "单方面"]
+    synonym_accept: ["平衡制约", "权衡分析"]
+    synonym_reject: []
+    context_anchors_required: 1
+    score: 4
+  - point_id: "ops_preparation_missing"
+    error_type: "错流程"
+    core_terms: ["运维移交", "上线准备"]
+    logic_terms: ["没有准备", "缺少"]
+    synonym_accept: ["运维移交", "上线准备"]
+    synonym_reject: []
+    context_anchors_required: 0
+    score: 3

@@ -1,0 +1,39 @@
+question_id: "2022-11-case10-q10"
+source: "2022 年下半年高项案例十第 1 问"
+stem: |
+  某医院 HIS 系统开发项目，项目经理孙某在项目初期没有制定详细的 WBS，而是直接让开发人员按"功能模块"各自分工。
+    结果开发人员对"模块边界"理解各不相同，造成了大量重复开发和功能遗漏。
+    项目进行到中期时，核心模块已经出现 3 个版本，相互之间无法兼容。
+    配置管理员李某反映"根本无法维护这么多版本"。
+stem_anchors:
+  - "没有制定详细 WBS"
+  - "按功能模块各自分工"
+  - "模块边界理解不同"
+  - "重复开发和功能遗漏"
+  - "核心模块出现 3 个版本"
+  - "配置管理员无法维护"
+points:
+  - point_id: "scope_wbs_missing"
+    error_type: "错ITTO"
+    core_terms: ["WBS", "工作分解结构"]
+    logic_terms: ["没有制定", "缺少"]
+    synonym_accept: ["WBS", "工作分解结构"]
+    synonym_reject: []
+    context_anchors_required: 0
+    score: 5
+  - point_id: "config_no_baseline"
+    error_type: "错流程"
+    core_terms: ["配置基线", "版本管理"]
+    logic_terms: ["没有建立", "缺少"]
+    synonym_accept: ["配置基线", "版本管理"]
+    synonym_reject: []
+    context_anchors_required: 1
+    score: 5
+  - point_id: "scope_boundary_clear"
+    error_type: "错概念"
+    core_terms: ["范围基准", "模块边界"]
+    logic_terms: ["没有明确", "理解不同"]
+    synonym_accept: ["范围基准", "模块边界"]
+    synonym_reject: []
+    context_anchors_required: 1
+    score: 5

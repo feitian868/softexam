@@ -1,0 +1,341 @@
+- question_id: "ch02-001"
+  chapter_id: "ch02"
+  section_id: "ch02-s1"
+  type: "single"
+  source: "chapter"
+  difficulty: 1
+  stem: "信息系统由信息源、信息处理器、信息用户和下列哪个要素组成？"
+  options:
+    - "A. 信息库"
+    - "B. 信息接收者"
+    - "C. 信息管理者"
+    - "D. 信息路由器"
+  answer: "C"
+  explanation: "信息系统四大要素包括信息管理者，负责系统的维护与运行。"
+  knowledge_point: "信息系统组成"
+  exam_year: ""
+
+
+
+- question_id: "ch02-002"
+  chapter_id: "ch02"
+  section_id: "ch02-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 1
+  stem: "下列哪种开发模型适合需求不明确、需要快速反馈的项目？"
+  options:
+    - "A. 瀑布模型"
+    - "B. 原型模型"
+    - "C. V模型"
+    - "D. 螺旋模型"
+  answer: "B"
+  explanation: "原型模型通过快速构建原型帮助用户澄清和确认需求。"
+  knowledge_point: "典型开发模型"
+  exam_year: ""
+
+
+
+- question_id: "ch02-003"
+  chapter_id: "ch02"
+  section_id: "ch02-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 2
+  stem: "面向对象开发中，封装的主要目的是什么？"
+  options:
+    - "A. 提高代码运行速度"
+    - "B. 隐藏内部实现细节，降低耦合"
+    - "C. 节省内存空间"
+    - "D. 增加类的继承层次"
+  answer: "B"
+  explanation: "封装将数据和操作数据的方法捆绑在一起，对外只暴露必要接口。"
+  knowledge_point: "面向对象开发"
+  exam_year: ""
+
+
+
+- question_id: "ch02-004"
+  chapter_id: "ch02"
+  section_id: "ch02-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 1
+  stem: "以下不属于信息系统概述领域实践范畴的是？"
+  options:
+    - "A. 规划与标准化"
+    - "B. 实施与运行"
+    - "C. 评估与改进"
+    - "D. 随机执行不做规划"
+  answer: "D"
+  explanation: "信息系统概述领域的实践应遵循规划→实施→评估→改进的 PDCA 循环。随机执行不做规划不是规范的实践方式。"
+  knowledge_point: "信息系统概述 基础"
+  exam_year: ""
+
+
+
+- question_id: "ch02-005"
+  chapter_id: "ch02"
+  section_id: "ch02-s3"
+  type: "single"
+  source: "real_exam"
+  difficulty: 2
+  stem: "在2024-05年高项考试中，关于信息系统概述的考查，以下说法正确的是？"
+  options:
+    - "A. 只考理论不考应用"
+    - "B. 以结合场景的应用考查为主，兼顾理论"
+    - "C. 只考计算题"
+    - "D. 不考案例"
+  answer: "B"
+  explanation: "高项2024-05年起基于第 4 版教材机考，考查以场景化应用为主，理论与实践结合。"
+  knowledge_point: "信息系统概述 真题"
+  exam_year: "2024-05"
+
+
+
+- question_id: "ch02-006"
+  chapter_id: "ch02"
+  section_id: "ch02-s3"
+  type: "single"
+  source: "real_exam"
+  difficulty: 2
+  stem: "某项目在信息系统概述方面做得不到位，导致项目风险加大。最可能的原因是？"
+  options:
+    - "A. 完全没有相关实践"
+    - "B. 有实践但未系统化、未对齐战略"
+    - "C. 预算太少"
+    - "D. 团队太大"
+  answer: "B"
+  explanation: "信息系统概述实践需要系统化、规范化、对齐组织战略。零散的、孤立的实践难以持续产生价值。"
+  knowledge_point: "信息系统概述 真题"
+  exam_year: "2024-05"
+
+
+
+- question_id: "ch02-007"
+  chapter_id: "ch02"
+  section_id: "ch02-s3"
+  type: "single"
+  source: "real_exam"
+  difficulty: 2
+  stem: "以下关于信息系统概述领域常见最佳实践的说法，正确的是？"
+  options:
+    - "A. 不需要文档"
+    - "B. 结合标准框架、文档化、持续改进"
+    - "C. 一次性做完不用更新"
+    - "D. 只靠工具不靠人"
+  answer: "B"
+  explanation: "信息系统概述的最佳实践：结合标准框架（如 PMBOK/PRINCE2/等保）、过程文档化、定期评估改进。"
+  knowledge_point: "信息系统概述 真题"
+  exam_year: "2024-05"
+
+
+
+- question_id: "ch02-008"
+  chapter_id: "ch02"
+  section_id: "ch02-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "信息系统的基本组成，以下说法不正确的是？"
+  options:
+    - "A. 由人、数据、技术、过程组成"
+    - "B. 只包括计算机硬件和软件"
+    - "C. 具有输入-处理-输出功能"
+    - "D. 是组织管理的重要工具"
+  answer: "B"
+  explanation: "信息系统是人造系统，由人、数据、技术、过程等要素组成，不仅是硬件+软件。"
+  knowledge_point: "信息系统概述 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch02-009"
+  chapter_id: "ch02"
+  section_id: "ch02-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "企业信息化建设中，MIS、DSS、ERP 的关系是？"
+  options:
+    - "A. 三者完全相同"
+    - "B. MIS侧重业务处理，DSS侧重决策支持，ERP是整合企业资源的综合性系统"
+    - "C. ERP包含MIS和DSS的全部功能"
+    - "D. DSS就是ERP的子模块"
+  answer: "B"
+  explanation: "MIS（管理信息系统）侧重业务处理；DSS（决策支持系统）侧重高层决策；ERP整合企业产供销财全流程，是更大范围的集成。"
+  knowledge_point: "信息系统概述 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch02-010"
+  chapter_id: "ch02"
+  section_id: "ch02-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "数据、信息、知识的层次关系，以下表述正确的是？"
+  options:
+    - "A. 数据=信息=知识，只是叫法不同"
+    - "B. 数据是原始事实，信息是加工后有意义的数据，知识是信息的积累与应用"
+    - "C. 知识直接来源于数据"
+    - "D. 信息不需要加工"
+  answer: "B"
+  explanation: "DIKW 金字塔：数据（原始）→信息（加工+语境）→知识（体系化+应用）→智慧。知识来源于信息的积累和整合。"
+  knowledge_point: "信息系统概述 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch02-011"
+  chapter_id: "ch02"
+  section_id: "ch02-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "信息系统的生命周期阶段，按顺序排列正确的是？"
+  options:
+    - "A. 立项→开发→运维→消亡"
+    - "B. 需求→设计→开发→测试→运维"
+    - "C. 规划→开发→运行→更新→废弃"
+    - "D. 需求分析→概要设计→详细设计→编码"
+  answer: "C"
+  explanation: "标准 LCM：系统规划→系统开发→系统运行→系统更新→系统废弃。B 是软件开发的阶段划分。"
+  knowledge_point: "信息系统概述 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch02-012"
+  chapter_id: "ch02"
+  section_id: "ch02-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "以下关于组织信息架构的说法，正确的是？"
+  options:
+    - "A. 只关心技术架构"
+    - "B. 包含业务架构、应用架构、数据架构、技术架构四个层次"
+    - "C. 由CIO一人决定"
+    - "D. 与业务战略无关"
+  answer: "B"
+  explanation: "企业架构（EA）通常包含业务架构、应用架构、数据架构、技术架构四个层次，对齐业务战略。"
+  knowledge_point: "信息系统概述 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch02-013"
+  chapter_id: "ch02"
+  section_id: "ch02-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "以下关于企业信息化的\"诺兰阶段模型\"，说法正确的是？"
+  options:
+    - "A. 信息化不分阶段"
+    - "B. 分启动/扩展/控制/集成/数据管理/成熟 6 个阶段"
+    - "C. 每个企业必须按顺序走完"
+    - "D. 模型已完全过时"
+  answer: "B"
+  explanation: "诺兰模型 6 阶段：启动→扩展（盲目扩）→控制（从分散到集中）→集成→数据管理→成熟。每个阶段有特征和管理重点。"
+  knowledge_point: "信息系统概述 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch02-014"
+  chapter_id: "ch02"
+  section_id: "ch02-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "信息系统规划的主要方法不包括？"
+  options:
+    - "A. 企业系统规划法（BSP）"
+    - "B. 战略数据规划法（SDP）"
+    - "C. 关键成功因素法（CSF）"
+    - "D. 随机规划法"
+  answer: "D"
+  explanation: "常用规划方法：BSP、SDP、CSF、战略转移法（SST）。随机规划不是规范方法。"
+  knowledge_point: "信息系统概述 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch02-015"
+  chapter_id: "ch02"
+  section_id: "ch02-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "IT 治理（IT Governance）的核心内容是？"
+  options:
+    - "A. 管 IT 部门的考勤"
+    - "B. 确保 IT 与业务战略对齐、管理 IT 投资、控制 IT 风险"
+    - "C. 只负责买设备"
+    - "D. 只开发软件"
+  answer: "B"
+  explanation: "IT 治理：战略对齐、投资组合管理、风险治理、绩效管理、资源管理。确保 IT 支撑业务目标。"
+  knowledge_point: "信息系统概述 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch02-016"
+  chapter_id: "ch02"
+  section_id: "ch02-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "以下关于信息系统项目风险的说法，不正确的是？"
+  options:
+    - "A. 需求变更是信息系统项目最大风险之一"
+    - "B. 技术选型风险需要评估"
+    - "C. 团队流动不影响项目"
+    - "D. 信息安全是重要风险维度"
+  answer: "C"
+  explanation: "团队流动（关键人员离开）是信息系统项目的重大风险，需要知识管理和冗余备份。"
+  knowledge_point: "信息系统概述 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch02-017"
+  chapter_id: "ch02"
+  section_id: "ch02-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "信息系统验收的主要内容不包括？"
+  options:
+    - "A. 功能测试"
+    - "B. 性能测试"
+    - "C. 文档审查"
+    - "D. 开发过程考勤"
+  answer: "D"
+  explanation: "验收内容：功能完整性、性能、安全、文档、培训、运维准备等。不考察开发过程考勤。"
+  knowledge_point: "信息系统概述 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch02-018"
+  chapter_id: "ch02"
+  section_id: "ch02-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "以下关于 SaaS（软件即服务）模式的说法，正确的是？"
+  options:
+    - "A. 用户需要购买服务器"
+    - "B. 运营商部署和维护，用户按需订阅使用"
+    - "C. 用户需要自己开发"
+    - "D. SaaS 只有中国有"
+  answer: "B"
+  explanation: "SaaS：由服务商托管，用户通过浏览器/客户端按需使用、订阅付费，无需自建基础设施。"
+  knowledge_point: "信息系统概述 综合"
+  exam_year: ""
+
+

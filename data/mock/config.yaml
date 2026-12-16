@@ -1,0 +1,66 @@
+# 模拟考试配置
+# 案例题直接从 data/case/ 现有 5 道中随机抽取，无需在此配置
+# 论文题在此配置，至少 5 个 topic 供随机取 2 个不同主题
+
+choice_target_count: 75   # 目标选择题数（题库不足时按实际可用量生成）
+
+essay_topics:
+  - topic_id: "essay_scope"
+    chapter_id: "ch09"
+    title: "论信息系统项目范围管理"
+    requirement: "请结合你参与过的项目，论述范围管理的要点，3000 字以内。"
+    reference:
+      framework: "摘要→背景→规划范围管理→收集需求→定义范围→创建WBS→确认范围→控制范围→总结"
+      key_points:
+        - "范围基准的组成（范围说明书 + WBS + WBS词典）"
+        - "变更控制流程：变更申请→评估→CCB审批→执行→验证"
+        - "WBS 分解原则：100% 原则、工作包粒度、责任到人"
+        - "范围蔓延的防范措施"
+
+  - topic_id: "essay_schedule"
+    chapter_id: "ch10"
+    title: "论信息系统项目进度管理"
+    requirement: "请结合你参与过的项目，论述进度管理的要点，3000 字以内。"
+    reference:
+      framework: "摘要→背景→规划进度管理→定义活动→排列活动顺序→估算持续时间→制定进度计划→控制进度→总结"
+      key_points:
+        - "关键路径法（CPM）"
+        - "进度压缩技术：赶工 vs 快速跟进"
+        - "进度基准的构成"
+        - "进度偏差的纠正措施"
+
+  - topic_id: "essay_quality"
+    chapter_id: "ch12"
+    title: "论信息系统项目质量管理"
+    requirement: "请结合你参与过的项目，论述质量管理的要点，3000 字以内。"
+    reference:
+      framework: "摘要→背景→规划质量管理→管理质量→控制质量→总结"
+      key_points:
+        - "质量成本：预防成本 + 评估成本 + 失败成本"
+        - "QC 七大工具"
+        - "质量审计"
+        - "质量基准与质量测量指标"
+
+  - topic_id: "essay_risk"
+    chapter_id: "ch14"
+    title: "论信息系统项目风险管理"
+    requirement: "请结合你参与过的项目，论述风险管理的要点，3000 字以内。"
+    reference:
+      framework: "摘要→背景→规划风险管理→识别风险→定性分析→定量分析→规划应对→实施应对→监督风险→总结"
+      key_points:
+        - "风险登记册的构成"
+        - "定性 vs 定量风险分析"
+        - "风险应对策略：规避/转移/减轻/接受"
+        - "风险再评估与风险审计"
+
+  - topic_id: "essay_communication"
+    chapter_id: "ch15"
+    title: "论信息系统项目沟通管理"
+    requirement: "请结合你参与过的项目，论述沟通管理的要点，3000 字以内。"
+    reference:
+      framework: "摘要→背景→规划沟通管理→管理沟通→监督沟通→总结"
+      key_points:
+        - "沟通管理计划"
+        - "沟通渠道数计算公式 N(N-1)/2"
+        - "沟通模型：编码→传输→解码→反馈"
+        - "干系人参与度评估矩阵"

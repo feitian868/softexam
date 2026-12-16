@@ -1,0 +1,37 @@
+question_id: "2024-05-case1-q1"
+source: "2024 年上半年高项案例一第 1 问"
+stem: |
+  某信息化项目在需求分析阶段，客户频繁变更需求。项目经理李某为加快进度，直接同意了客户的口头变更要求，
+  让开发人员立即按新需求修改代码，既没有提交变更申请单，也没有召开变更控制委员会会议审批。
+  项目进行到中期时，代码已经混乱不堪，测试人员反馈大量因临时改动引入的缺陷。
+stem_anchors:
+  - "客户频繁变更需求"
+  - "直接同意了客户的口头变更"
+  - "让开发人员立即按新需求修改代码"
+  - "没有提交变更申请单"
+  - "没有召开变更控制委员会会议审批"
+points:
+  - point_id: "scope_change_flow"
+    error_type: "错流程"
+    core_terms: ["变更控制流程", "变更管理流程"]
+    logic_terms: ["没有走", "未执行", "直接", "跳过", "绕过", "未按"]
+    synonym_accept: ["变更流程", "走变更", "提交变更申请", "CCB审批", "变更控制委员会"]
+    synonym_reject: ["改流程"]
+    context_anchors_required: 1
+    score: 5
+  - point_id: "scope_ccb_required"
+    error_type: "错ITTO"
+    core_terms: ["变更控制委员会", "CCB"]
+    logic_terms: ["没有", "未", "缺少", "跳过"]
+    synonym_accept: ["CCB审批", "召开变更控制委员会"]
+    synonym_reject: []
+    context_anchors_required: 0
+    score: 3
+  - point_id: "scope_doc_update"
+    error_type: "错工具"
+    core_terms: ["需求变更申请", "变更申请单", "变更日志"]
+    logic_terms: ["没有提交", "未填写", "缺少", "未记录"]
+    synonym_accept: ["变更记录", "书面变更"]
+    synonym_reject: []
+    context_anchors_required: 1
+    score: 3

@@ -1,0 +1,360 @@
+- question_id: "ch06-001"
+  chapter_id: "ch06"
+  section_id: "ch06-s1"
+  type: "single"
+  source: "chapter"
+  difficulty: 1
+  stem: "信息安全的三要素（CIA）分别是指？"
+  options:
+    - "A. 保密性、完整性、可用性"
+    - "B. 机密性、一致性、可审计性"
+    - "C. 机密性、完整性、可追溯性"
+    - "D. 保密性、一致性、可用性"
+  answer: "A"
+  explanation: "CIA三角即保密性(Confidentiality)、完整性(Integrity)、可用性(Availability)。"
+  knowledge_point: "信息安全三要素"
+  exam_year: ""
+
+
+
+- question_id: "ch06-002"
+  chapter_id: "ch06"
+  section_id: "ch06-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 2
+  stem: "下列哪种加密算法属于非对称加密？"
+  options:
+    - "A. DES"
+    - "B. AES"
+    - "C. RSA"
+    - "D. 3DES"
+  answer: "C"
+  explanation: "RSA是非对称加密算法，使用公钥加密、私钥解密。"
+  knowledge_point: "加密与认证"
+  exam_year: ""
+
+
+
+- question_id: "ch06-003"
+  chapter_id: "ch06"
+  section_id: "ch06-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 1
+  stem: "我国信息安全等级保护共分为几个等级？"
+  options:
+    - "A. 三级"
+    - "B. 四级"
+    - "C. 五级"
+    - "D. 六级"
+  answer: "C"
+  explanation: "我国等保分为第一到第五级，等级越高防护要求越严格。"
+  knowledge_point: "安全等级保护"
+  exam_year: ""
+
+
+
+- question_id: "ch06-004"
+  chapter_id: "ch06"
+  section_id: "ch06-s1"
+  type: "single"
+  source: "chapter"
+  difficulty: 1
+  stem: "关于信息系统安全概述的基本概念，以下说法正确的是？"
+  options:
+    - "A. 定义就是规范，不同组织完全一致"
+    - "B. 不同行业/标准可能有差异，核心内涵一致"
+    - "C. 只适用于政府项目"
+    - "D. 不需要结合实际"
+  answer: "B"
+  explanation: "信息系统安全概述作为一个领域，不同行业、标准体系的定义可能有差异，但核心内涵是一致的。项目中应结合行业标准和组织实际理解。"
+  knowledge_point: "信息系统安全概述 基础"
+  exam_year: ""
+
+
+
+- question_id: "ch06-005"
+  chapter_id: "ch06"
+  section_id: "ch06-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 1
+  stem: "以下不属于信息系统安全概述领域实践范畴的是？"
+  options:
+    - "A. 规划与标准化"
+    - "B. 实施与运行"
+    - "C. 评估与改进"
+    - "D. 随机执行不做规划"
+  answer: "D"
+  explanation: "信息系统安全概述领域的实践应遵循规划→实施→评估→改进的 PDCA 循环。随机执行不做规划不是规范的实践方式。"
+  knowledge_point: "信息系统安全概述 基础"
+  exam_year: ""
+
+
+
+- question_id: "ch06-006"
+  chapter_id: "ch06"
+  section_id: "ch06-s3"
+  type: "single"
+  source: "real_exam"
+  difficulty: 2
+  stem: "在2024-05年高项考试中，关于信息系统安全概述的考查，以下说法正确的是？"
+  options:
+    - "A. 只考理论不考应用"
+    - "B. 以结合场景的应用考查为主，兼顾理论"
+    - "C. 只考计算题"
+    - "D. 不考案例"
+  answer: "B"
+  explanation: "高项2024-05年起基于第 4 版教材机考，考查以场景化应用为主，理论与实践结合。"
+  knowledge_point: "信息系统安全概述 真题"
+  exam_year: "2024-05"
+
+
+
+- question_id: "ch06-007"
+  chapter_id: "ch06"
+  section_id: "ch06-s3"
+  type: "single"
+  source: "real_exam"
+  difficulty: 2
+  stem: "某项目在信息系统安全概述方面做得不到位，导致项目风险加大。最可能的原因是？"
+  options:
+    - "A. 完全没有相关实践"
+    - "B. 有实践但未系统化、未对齐战略"
+    - "C. 预算太少"
+    - "D. 团队太大"
+  answer: "B"
+  explanation: "信息系统安全概述实践需要系统化、规范化、对齐组织战略。零散的、孤立的实践难以持续产生价值。"
+  knowledge_point: "信息系统安全概述 真题"
+  exam_year: "2024-05"
+
+
+
+- question_id: "ch06-008"
+  chapter_id: "ch06"
+  section_id: "ch06-s3"
+  type: "single"
+  source: "real_exam"
+  difficulty: 2
+  stem: "以下关于信息系统安全概述领域常见最佳实践的说法，正确的是？"
+  options:
+    - "A. 不需要文档"
+    - "B. 结合标准框架、文档化、持续改进"
+    - "C. 一次性做完不用更新"
+    - "D. 只靠工具不靠人"
+  answer: "B"
+  explanation: "信息系统安全概述的最佳实践：结合标准框架（如 PMBOK/PRINCE2/等保）、过程文档化、定期评估改进。"
+  knowledge_point: "信息系统安全概述 真题"
+  exam_year: "2024-05"
+
+
+
+- question_id: "ch06-009"
+  chapter_id: "ch06"
+  section_id: "ch06-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "信息安全三要素（CIA）指的是？"
+  options:
+    - "A. 机密性/完整性/可用性"
+    - "B. 机密性/集成性/认证性"
+    - "C. 保密性/完整性/不可否认性"
+    - "D. 机密性/完整性/审计性"
+  answer: "A"
+  explanation: "信息安全 CIA 三元组：Confidentiality 机密性、Integrity 完整性、Availability 可用性。"
+  knowledge_point: "信息系统安全概述 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch06-010"
+  chapter_id: "ch06"
+  section_id: "ch06-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "以下关于风险评估的说法，正确的是？"
+  options:
+    - "A. 只需识别威胁"
+    - "B. 威胁发生概率 × 影响程度 = 风险值"
+    - "C. 风险只能定性评估"
+    - "D. 评估一次就够了"
+  answer: "B"
+  explanation: "风险评估 = 威胁发生概率 × 影响程度（定性或定量）。需要识别威胁、评估脆弱性、计算风险值，定期更新。"
+  knowledge_point: "信息系统安全概述 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch06-011"
+  chapter_id: "ch06"
+  section_id: "ch06-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "网络安全防护体系中，\"纵深防御\"的理念是？"
+  options:
+    - "A. 只用一种最强防护"
+    - "B. 多层多维度防护，一层被突破还有下一层"
+    - "C. 把所有服务器放进安全屋"
+    - "D. 只靠防火墙就够"
+  answer: "B"
+  explanation: "纵深防御（Defense in Depth）：多层多维度防护（网络层/主机层/应用层/数据层），层层设防，单层失效不暴露全部。"
+  knowledge_point: "信息系统安全概述 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch06-012"
+  chapter_id: "ch06"
+  section_id: "ch06-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "对称加密与非对称加密的主要区别是？"
+  options:
+    - "A. 对称加密速度慢"
+    - "B. 对称加密用同一密钥加密解密，非对称用公钥加密私钥解密"
+    - "C. 非对称加密不安全"
+    - "D. 两者密钥长度相同"
+  answer: "B"
+  explanation: "对称加密（DES/AES）同一密钥加解密、速度快；非对称加密（RSA/ECC）公钥加密、私钥解密，用于密钥交换和数字签名。"
+  knowledge_point: "信息系统安全概述 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch06-013"
+  chapter_id: "ch06"
+  section_id: "ch06-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "以下关于等保 2.0 的说法，不正确的是？"
+  options:
+    - "A. 分五个等级"
+    - "B. 三级及以上需要测评"
+    - "C. 只适用于政府系统"
+    - "D. 包含技术要求和管理要求"
+  answer: "C"
+  explanation: "等保 2.0 分 5 级，覆盖政府、金融、能源、电信等各行各业；三级需测评；技术+管理双要求。"
+  knowledge_point: "信息系统安全概述 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch06-014"
+  chapter_id: "ch06"
+  section_id: "ch06-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "信息系统安全领域常见的挑战或痛点不包括？"
+  options:
+    - "A. 需求不清、职责不明"
+    - "B. 技术选型失误"
+    - "C. 没有挑战"
+    - "D. 跨部门协同困难"
+  answer: "C"
+  explanation: "信息系统安全实践必然面临挑战，包括需求、技术、组织、流程、资源等方面。"
+  knowledge_point: "信息系统安全 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch06-015"
+  chapter_id: "ch06"
+  section_id: "ch06-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "信息系统安全与相关领域的边界和关系，以下说法正确的是？"
+  options:
+    - "A. 与其他领域完全独立"
+    - "B. 与上下游领域紧密关联，需要协同"
+    - "C. 只竞争不合作"
+    - "D. 没有边界"
+  answer: "B"
+  explanation: "信息系统安全是系统工程的一部分，与上下游领域紧密关联、需要协同配合。"
+  knowledge_point: "信息系统安全 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch06-016"
+  chapter_id: "ch06"
+  section_id: "ch06-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "以下哪个是信息系统安全领域的典型工具或方法？"
+  options:
+    - "A. 拍脑袋决策"
+    - "B. 业界公认的方法论、框架或标准"
+    - "C. 完全随机"
+    - "D. 只有一种工具"
+  answer: "B"
+  explanation: "信息系统安全领域有成熟的方法论、框架和工具（如 PMBOK、ISO、敏捷框架等）。"
+  knowledge_point: "信息系统安全 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch06-017"
+  chapter_id: "ch06"
+  section_id: "ch06-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "信息系统安全领域的量化指标通常不包括？"
+  options:
+    - "A. 关键绩效指标（KPI）"
+    - "B. 过程度量"
+    - "C. 纯主观感觉"
+    - "D. 质量指标"
+  answer: "C"
+  explanation: "信息系统安全应建立可量化的指标体系（进度/质量/成本/风险等），而非主观判断。"
+  knowledge_point: "信息系统安全 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch06-018"
+  chapter_id: "ch06"
+  section_id: "ch06-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "以下关于信息系统安全风险的说法，正确的是？"
+  options:
+    - "A. 不需要识别风险"
+    - "B. 主动识别、评估、应对、监控风险"
+    - "C. 风险只靠运气"
+    - "D. 风险不可管理"
+  answer: "B"
+  explanation: "信息系统安全需要主动进行风险管理：识别→评估→应对→监控，形成闭环。"
+  knowledge_point: "信息系统安全 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch06-019"
+  chapter_id: "ch06"
+  section_id: "ch06-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "信息系统安全实践成功的关键因素不包括？"
+  options:
+    - "A. 领导支持和资源保障"
+    - "B. 合理的流程和方法论"
+    - "C. 完全没有规划"
+    - "D. 人才和能力"
+  answer: "C"
+  explanation: "信息系统安全成功需要：战略对齐、领导支持、合理流程、人才保障、持续改进。"
+  knowledge_point: "信息系统安全 综合"
+  exam_year: ""
+
+

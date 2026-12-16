@@ -1,0 +1,47 @@
+question_id: "2024-11-case6-q6"
+source: "2024 年下半年高项案例六第 1 问"
+stem: |
+  某大型金融信息化项目在建设过程中，项目经理王某接到客户口头通知，要求把系统上线时间提前 2 个月。
+    王某为了维护客户关系，未经任何正式评估，立即给核心开发团队下达"两班倒、取消所有休息日"的指令，
+    并且在没有通知测试团队的情况下，直接要求"代码写完即上线"。结果上线后一周内连续出现 8 个严重 Bug，
+    核心交易系统中断 3 次，造成客户重大经济损失。
+stem_anchors:
+  - "口头通知上线时间提前"
+  - "未经正式评估"
+  - "直接下达两班倒指令"
+  - "没有通知测试团队"
+  - "代码写完即上线"
+  - "上线后连续出现严重 Bug"
+points:
+  - point_id: "schedule_compression_skip_assess"
+    error_type: "错流程"
+    core_terms: ["进度压缩", "赶工评估"]
+    logic_terms: ["没有", "未", "跳过"]
+    synonym_accept: ["赶工评估", "进度压缩评估", "正式评估"]
+    synonym_reject: []
+    context_anchors_required: 0
+    score: 5
+  - point_id: "quality_skip_test"
+    error_type: "错流程"
+    core_terms: ["测试", "质量保障", "QA"]
+    logic_terms: ["没有通知", "跳过", "未经"]
+    synonym_accept: ["测试", "QA介入", "质量检查"]
+    synonym_reject: []
+    context_anchors_required: 1
+    score: 4
+  - point_id: "risk_no_analysis"
+    error_type: "错ITTO"
+    core_terms: ["风险评估", "风险管理计划"]
+    logic_terms: ["没有", "未进行", "跳过"]
+    synonym_accept: ["风险分析", "风险评估"]
+    synonym_reject: []
+    context_anchors_required: 0
+    score: 4
+  - point_id: "integration_doc_update"
+    error_type: "错流程"
+    core_terms: ["文档更新", "交付物评审"]
+    logic_terms: ["没有更新", "缺少", "未维护"]
+    synonym_accept: ["文档更新", "交付物评审"]
+    synonym_reject: []
+    context_anchors_required: 0
+    score: 3

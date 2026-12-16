@@ -1,0 +1,45 @@
+question_id: "2023-11-case3-q3"
+source: "2023 年下半年高项案例三第 3 问"
+stem: |
+  某政府信息化项目启动后，项目经理王某组织了一次简短的风险识别会议，仅列出了 3 条风险
+  （需求变更、技术难点、人员流动）。会后没有制定风险登记册，也没有对风险进行定性分析和定量分析。
+  项目进行到第 3 个月，核心开发工程师突然离职，项目组陷入被动，进度严重滞后。
+stem_anchors:
+  - "组织了一次简短的风险识别会议"
+  - "仅列出了 3 条风险"
+  - "没有制定风险登记册"
+  - "没有对风险进行定性分析和定量分析"
+  - "核心开发工程师突然离职"
+points:
+  - point_id: "risk_register_missing"
+    error_type: "错ITTO"
+    core_terms: ["风险登记册", "风险注册表"]
+    logic_terms: ["没有制定", "未建立", "缺少", "未更新"]
+    synonym_accept: ["风险清单", "风险记录"]
+    synonym_reject: []
+    context_anchors_required: 1
+    score: 5
+  - point_id: "risk_analysis_missing"
+    error_type: "错流程"
+    core_terms: ["定性风险分析", "定量风险分析"]
+    logic_terms: ["没有进行", "未开展", "跳过", "省略"]
+    synonym_accept: ["风险分析", "概率影响矩阵"]
+    synonym_reject: []
+    context_anchors_required: 1
+    score: 5
+  - point_id: "risk_response_missing"
+    error_type: "错流程"
+    core_terms: ["风险应对规划", "风险应对措施"]
+    logic_terms: ["没有制定", "未规划", "缺少", "未执行"]
+    synonym_accept: ["应对策略", "风险应对计划"]
+    synonym_reject: []
+    context_anchors_required: 0
+    score: 4
+  - point_id: "risk_owner_missing"
+    error_type: "错工具"
+    core_terms: ["风险责任人", "风险负责人"]
+    logic_terms: ["没有指定", "未分配", "缺少"]
+    synonym_accept: ["风险所有者", "风险owner"]
+    synonym_reject: []
+    context_anchors_required: 0
+    score: 3

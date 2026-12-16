@@ -1,0 +1,360 @@
+- question_id: "ch21-001"
+  chapter_id: "ch21"
+  section_id: "ch21-s1"
+  type: "single"
+  source: "chapter"
+  difficulty: 1
+  stem: "软件架构中，分层架构风格的典型层次不包括？"
+  options:
+    - "A. 表现层"
+    - "B. 业务逻辑层"
+    - "C. 数据访问层"
+    - "D. 物理层"
+  answer: "D"
+  explanation: "分层架构通常分表现层、业务层、数据访问层等，物理层是网络OSI模型的概念。"
+  knowledge_point: "架构风格"
+  exam_year: ""
+
+
+
+- question_id: "ch21-002"
+  chapter_id: "ch21"
+  section_id: "ch21-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 1
+  stem: "微服务架构与单体架构相比，主要优势是？"
+  options:
+    - "A. 运维更简单"
+    - "B. 部署更统一"
+    - "C. 独立部署、技术异构、扩展性好"
+    - "D. 系统调用更少"
+  answer: "C"
+  explanation: "微服务可以独立部署、使用不同技术栈、按需扩缩容，但运维复杂度更高。"
+  knowledge_point: "微服务架构"
+  exam_year: ""
+
+
+
+- question_id: "ch21-003"
+  chapter_id: "ch21"
+  section_id: "ch21-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 2
+  stem: "ATAM架构评估方法主要关注什么？"
+  options:
+    - "A. 架构的功能完整性"
+    - "B. 架构的质量属性（如性能、可用性、安全性）对架构决策的影响"
+    - "C. 代码风格统一性"
+    - "D. 数据库设计"
+  answer: "B"
+  explanation: "ATAM即架构权衡分析方法，评估质量属性需求对架构方案的影响和权衡。"
+  knowledge_point: "ATAM评估方法"
+  exam_year: ""
+
+
+
+- question_id: "ch21-004"
+  chapter_id: "ch21"
+  section_id: "ch21-s1"
+  type: "single"
+  source: "chapter"
+  difficulty: 1
+  stem: "关于系统架构设计的基本概念，以下说法正确的是？"
+  options:
+    - "A. 定义就是规范，不同组织完全一致"
+    - "B. 不同行业/标准可能有差异，核心内涵一致"
+    - "C. 只适用于政府项目"
+    - "D. 不需要结合实际"
+  answer: "B"
+  explanation: "系统架构设计作为一个领域，不同行业、标准体系的定义可能有差异，但核心内涵是一致的。项目中应结合行业标准和组织实际理解。"
+  knowledge_point: "系统架构设计 基础"
+  exam_year: ""
+
+
+
+- question_id: "ch21-005"
+  chapter_id: "ch21"
+  section_id: "ch21-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 1
+  stem: "以下不属于系统架构设计领域实践范畴的是？"
+  options:
+    - "A. 规划与标准化"
+    - "B. 实施与运行"
+    - "C. 评估与改进"
+    - "D. 随机执行不做规划"
+  answer: "D"
+  explanation: "系统架构设计领域的实践应遵循规划→实施→评估→改进的 PDCA 循环。随机执行不做规划不是规范的实践方式。"
+  knowledge_point: "系统架构设计 基础"
+  exam_year: ""
+
+
+
+- question_id: "ch21-006"
+  chapter_id: "ch21"
+  section_id: "ch21-s3"
+  type: "single"
+  source: "real_exam"
+  difficulty: 2
+  stem: "在2024-05年高项考试中，关于系统架构设计的考查，以下说法正确的是？"
+  options:
+    - "A. 只考理论不考应用"
+    - "B. 以结合场景的应用考查为主，兼顾理论"
+    - "C. 只考计算题"
+    - "D. 不考案例"
+  answer: "B"
+  explanation: "高项2024-05年起基于第 4 版教材机考，考查以场景化应用为主，理论与实践结合。"
+  knowledge_point: "系统架构设计 真题"
+  exam_year: "2024-05"
+
+
+
+- question_id: "ch21-007"
+  chapter_id: "ch21"
+  section_id: "ch21-s3"
+  type: "single"
+  source: "real_exam"
+  difficulty: 2
+  stem: "某项目在系统架构设计方面做得不到位，导致项目风险加大。最可能的原因是？"
+  options:
+    - "A. 完全没有相关实践"
+    - "B. 有实践但未系统化、未对齐战略"
+    - "C. 预算太少"
+    - "D. 团队太大"
+  answer: "B"
+  explanation: "系统架构设计实践需要系统化、规范化、对齐组织战略。零散的、孤立的实践难以持续产生价值。"
+  knowledge_point: "系统架构设计 真题"
+  exam_year: "2024-05"
+
+
+
+- question_id: "ch21-008"
+  chapter_id: "ch21"
+  section_id: "ch21-s3"
+  type: "single"
+  source: "real_exam"
+  difficulty: 2
+  stem: "以下关于系统架构设计领域常见最佳实践的说法，正确的是？"
+  options:
+    - "A. 不需要文档"
+    - "B. 结合标准框架、文档化、持续改进"
+    - "C. 一次性做完不用更新"
+    - "D. 只靠工具不靠人"
+  answer: "B"
+  explanation: "系统架构设计的最佳实践：结合标准框架（如 PMBOK/PRINCE2/等保）、过程文档化、定期评估改进。"
+  knowledge_point: "系统架构设计 真题"
+  exam_year: "2024-05"
+
+
+
+- question_id: "ch21-009"
+  chapter_id: "ch21"
+  section_id: "ch21-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "系统架构设计中，MVC 模式的三个部分是？"
+  options:
+    - "A. 模型/视图/控制器"
+    - "B. 模块/视图/组件"
+    - "C. 消息/视图/容器"
+    - "D. 模型/虚拟/控制"
+  answer: "A"
+  explanation: "MVC（Model-View-Controller）架构模式：Model（数据和业务逻辑）、View（用户界面）、Controller（处理请求、协调 Model 和 View）。"
+  knowledge_point: "系统架构设计 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch21-010"
+  chapter_id: "ch21"
+  section_id: "ch21-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "微服务架构与单体架构的主要区别是？"
+  options:
+    - "A. 单体更灵活"
+    - "B. 微服务把应用拆成一组小服务，独立部署、技术异构"
+    - "C. 微服务更简单"
+    - "D. 两者部署方式完全相同"
+  answer: "B"
+  explanation: "微服务架构：把单体应用拆成一组围绕业务能力的小型服务，独立部署、独立扩缩容、可使用不同技术栈。缺点是分布式带来的复杂性。"
+  knowledge_point: "系统架构设计 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch21-011"
+  chapter_id: "ch21"
+  section_id: "ch21-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "以下关于高可用架构的说法，正确的是？"
+  options:
+    - "A. 只用一台高配服务器"
+    - "B. 通过冗余、集群、故障转移等手段减少单点故障"
+    - "C. 高可用就是高性能"
+    - "D. 不需要监控"
+  answer: "B"
+  explanation: "高可用（HA）：通过冗余（多副本）、集群、负载均衡、故障转移等手段消除单点故障、降低停机时间。可用性≠高性能，但都关注架构质量。"
+  knowledge_point: "系统架构设计 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch21-012"
+  chapter_id: "ch21"
+  section_id: "ch21-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "SOA 架构的核心思想是？"
+  options:
+    - "A. 用 SOAP 协议"
+    - "B. 把业务能力封装为可重用的服务，通过服务总线（ESB）松耦合集成"
+    - "C. 只能用 Java 实现"
+    - "D. 就是微服务"
+  answer: "B"
+  explanation: "SOA（面向服务架构）：把业务能力封装为标准化服务，通过企业服务总线（ESB）松耦合集成。微服务可看作 SOA 的轻量化实现。"
+  knowledge_point: "系统架构设计 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch21-013"
+  chapter_id: "ch21"
+  section_id: "ch21-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "以下关于架构评估的说法，不正确的是？"
+  options:
+    - "A. 只看性能指标"
+    - "B. 从功能性、质量属性（性能/安全/可维护性）、成本等多维度评估"
+    - "C. 可采用 ATAM 方法"
+    - "D. 架构应定期评估和演进"
+  answer: "A"
+  explanation: "架构评估是多维度的：功能性、质量属性（性能/安全/可用性/可维护性）、成本、技术债务等。ATAM 是常用的架构权衡分析方法。"
+  knowledge_point: "系统架构设计 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch21-014"
+  chapter_id: "ch21"
+  section_id: "ch21-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "系统架构设计领域常见的挑战或痛点不包括？"
+  options:
+    - "A. 需求不清、职责不明"
+    - "B. 技术选型失误"
+    - "C. 没有挑战"
+    - "D. 跨部门协同困难"
+  answer: "C"
+  explanation: "系统架构设计实践必然面临挑战，包括需求、技术、组织、流程、资源等方面。"
+  knowledge_point: "系统架构设计 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch21-015"
+  chapter_id: "ch21"
+  section_id: "ch21-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "系统架构设计与相关领域的边界和关系，以下说法正确的是？"
+  options:
+    - "A. 与其他领域完全独立"
+    - "B. 与上下游领域紧密关联，需要协同"
+    - "C. 只竞争不合作"
+    - "D. 没有边界"
+  answer: "B"
+  explanation: "系统架构设计是系统工程的一部分，与上下游领域紧密关联、需要协同配合。"
+  knowledge_point: "系统架构设计 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch21-016"
+  chapter_id: "ch21"
+  section_id: "ch21-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "以下哪个是系统架构设计领域的典型工具或方法？"
+  options:
+    - "A. 拍脑袋决策"
+    - "B. 业界公认的方法论、框架或标准"
+    - "C. 完全随机"
+    - "D. 只有一种工具"
+  answer: "B"
+  explanation: "系统架构设计领域有成熟的方法论、框架和工具（如 PMBOK、ISO、敏捷框架等）。"
+  knowledge_point: "系统架构设计 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch21-017"
+  chapter_id: "ch21"
+  section_id: "ch21-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "系统架构设计领域的量化指标通常不包括？"
+  options:
+    - "A. 关键绩效指标（KPI）"
+    - "B. 过程度量"
+    - "C. 纯主观感觉"
+    - "D. 质量指标"
+  answer: "C"
+  explanation: "系统架构设计应建立可量化的指标体系（进度/质量/成本/风险等），而非主观判断。"
+  knowledge_point: "系统架构设计 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch21-018"
+  chapter_id: "ch21"
+  section_id: "ch21-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "以下关于系统架构设计风险的说法，正确的是？"
+  options:
+    - "A. 不需要识别风险"
+    - "B. 主动识别、评估、应对、监控风险"
+    - "C. 风险只靠运气"
+    - "D. 风险不可管理"
+  answer: "B"
+  explanation: "系统架构设计需要主动进行风险管理：识别→评估→应对→监控，形成闭环。"
+  knowledge_point: "系统架构设计 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch21-019"
+  chapter_id: "ch21"
+  section_id: "ch21-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "系统架构设计实践成功的关键因素不包括？"
+  options:
+    - "A. 领导支持和资源保障"
+    - "B. 合理的流程和方法论"
+    - "C. 完全没有规划"
+    - "D. 人才和能力"
+  answer: "C"
+  explanation: "系统架构设计成功需要：战略对齐、领导支持、合理流程、人才保障、持续改进。"
+  knowledge_point: "系统架构设计 综合"
+  exam_year: ""
+
+

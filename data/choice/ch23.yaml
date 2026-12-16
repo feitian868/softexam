@@ -1,0 +1,360 @@
+- question_id: "ch23-001"
+  chapter_id: "ch23"
+  section_id: "ch23-s1"
+  type: "single"
+  source: "chapter"
+  difficulty: 1
+  stem: "消息中间件的主要作用是？"
+  options:
+    - "A. 加速数据库查询"
+    - "B. 在分布式系统中实现异步消息传递和解耦"
+    - "C. 加密网络通信"
+    - "D. 管理服务器硬件"
+  answer: "B"
+  explanation: "消息中间件如RabbitMQ、Kafka，实现应用间异步解耦和可靠消息传递。"
+  knowledge_point: "消息中间件"
+  exam_year: ""
+
+
+
+- question_id: "ch23-002"
+  chapter_id: "ch23"
+  section_id: "ch23-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 1
+  stem: "ESB（企业服务总线）主要用于什么场景？"
+  options:
+    - "A. 数据库备份"
+    - "B. 集成异构系统，实现服务间的通信与协议转换"
+    - "C. 网络防火墙"
+    - "D. 硬件虚拟化"
+  answer: "B"
+  explanation: "ESB是SOA架构的核心，提供协议转换、消息路由、服务编排等集成能力。"
+  knowledge_point: "SOA与ESB"
+  exam_year: ""
+
+
+
+- question_id: "ch23-003"
+  chapter_id: "ch23"
+  section_id: "ch23-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 2
+  stem: "微服务架构下，服务间通信主要采用哪种方式？"
+  options:
+    - "A. 数据库直连"
+    - "B. 同步的REST/gRPC或异步的消息队列"
+    - "C. 共享内存"
+    - "D. 文件传输"
+  answer: "B"
+  explanation: "微服务间通过REST API、gRPC进行同步调用，或通过消息队列进行异步通信。"
+  knowledge_point: "微服务集成"
+  exam_year: ""
+
+
+
+- question_id: "ch23-004"
+  chapter_id: "ch23"
+  section_id: "ch23-s1"
+  type: "single"
+  source: "chapter"
+  difficulty: 1
+  stem: "关于中间件与集成技术的基本概念，以下说法正确的是？"
+  options:
+    - "A. 定义就是规范，不同组织完全一致"
+    - "B. 不同行业/标准可能有差异，核心内涵一致"
+    - "C. 只适用于政府项目"
+    - "D. 不需要结合实际"
+  answer: "B"
+  explanation: "中间件与集成技术作为一个领域，不同行业、标准体系的定义可能有差异，但核心内涵是一致的。项目中应结合行业标准和组织实际理解。"
+  knowledge_point: "中间件与集成技术 基础"
+  exam_year: ""
+
+
+
+- question_id: "ch23-005"
+  chapter_id: "ch23"
+  section_id: "ch23-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 1
+  stem: "以下不属于中间件与集成技术领域实践范畴的是？"
+  options:
+    - "A. 规划与标准化"
+    - "B. 实施与运行"
+    - "C. 评估与改进"
+    - "D. 随机执行不做规划"
+  answer: "D"
+  explanation: "中间件与集成技术领域的实践应遵循规划→实施→评估→改进的 PDCA 循环。随机执行不做规划不是规范的实践方式。"
+  knowledge_point: "中间件与集成技术 基础"
+  exam_year: ""
+
+
+
+- question_id: "ch23-006"
+  chapter_id: "ch23"
+  section_id: "ch23-s2"
+  type: "single"
+  source: "real_exam"
+  difficulty: 2
+  stem: "在2024-05年高项考试中，关于中间件与集成技术的考查，以下说法正确的是？"
+  options:
+    - "A. 只考理论不考应用"
+    - "B. 以结合场景的应用考查为主，兼顾理论"
+    - "C. 只考计算题"
+    - "D. 不考案例"
+  answer: "B"
+  explanation: "高项2024-05年起基于第 4 版教材机考，考查以场景化应用为主，理论与实践结合。"
+  knowledge_point: "中间件与集成技术 真题"
+  exam_year: "2024-05"
+
+
+
+- question_id: "ch23-007"
+  chapter_id: "ch23"
+  section_id: "ch23-s2"
+  type: "single"
+  source: "real_exam"
+  difficulty: 2
+  stem: "某项目在中间件与集成技术方面做得不到位，导致项目风险加大。最可能的原因是？"
+  options:
+    - "A. 完全没有相关实践"
+    - "B. 有实践但未系统化、未对齐战略"
+    - "C. 预算太少"
+    - "D. 团队太大"
+  answer: "B"
+  explanation: "中间件与集成技术实践需要系统化、规范化、对齐组织战略。零散的、孤立的实践难以持续产生价值。"
+  knowledge_point: "中间件与集成技术 真题"
+  exam_year: "2024-05"
+
+
+
+- question_id: "ch23-008"
+  chapter_id: "ch23"
+  section_id: "ch23-s2"
+  type: "single"
+  source: "real_exam"
+  difficulty: 2
+  stem: "以下关于中间件与集成技术领域常见最佳实践的说法，正确的是？"
+  options:
+    - "A. 不需要文档"
+    - "B. 结合标准框架、文档化、持续改进"
+    - "C. 一次性做完不用更新"
+    - "D. 只靠工具不靠人"
+  answer: "B"
+  explanation: "中间件与集成技术的最佳实践：结合标准框架（如 PMBOK/PRINCE2/等保）、过程文档化、定期评估改进。"
+  knowledge_point: "中间件与集成技术 真题"
+  exam_year: "2024-05"
+
+
+
+- question_id: "ch23-009"
+  chapter_id: "ch23"
+  section_id: "ch23-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "消息中间件（MQ）的主要作用是？"
+  options:
+    - "A. 存储文件"
+    - "B. 在分布式系统中异步传递消息、解耦生产者和消费者"
+    - "C. 做计算加速"
+    - "D. 替代数据库"
+  answer: "B"
+  explanation: "消息队列（MQ，如 RabbitMQ/Kafka/RocketMQ）：在分布式系统中异步传递消息、解耦生产者和消费者、削峰填谷。"
+  knowledge_point: "中间件与集成技术 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch23-010"
+  chapter_id: "ch23"
+  section_id: "ch23-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "企业服务总线（ESB）的主要功能是？"
+  options:
+    - "A. 计算业务逻辑"
+    - "B. 系统集成的中间层：消息路由、协议转换、数据转换、服务编排"
+    - "C. 存储用户数据"
+    - "D. 做前端渲染"
+  answer: "B"
+  explanation: "ESB（企业服务总线）是 SOA 的核心中间件：系统集成枢纽，提供消息路由、协议转换、数据转换、服务编排、安全等能力。"
+  knowledge_point: "中间件与集成技术 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch23-011"
+  chapter_id: "ch23"
+  section_id: "ch23-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "以下关于 API 网关的说法，不正确的是？"
+  options:
+    - "A. 统一入口、路由转发"
+    - "B. 负载均衡、限流熔断"
+    - "C. 做前端页面渲染"
+    - "D. 认证鉴权、日志监控"
+  answer: "C"
+  explanation: "API 网关（如 Kong/Spring Cloud Gateway）：微服务统一入口，负责路由、限流、熔断、认证、日志、监控等。不做前端渲染。"
+  knowledge_point: "中间件与集成技术 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch23-012"
+  chapter_id: "ch23"
+  section_id: "ch23-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "RPC（远程过程调用）与 REST 的主要区别是？"
+  options:
+    - "A. REST 更快"
+    - "B. RPC 像调用本地函数，REST 基于 HTTP + 资源定位"
+    - "C. 两者使用相同协议"
+    - "D. RPC 只能用 Java"
+  answer: "B"
+  explanation: "RPC（gRPC/Dubbo）像调用本地函数（同步/异步）；REST 基于 HTTP 协议、面向资源、无状态、松耦合。REST 更通用，RPC 性能更高。"
+  knowledge_point: "中间件与集成技术 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch23-013"
+  chapter_id: "ch23"
+  section_id: "ch23-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "以下关于分布式缓存的说法，正确的是？"
+  options:
+    - "A. 只能用本机内存"
+    - "B. Redis 等分布式缓存可跨节点缓存、降低数据库压力"
+    - "C. 缓存数据永远不会过期"
+    - "D. 缓存与数据库数据不需要一致"
+  answer: "B"
+  explanation: "分布式缓存（Redis/Memcached）：跨节点共享、缓存热点数据、降低数据库压力。需要考虑缓存策略（过期/淘汰）和与数据库的一致性问题。"
+  knowledge_point: "中间件与集成技术 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch23-014"
+  chapter_id: "ch23"
+  section_id: "ch23-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "中间件与集成技术领域常见的挑战或痛点不包括？"
+  options:
+    - "A. 需求不清、职责不明"
+    - "B. 技术选型失误"
+    - "C. 没有挑战"
+    - "D. 跨部门协同困难"
+  answer: "C"
+  explanation: "中间件与集成技术实践必然面临挑战，包括需求、技术、组织、流程、资源等方面。"
+  knowledge_point: "中间件与集成技术 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch23-015"
+  chapter_id: "ch23"
+  section_id: "ch23-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "中间件与集成技术与相关领域的边界和关系，以下说法正确的是？"
+  options:
+    - "A. 与其他领域完全独立"
+    - "B. 与上下游领域紧密关联，需要协同"
+    - "C. 只竞争不合作"
+    - "D. 没有边界"
+  answer: "B"
+  explanation: "中间件与集成技术是系统工程的一部分，与上下游领域紧密关联、需要协同配合。"
+  knowledge_point: "中间件与集成技术 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch23-016"
+  chapter_id: "ch23"
+  section_id: "ch23-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "以下哪个是中间件与集成技术领域的典型工具或方法？"
+  options:
+    - "A. 拍脑袋决策"
+    - "B. 业界公认的方法论、框架或标准"
+    - "C. 完全随机"
+    - "D. 只有一种工具"
+  answer: "B"
+  explanation: "中间件与集成技术领域有成熟的方法论、框架和工具（如 PMBOK、ISO、敏捷框架等）。"
+  knowledge_point: "中间件与集成技术 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch23-017"
+  chapter_id: "ch23"
+  section_id: "ch23-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "中间件与集成技术领域的量化指标通常不包括？"
+  options:
+    - "A. 关键绩效指标（KPI）"
+    - "B. 过程度量"
+    - "C. 纯主观感觉"
+    - "D. 质量指标"
+  answer: "C"
+  explanation: "中间件与集成技术应建立可量化的指标体系（进度/质量/成本/风险等），而非主观判断。"
+  knowledge_point: "中间件与集成技术 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch23-018"
+  chapter_id: "ch23"
+  section_id: "ch23-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "以下关于中间件与集成技术风险的说法，正确的是？"
+  options:
+    - "A. 不需要识别风险"
+    - "B. 主动识别、评估、应对、监控风险"
+    - "C. 风险只靠运气"
+    - "D. 风险不可管理"
+  answer: "B"
+  explanation: "中间件与集成技术需要主动进行风险管理：识别→评估→应对→监控，形成闭环。"
+  knowledge_point: "中间件与集成技术 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch23-019"
+  chapter_id: "ch23"
+  section_id: "ch23-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "中间件与集成技术实践成功的关键因素不包括？"
+  options:
+    - "A. 领导支持和资源保障"
+    - "B. 合理的流程和方法论"
+    - "C. 完全没有规划"
+    - "D. 人才和能力"
+  answer: "C"
+  explanation: "中间件与集成技术成功需要：战略对齐、领导支持、合理流程、人才保障、持续改进。"
+  knowledge_point: "中间件与集成技术 综合"
+  exam_year: ""
+
+

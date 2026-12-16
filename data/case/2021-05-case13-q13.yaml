@@ -1,0 +1,48 @@
+question_id: "2021-05-case13-q13"
+source: "2021 年上半年高项案例十三第 1 问"
+stem: |
+  某高速公路收费系统项目，承建方项目经理吴某在项目章程中承诺 18 个月完工，
+    但立项时既没有详细需求也没有资源评估。项目进行到第 6 个月时，
+    需求变更频繁、关键技术选型错误、项目组成员流失 4 人。
+    甲方派出的监理解聘吴某，要求立即整改并重新提交计划。
+    吴某声称"不可抗力"，要求延长工期和增加预算，但无法提供任何文件支撑。
+stem_anchors:
+  - "承诺 18 个月完工"
+  - "没有详细需求没有资源评估"
+  - "需求变更频繁"
+  - "技术选型错误"
+  - "成员流失 4 人"
+  - "声称不可抗力无法提供支撑文件"
+points:
+  - point_id: "integration_charter_wrong"
+    error_type: "错流程"
+    core_terms: ["项目章程", "立项评估"]
+    logic_terms: ["没有评估", "不严谨"]
+    synonym_accept: ["项目章程", "立项评估"]
+    synonym_reject: []
+    context_anchors_required: 1
+    score: 5
+  - point_id: "procurement_change_no_doc"
+    error_type: "错流程"
+    core_terms: ["变更记录", "书面申请"]
+    logic_terms: ["没有", "无法提供"]
+    synonym_accept: ["变更记录", "书面申请"]
+    synonym_reject: []
+    context_anchors_required: 1
+    score: 5
+  - point_id: "resource_management"
+    error_type: "错ITTO"
+    core_terms: ["资源管理计划", "团队建设"]
+    logic_terms: ["没有", "忽略"]
+    synonym_accept: ["资源管理计划", "团队建设"]
+    synonym_reject: []
+    context_anchors_required: 0
+    score: 4
+  - point_id: "schedule_baseline"
+    error_type: "错概念"
+    core_terms: ["进度基准", "计划基准"]
+    logic_terms: ["没有", "随意", "不严肃"]
+    synonym_accept: ["进度基准", "计划基准"]
+    synonym_reject: []
+    context_anchors_required: 0
+    score: 4

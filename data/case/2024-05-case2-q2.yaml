@@ -1,0 +1,37 @@
+question_id: "2024-05-case2-q2"
+source: "2024 年上半年高项案例二第 2 问"
+stem: |
+  某系统集成项目，项目经理张某在制定进度计划时，为了缩短工期，将原本按顺序进行的需求分析和系统设计两个阶段
+  安排为并行执行。项目执行中发现，由于需求尚未稳定就开始设计，导致设计方案多次返工，
+  实际工期反而比原计划延长了两周，团队士气也受到影响。
+stem_anchors:
+  - "缩短工期"
+  - "需求分析和系统设计两个阶段"
+  - "并行执行"
+  - "需求尚未稳定就开始设计"
+  - "设计方案多次返工"
+points:
+  - point_id: "schedule_crashing_vs_fasttrack"
+    error_type: "错工具"
+    core_terms: ["快速跟进", "赶工"]
+    logic_terms: ["不当", "误用", "错误使用", "不合理"]
+    synonym_accept: ["fast tracking", "crashing", "进度压缩技术"]
+    synonym_reject: []
+    context_anchors_required: 1
+    score: 5
+  - point_id: "schedule_sequential_dep"
+    error_type: "错情景"
+    core_terms: ["活动依赖关系", "FS 关系", "强制依赖"]
+    logic_terms: ["违反", "忽视", "没有考虑"]
+    synonym_accept: ["前置依赖", "紧前紧后"]
+    synonym_reject: []
+    context_anchors_required: 1
+    score: 4
+  - point_id: "schedule_replan"
+    error_type: "错流程"
+    core_terms: ["进度基准", "进度变更控制"]
+    logic_terms: ["没有更新", "未修改", "缺少", "未执行"]
+    synonym_accept: ["进度计划更新", "基准变更"]
+    synonym_reject: []
+    context_anchors_required: 0
+    score: 3

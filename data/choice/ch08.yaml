@@ -1,0 +1,455 @@
+- question_id: "ch08-001"
+  chapter_id: "ch08"
+  section_id: "ch08-s1"
+  type: "single"
+  source: "chapter"
+  difficulty: 1
+  stem: "项目章程由谁签署发布？"
+  options:
+    - "A. 项目经理"
+    - "B. 项目发起人"
+    - "C. 项目团队成员"
+    - "D. 职能经理"
+  answer: "B"
+  explanation: "项目章程由项目发起人签署，正式授权项目经理动用组织资源开展项目。"
+  knowledge_point: "项目章程内容"
+  exam_year: ""
+
+
+
+- question_id: "ch08-002"
+  chapter_id: "ch08"
+  section_id: "ch08-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 1
+  stem: "实施整体变更控制过程中，变更请求首先需要做什么？"
+  options:
+    - "A. 立即执行变更"
+    - "B. 记录变更并进行影响分析"
+    - "C. 通知所有干系人"
+    - "D. 更新项目基准"
+  answer: "B"
+  explanation: "变更请求应先记录并进行全面的影响分析，再提交CCB审批。"
+  knowledge_point: "整体变更控制"
+  exam_year: ""
+
+
+
+- question_id: "ch08-003"
+  chapter_id: "ch08"
+  section_id: "ch08-s5"
+  type: "single"
+  source: "chapter"
+  difficulty: 1
+  stem: "监控项目工作过程的主要输出是？"
+  options:
+    - "A. 项目管理计划"
+    - "B. 工作绩效报告"
+    - "C. 项目章程"
+    - "D. 经验教训登记册"
+  answer: "B"
+  explanation: "工作绩效报告是监控项目工作的核心输出，汇总项目整体绩效。"
+  knowledge_point: "绩效报告"
+  exam_year: ""
+
+
+
+- question_id: "ch08-004"
+  chapter_id: "ch08"
+  section_id: "ch08-s6"
+  type: "single"
+  source: "real_exam"
+  difficulty: 2
+  stem: "在软件集成项目中，客户提出增加一个原需求范围外的功能，项目经理应首先？"
+  options:
+    - "A. 直接接受客户要求并开发"
+    - "B. 拒绝客户的变更请求"
+    - "C. 记录变更请求并提交变更控制委员会审批"
+    - "D. 让开发团队自行决定"
+  answer: "C"
+  explanation: "所有变更都必须走正式变更流程，记录、分析影响后提交CCB审批。"
+  knowledge_point: "变更控制流程"
+  exam_year: "2024-05"
+
+
+
+- question_id: "ch08-005"
+  chapter_id: "ch08"
+  section_id: "ch08-s7"
+  type: "single"
+  source: "real_exam"
+  difficulty: 2
+  stem: "项目收尾时，经验教训登记册的更新应在哪个阶段完成？"
+  options:
+    - "A. 规划阶段"
+    - "B. 执行阶段"
+    - "C. 监控阶段"
+    - "D. 收尾阶段"
+  answer: "D"
+  explanation: "经验教训登记册在项目收尾阶段最终完善并存档，供未来项目参考。"
+  knowledge_point: "经验教训"
+  exam_year: "2024-05"
+
+
+
+- question_id: "ch08-006"
+  chapter_id: "ch08"
+  section_id: "ch08-s4"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "某信息化项目已进入执行阶段，客户多次口头要求新增功能，项目进度开始延迟。项目经理应该采取的最佳整合管理方案是？"
+  options:
+    - "A. 优先满足客户所有口头需求以维持关系"
+    - "B. 召开CCB评估所有变更，更新进度基准并重新分配资源"
+    - "C. 裁剪原有范围以挤出时间给新功能"
+    - "D. 申请延期交付以容纳所有新需求"
+  answer: "B"
+  explanation: "应通过CCB正式评估变更影响，批准后更新基准并同步资源计划，避免范围蔓延。"
+  knowledge_point: "变更控制与基准管理"
+  exam_year: ""
+
+
+
+- question_id: "ch08-007"
+  chapter_id: "ch08"
+  section_id: "ch08-s2"
+  type: "multiple"
+  source: "chapter"
+  difficulty: 3
+  stem: "以下关于整合管理的描述，正确的有哪些？"
+  options:
+    - "A. 制定项目管理计划是唯一正式的规划整合过程"
+    - "B. 滚动式规划允许对近期工作详细规划、远期工作粗略规划"
+    - "C. 项目章程一经发布就不能修改"
+    - "D. 整体变更控制确保所有变更都经过批准"
+  answer: "BD"
+  explanation: "滚动式规划是渐进明细的规划方式，整体变更控制是整合管理的核心保障。"
+  knowledge_point: "整合管理综合"
+  exam_year: ""
+
+
+
+- question_id: "ch08-008"
+  chapter_id: "ch08"
+  section_id: "ch08-s3"
+  type: "single"
+  source: "real_exam"
+  difficulty: 2
+  stem: "某项目执行期间，客户项目经理口头提出一项功能细节调整，开发负责人未经正式评估直接安排团队实施。两周后客户得知该变更将导致预算超支而要求撤回，此时项目经理应首先？"
+  options:
+    - "A. 责备开发负责人越权并回滚代码"
+    - "B. 记录此次未经控制的变更，提交CCB评估后续方案"
+    - "C. 直接满足客户撤回要求，不做记录"
+    - "D. 要求客户为变更造成的影响书面致歉"
+  answer: "B"
+  explanation: "无论变更结果如何，项目经理都应先记录再提交CCB评估，确保变更受控并留下审计轨迹。"
+  knowledge_point: "指导与管理项目工作 / 整体变更控制"
+  exam_year: "2024-05"
+
+
+
+- question_id: "ch08-009"
+  chapter_id: "ch08"
+  section_id: "ch08-s6"
+  type: "single"
+  source: "real_exam"
+  difficulty: 2
+  stem: "变更控制委员会（CCB）正式拒绝了一项重大变更请求，项目经理收到决议后应当？"
+  options:
+    - "A. 直接告知变更提出方其要求被否决即可"
+    - "B. 将拒绝决议书面通知相关方，并在变更日志和经验教训中归档"
+    - "C. 说服CCB重新考虑后再答复"
+    - "D. 暂时搁置该请求，等后续项目状态变化再处理"
+  answer: "B"
+  explanation: "CCB的决议无论批准还是拒绝，都必须书面通知、记录归档，确保过程可追溯。"
+  knowledge_point: "实施整体变更控制"
+  exam_year: "2024-05"
+
+
+
+- question_id: "ch08-010"
+  chapter_id: "ch08"
+  section_id: "ch08-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "某电商项目原定618大促前3天上线，运维团队上周提出服务器扩容15%的变更请求，理由是压测显示峰值QPS将突破当前容量30%。经评估，扩容需新增服务器采购费120万元（占总预算15%）且上线时间需推迟5天，可能错过大促流量红利。项目经理应采取的最优整合方案是？"
+  options:
+    - "A. 直接批准扩容，宁可推迟上线也要保障系统稳定"
+    - "B. 拒绝扩容，按照原计划上线，赌一把流量不会达到峰值"
+    - "C. 启动CCB紧急评估，综合大促收益、品牌风险、扩容成本三者权重后决策"
+    - "D. 自行决定采用云弹性扩容方案代替物理服务器采购，绕开变更流程"
+  answer: "C"
+  explanation: "整体变更控制要求综合考虑范围、时间、成本、风险、质量等多维度影响，通过CCB正式评估后做出最有利于项目目标的决策。"
+  knowledge_point: "指导与管理项目工作 / 整体变更控制多维度权衡"
+  exam_year: ""
+
+
+
+- question_id: "ch08-011"
+  chapter_id: "ch08"
+  section_id: "ch08-s5"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "某软件项目进入监控阶段，项目经理从工作绩效数据中发现：核心模块已完成80%但预算消耗已达85%，进度SPI=0.88。此时客户突然提前了验收日期两个月，项目经理应该如何整合监控工作以应对？"
+  options:
+    - "A. 只向客户报告SPI和CPI，要求增加预算后再讨论提前验收"
+    - "B. 更新工作绩效报告，综合分析进度压缩、成本纠偏、风险登记三个维度并提交CCB"
+    - "C. 立即指示团队加班赶工，不做正式变更申请"
+    - "D. 直接修改进度基准和成本基准以匹配新的验收日期"
+  answer: "B"
+  explanation: "监控项目工作需要将工作绩效数据转化为工作绩效报告，综合评估影响后通过正式变更流程处理基准变更请求。"
+  knowledge_point: "监控项目工作 / 工作绩效报告整合分析"
+  exam_year: ""
+
+
+
+- question_id: "ch08-012"
+  chapter_id: "ch08"
+  section_id: "ch08-s6"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "某大型信息系统项目，变更控制流程规定超过100万元的变更需由公司级CCB审批。开发过程中客户同时提出三项变更：变更A金额80万元但涉及新增接口影响三个子系统，变更B金额50万元影响一个子系统的安全模块，变更C金额10万元仅调整一个报表字段。项目经理应如何安排三项变更的审批优先级？"
+  options:
+    - "A. 按金额从大到小排序：A→B→C"
+    - "B. 按影响子系统数量排序：A→B→C"
+    - "C. 综合金额、影响范围、安全风险三维度评估后提交CCB批量审批"
+    - "D. 变更A因未超100万元门槛自行批准，B和C提交项目级CCB"
+  answer: "C"
+  explanation: "变更审批优先级需综合金额阈值、技术影响范围、安全合规风险等多维度评估，而非单一因素；三项变更应统一纳入CCB审议范围。"
+  knowledge_point: "实施整体变更控制 / 变更优先级与分级审批"
+  exam_year: ""
+
+
+
+- question_id: "ch08-013"
+  chapter_id: "ch08"
+  section_id: "ch08-s7"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "某项目因客户组织结构调整而提前终止，已完成的40%模块可以复用至客户新立项的系统A，剩余60%未开始。项目经理在结束项目时应做哪些整合收尾工作？"
+  options:
+    - "A. 只向客户提交已交付模块并解散团队"
+    - "B. 正式签署提前终止协议、归档所有文档、移交可复用资产、更新经验教训登记册"
+    - "C. 要求客户赔偿未完成部分的全部预算损失"
+    - "D. 将未完成的60%转由新系统A继续实施，不做正式收尾"
+  answer: "B"
+  explanation: "无论项目正常收尾还是提前终止，都需完整的整合管理收尾：正式确认收尾、文档归档、资产移交、经验教训总结。"
+  knowledge_point: "结束项目或阶段 / 提前终止项目的整合收尾"
+  exam_year: ""
+
+
+
+- question_id: "ch08-014"
+  chapter_id: "ch08"
+  section_id: "ch08-s6"
+  type: "single"
+  source: "chapter"
+  difficulty: 2
+  stem: "项目整合管理实践中\"以用户为中心\"的理念，以下说法正确的是？"
+  options:
+    - "A. 用户需求不重要"
+    - "B. 关注最终用户/干系人的真实需求和体验"
+    - "C. 只关注开发者"
+    - "D. 只看技术可行性"
+  answer: "B"
+  explanation: "项目整合管理应以用户/干系人为中心，关注其真实需求、使用体验和价值交付。"
+  knowledge_point: "项目整合管理 基础"
+  exam_year: ""
+
+
+
+- question_id: "ch08-015"
+  chapter_id: "ch08"
+  section_id: "ch08-s7"
+  type: "single"
+  source: "real_exam"
+  difficulty: 2
+  stem: "在2024-05年高项考试中，关于项目整合管理的考查特点是？"
+  options:
+    - "A. 只考理论"
+    - "B. 结合场景、理论与实践结合、突出应用"
+    - "C. 只考公式计算"
+    - "D. 完全不考案例"
+  answer: "B"
+  explanation: "高项机考改革后（2024-05起），考查以场景化应用为主，理论与实践结合。"
+  knowledge_point: "项目整合管理 真题"
+  exam_year: "2024-05"
+
+
+
+- question_id: "ch08-016"
+  chapter_id: "ch08"
+  section_id: "ch08-s7"
+  type: "single"
+  source: "real_exam"
+  difficulty: 2
+  stem: "某公司在项目整合管理方面做得不到位导致项目问题。根本原因最可能是？"
+  options:
+    - "A. 没有相关实践或只做表面功夫"
+    - "B. 预算绝对不够"
+    - "C. 人员绝对不足"
+    - "D. 技术绝对落后"
+  answer: "A"
+  explanation: "项目整合管理问题往往源于实践缺失、流程混乱、责任不清，而非资源绝对不足。"
+  knowledge_point: "项目整合管理 真题"
+  exam_year: "2024-05"
+
+
+
+- question_id: "ch08-017"
+  chapter_id: "ch08"
+  section_id: "ch08-s7"
+  type: "single"
+  source: "real_exam"
+  difficulty: 2
+  stem: "以下关于项目整合管理领域最佳实践的说法，正确的是？"
+  options:
+    - "A. 不需要文档化"
+    - "B. 结合标准、流程文档化、持续改进"
+    - "C. 一劳永逸"
+    - "D. 只靠工具"
+  answer: "B"
+  explanation: "项目整合管理最佳实践：结合标准框架、流程文档化、定期评估、持续改进。"
+  knowledge_point: "项目整合管理 真题"
+  exam_year: "2024-05"
+
+
+
+- question_id: "ch08-018"
+  chapter_id: "ch08"
+  section_id: "ch08-s7"
+  type: "single"
+  source: "real_exam"
+  difficulty: 2
+  stem: "项目整合管理在项目管理中通常属于哪个知识领域？"
+  options:
+    - "A. 不属于任何领域"
+    - "B. 属于 PMBOK 的相关知识领域"
+    - "C. 完全不属于项目管理"
+    - "D. 属于财务会计"
+  answer: "B"
+  explanation: "项目整合管理属于 PMBOK 第 4 版指南定义的相关知识领域，有系统的过程组和工具技术。"
+  knowledge_point: "项目整合管理 真题"
+  exam_year: "2024-05"
+
+
+
+- question_id: "ch08-019"
+  chapter_id: "ch08"
+  section_id: "ch08-s7"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "项目整合管理领域常见的挑战或痛点不包括？"
+  options:
+    - "A. 需求不清、职责不明"
+    - "B. 技术选型失误"
+    - "C. 没有挑战"
+    - "D. 跨部门协同困难"
+  answer: "C"
+  explanation: "项目整合管理实践必然面临挑战，包括需求、技术、组织、流程、资源等方面。"
+  knowledge_point: "项目整合管理 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch08-020"
+  chapter_id: "ch08"
+  section_id: "ch08-s7"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "项目整合管理与相关领域的边界和关系，以下说法正确的是？"
+  options:
+    - "A. 与其他领域完全独立"
+    - "B. 与上下游领域紧密关联，需要协同"
+    - "C. 只竞争不合作"
+    - "D. 没有边界"
+  answer: "B"
+  explanation: "项目整合管理是系统工程的一部分，与上下游领域紧密关联、需要协同配合。"
+  knowledge_point: "项目整合管理 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch08-021"
+  chapter_id: "ch08"
+  section_id: "ch08-s7"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "以下哪个是项目整合管理领域的典型工具或方法？"
+  options:
+    - "A. 拍脑袋决策"
+    - "B. 业界公认的方法论、框架或标准"
+    - "C. 完全随机"
+    - "D. 只有一种工具"
+  answer: "B"
+  explanation: "项目整合管理领域有成熟的方法论、框架和工具（如 PMBOK、ISO、敏捷框架等）。"
+  knowledge_point: "项目整合管理 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch08-022"
+  chapter_id: "ch08"
+  section_id: "ch08-s7"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "项目整合管理领域的量化指标通常不包括？"
+  options:
+    - "A. 关键绩效指标（KPI）"
+    - "B. 过程度量"
+    - "C. 纯主观感觉"
+    - "D. 质量指标"
+  answer: "C"
+  explanation: "项目整合管理应建立可量化的指标体系（进度/质量/成本/风险等），而非主观判断。"
+  knowledge_point: "项目整合管理 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch08-023"
+  chapter_id: "ch08"
+  section_id: "ch08-s7"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "以下关于项目整合管理风险的说法，正确的是？"
+  options:
+    - "A. 不需要识别风险"
+    - "B. 主动识别、评估、应对、监控风险"
+    - "C. 风险只靠运气"
+    - "D. 风险不可管理"
+  answer: "B"
+  explanation: "项目整合管理需要主动进行风险管理：识别→评估→应对→监控，形成闭环。"
+  knowledge_point: "项目整合管理 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch08-024"
+  chapter_id: "ch08"
+  section_id: "ch08-s7"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "项目整合管理实践成功的关键因素不包括？"
+  options:
+    - "A. 领导支持和资源保障"
+    - "B. 合理的流程和方法论"
+    - "C. 完全没有规划"
+    - "D. 人才和能力"
+  answer: "C"
+  explanation: "项目整合管理成功需要：战略对齐、领导支持、合理流程、人才保障、持续改进。"
+  knowledge_point: "项目整合管理 综合"
+  exam_year: ""
+
+

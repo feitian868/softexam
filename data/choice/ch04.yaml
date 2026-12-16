@@ -1,0 +1,360 @@
+- question_id: "ch04-001"
+  chapter_id: "ch04"
+  section_id: "ch04-s1"
+  type: "single"
+  source: "chapter"
+  difficulty: 1
+  stem: "企业资源计划系统的英文缩写是？"
+  options:
+    - "A. CRM"
+    - "B. ERP"
+    - "C. SCM"
+    - "D. DSS"
+  answer: "B"
+  explanation: "ERP即Enterprise Resource Planning，企业资源计划。"
+  knowledge_point: "典型信息系统"
+  exam_year: ""
+
+
+
+- question_id: "ch04-002"
+  chapter_id: "ch04"
+  section_id: "ch04-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 2
+  stem: "智能制造的核心特征不包括下列哪一项？"
+  options:
+    - "A. 高度自动化"
+    - "B. 实时数据驱动"
+    - "C. 纯人工决策"
+    - "D. 柔性生产"
+  answer: "C"
+  explanation: "智能制造强调数据驱动和智能决策，不是纯人工决策。"
+  knowledge_point: "智能制造"
+  exam_year: ""
+
+
+
+- question_id: "ch04-003"
+  chapter_id: "ch04"
+  section_id: "ch04-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 2
+  stem: "企业信息化规划中，业务架构与IT架构之间的关系是？"
+  options:
+    - "A. 相互独立"
+    - "B. 业务架构指导IT架构，IT架构支撑业务架构"
+    - "C. IT架构先行，业务架构跟进"
+    - "D. 两者无直接关系"
+  answer: "B"
+  explanation: "业务架构决定IT架构的建设方向，IT架构为业务目标提供支撑。"
+  knowledge_point: "信息化规划框架"
+  exam_year: ""
+
+
+
+- question_id: "ch04-004"
+  chapter_id: "ch04"
+  section_id: "ch04-s1"
+  type: "single"
+  source: "chapter"
+  difficulty: 1
+  stem: "关于企业信息化与两化融合的基本概念，以下说法正确的是？"
+  options:
+    - "A. 定义就是规范，不同组织完全一致"
+    - "B. 不同行业/标准可能有差异，核心内涵一致"
+    - "C. 只适用于政府项目"
+    - "D. 不需要结合实际"
+  answer: "B"
+  explanation: "企业信息化与两化融合作为一个领域，不同行业、标准体系的定义可能有差异，但核心内涵是一致的。项目中应结合行业标准和组织实际理解。"
+  knowledge_point: "企业信息化与两化融合 基础"
+  exam_year: ""
+
+
+
+- question_id: "ch04-005"
+  chapter_id: "ch04"
+  section_id: "ch04-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 1
+  stem: "以下不属于企业信息化与两化融合领域实践范畴的是？"
+  options:
+    - "A. 规划与标准化"
+    - "B. 实施与运行"
+    - "C. 评估与改进"
+    - "D. 随机执行不做规划"
+  answer: "D"
+  explanation: "企业信息化与两化融合领域的实践应遵循规划→实施→评估→改进的 PDCA 循环。随机执行不做规划不是规范的实践方式。"
+  knowledge_point: "企业信息化与两化融合 基础"
+  exam_year: ""
+
+
+
+- question_id: "ch04-006"
+  chapter_id: "ch04"
+  section_id: "ch04-s3"
+  type: "single"
+  source: "real_exam"
+  difficulty: 2
+  stem: "在2024-05年高项考试中，关于企业信息化与两化融合的考查，以下说法正确的是？"
+  options:
+    - "A. 只考理论不考应用"
+    - "B. 以结合场景的应用考查为主，兼顾理论"
+    - "C. 只考计算题"
+    - "D. 不考案例"
+  answer: "B"
+  explanation: "高项2024-05年起基于第 4 版教材机考，考查以场景化应用为主，理论与实践结合。"
+  knowledge_point: "企业信息化与两化融合 真题"
+  exam_year: "2024-05"
+
+
+
+- question_id: "ch04-007"
+  chapter_id: "ch04"
+  section_id: "ch04-s3"
+  type: "single"
+  source: "real_exam"
+  difficulty: 2
+  stem: "某项目在企业信息化与两化融合方面做得不到位，导致项目风险加大。最可能的原因是？"
+  options:
+    - "A. 完全没有相关实践"
+    - "B. 有实践但未系统化、未对齐战略"
+    - "C. 预算太少"
+    - "D. 团队太大"
+  answer: "B"
+  explanation: "企业信息化与两化融合实践需要系统化、规范化、对齐组织战略。零散的、孤立的实践难以持续产生价值。"
+  knowledge_point: "企业信息化与两化融合 真题"
+  exam_year: "2024-05"
+
+
+
+- question_id: "ch04-008"
+  chapter_id: "ch04"
+  section_id: "ch04-s3"
+  type: "single"
+  source: "real_exam"
+  difficulty: 2
+  stem: "以下关于企业信息化与两化融合领域常见最佳实践的说法，正确的是？"
+  options:
+    - "A. 不需要文档"
+    - "B. 结合标准框架、文档化、持续改进"
+    - "C. 一次性做完不用更新"
+    - "D. 只靠工具不靠人"
+  answer: "B"
+  explanation: "企业信息化与两化融合的最佳实践：结合标准框架（如 PMBOK/PRINCE2/等保）、过程文档化、定期评估改进。"
+  knowledge_point: "企业信息化与两化融合 真题"
+  exam_year: "2024-05"
+
+
+
+- question_id: "ch04-009"
+  chapter_id: "ch04"
+  section_id: "ch04-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "两化融合指的是？"
+  options:
+    - "A. 信息化和城镇化融合"
+    - "B. 信息化和工业化深度融合"
+    - "C. 工业化和农业化融合"
+    - "D. 信息化和国际化融合"
+  answer: "B"
+  explanation: "两化融合=信息化和工业化深度融合，是我国新型工业化道路的核心战略。"
+  knowledge_point: "企业信息化与两化融合 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch04-010"
+  chapter_id: "ch04"
+  section_id: "ch04-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "企业信息化规划中，战略对齐的主要方法是？"
+  options:
+    - "A. BSC（平衡计分卡）+ ITIL"
+    - "B. SWOT + PEST"
+    - "C. BSC + IT投资组合管理"
+    - "D. 只看财务报表"
+  answer: "C"
+  explanation: "企业信息化战略对齐常用 BSC（平衡计分卡）+ IT投资组合管理 + COBIT，确保 IT 投资服务于业务目标。"
+  knowledge_point: "企业信息化与两化融合 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch04-011"
+  chapter_id: "ch04"
+  section_id: "ch04-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "ERP 系统的核心模块通常不包括？"
+  options:
+    - "A. 财务管理"
+    - "B. 供应链管理"
+    - "C. 客户关系管理（CRM）"
+    - "D. 高级计划排产（APS）"
+  answer: "C"
+  explanation: "ERP 核心模块：财务、采购、生产、销售、库存、HR。CRM 通常独立，APS 是生产的高级扩展。"
+  knowledge_point: "企业信息化与两化融合 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch04-012"
+  chapter_id: "ch04"
+  section_id: "ch04-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "制造业数字化转型中，\"数字孪生\"的应用是？"
+  options:
+    - "A. 用数字化方式复制物理产品/工厂实现模拟和优化"
+    - "B. 用虚拟人物做客服"
+    - "C. 把所有数据搬到云端"
+    - "D. 用区块链存储全部生产数据"
+  answer: "A"
+  explanation: "数字孪生（Digital Twin）：为物理实体创建高精度数字副本，实时同步、仿真预测、优化决策。"
+  knowledge_point: "企业信息化与两化融合 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch04-013"
+  chapter_id: "ch04"
+  section_id: "ch04-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "企业信息化建设中，\"信息孤岛\"问题的主要原因是？"
+  options:
+    - "A. 系统技术栈完全相同"
+    - "B. 各部门独立建设、数据标准不统一、缺少集成规划"
+    - "C. 数据量太少"
+    - "D. 网络太慢"
+  answer: "B"
+  explanation: "信息孤岛根因：各部门独立建设、技术栈多样、数据标准不统一、缺少顶层集成规划，导致数据无法共享。"
+  knowledge_point: "企业信息化与两化融合 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch04-014"
+  chapter_id: "ch04"
+  section_id: "ch04-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "企业信息化与两化融合领域常见的挑战或痛点不包括？"
+  options:
+    - "A. 需求不清、职责不明"
+    - "B. 技术选型失误"
+    - "C. 没有挑战"
+    - "D. 跨部门协同困难"
+  answer: "C"
+  explanation: "企业信息化与两化融合实践必然面临挑战，包括需求、技术、组织、流程、资源等方面。"
+  knowledge_point: "企业信息化与两化融合 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch04-015"
+  chapter_id: "ch04"
+  section_id: "ch04-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "企业信息化与两化融合与相关领域的边界和关系，以下说法正确的是？"
+  options:
+    - "A. 与其他领域完全独立"
+    - "B. 与上下游领域紧密关联，需要协同"
+    - "C. 只竞争不合作"
+    - "D. 没有边界"
+  answer: "B"
+  explanation: "企业信息化与两化融合是系统工程的一部分，与上下游领域紧密关联、需要协同配合。"
+  knowledge_point: "企业信息化与两化融合 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch04-016"
+  chapter_id: "ch04"
+  section_id: "ch04-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "以下哪个是企业信息化与两化融合领域的典型工具或方法？"
+  options:
+    - "A. 拍脑袋决策"
+    - "B. 业界公认的方法论、框架或标准"
+    - "C. 完全随机"
+    - "D. 只有一种工具"
+  answer: "B"
+  explanation: "企业信息化与两化融合领域有成熟的方法论、框架和工具（如 PMBOK、ISO、敏捷框架等）。"
+  knowledge_point: "企业信息化与两化融合 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch04-017"
+  chapter_id: "ch04"
+  section_id: "ch04-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "企业信息化与两化融合领域的量化指标通常不包括？"
+  options:
+    - "A. 关键绩效指标（KPI）"
+    - "B. 过程度量"
+    - "C. 纯主观感觉"
+    - "D. 质量指标"
+  answer: "C"
+  explanation: "企业信息化与两化融合应建立可量化的指标体系（进度/质量/成本/风险等），而非主观判断。"
+  knowledge_point: "企业信息化与两化融合 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch04-018"
+  chapter_id: "ch04"
+  section_id: "ch04-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "以下关于企业信息化与两化融合风险的说法，正确的是？"
+  options:
+    - "A. 不需要识别风险"
+    - "B. 主动识别、评估、应对、监控风险"
+    - "C. 风险只靠运气"
+    - "D. 风险不可管理"
+  answer: "B"
+  explanation: "企业信息化与两化融合需要主动进行风险管理：识别→评估→应对→监控，形成闭环。"
+  knowledge_point: "企业信息化与两化融合 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch04-019"
+  chapter_id: "ch04"
+  section_id: "ch04-s3"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "企业信息化与两化融合实践成功的关键因素不包括？"
+  options:
+    - "A. 领导支持和资源保障"
+    - "B. 合理的流程和方法论"
+    - "C. 完全没有规划"
+    - "D. 人才和能力"
+  answer: "C"
+  explanation: "企业信息化与两化融合成功需要：战略对齐、领导支持、合理流程、人才保障、持续改进。"
+  knowledge_point: "企业信息化与两化融合 综合"
+  exam_year: ""
+
+

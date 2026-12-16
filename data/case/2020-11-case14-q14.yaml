@@ -1,0 +1,48 @@
+question_id: "2020-11-case14-q14"
+source: "2020 年下半年高项案例十四第 1 问"
+stem: |
+  某智慧城市大数据平台项目，涉及公安、交通、环保、民生四个政府部门的数据接入。
+    项目经理陈某要求各部门自行提供接口文档，但四个部门的文档格式各不相同，
+    有的甚至连字段定义都缺失。项目进入开发阶段后，接口联调发现 40% 的数据字段类型不匹配、
+    20% 的数据无法按时获取。项目进度延误 4 个月，成本超支 30%。
+    甲方领导批评陈某"没有做好前置工作"，陈某反驳说"这些部门配合太差"。
+stem_anchors:
+  - "要求各部门自行提供接口文档"
+  - "四个部门文档格式不同"
+  - "字段定义缺失"
+  - "40% 字段类型不匹配"
+  - "20% 数据无法按时获取"
+  - "进度延误 4 个月"
+points:
+  - point_id: "integration_interface_standard"
+    error_type: "错流程"
+    core_terms: ["接口规范", "数据标准"]
+    logic_terms: ["没有制定", "要求部门自行"]
+    synonym_accept: ["接口规范", "数据标准"]
+    synonym_reject: []
+    context_anchors_required: 1
+    score: 5
+  - point_id: "stakeholder_sync"
+    error_type: "错流程"
+    core_terms: ["干系人同步", "前置工作"]
+    logic_terms: ["没有做好", "要求自行"]
+    synonym_accept: ["干系人同步", "前置协调"]
+    synonym_reject: []
+    context_anchors_required: 1
+    score: 4
+  - point_id: "risk_interface"
+    error_type: "错ITTO"
+    core_terms: ["技术风险评估", "接口风险"]
+    logic_terms: ["没有评估", "忽略"]
+    synonym_accept: ["技术风险评估", "接口风险"]
+    synonym_reject: []
+    context_anchors_required: 0
+    score: 4
+  - point_id: "requirements_phase_gate"
+    error_type: "错流程"
+    core_terms: ["需求阶段", "阶段评审"]
+    logic_terms: ["没有评审", "提前进入开发"]
+    synonym_accept: ["阶段评审", "需求验证"]
+    synonym_reject: []
+    context_anchors_required: 1
+    score: 4

@@ -1,0 +1,18 @@
+<!--
+  GitHub Pages SPA 回退：
+  Pages 服务器只找实际存在的 .html 文件。刷新 /review 或直链访问时会 404。
+  这个 404.html 与 dist/index.html 内容一致，让 React Router 的 HashRouter 接管路由。
+  拷贝方式：在 vite build 之后把 dist/index.html 复制到 dist/404.html。
+-->
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="软考信息系统项目管理师（高项）纯前端备考工具 · 章节练习 · 真题 · 模拟考试 · FSRS 错题调度" />
+    <title>软考高项备考</title>
+    <!-- redirect to root and let React Router handle hash routing -->
+    <script>window.location.replace('/softexam-prep/' + window.location.hash)</script>
+  </head>
+  <body></body>
+</html>

@@ -1,0 +1,360 @@
+- question_id: "ch19-001"
+  chapter_id: "ch19"
+  section_id: "ch19-s1"
+  type: "single"
+  source: "chapter"
+  difficulty: 1
+  stem: "项目集管理的核心价值是什么？"
+  options:
+    - "A. 降低单个项目成本"
+    - "B. 通过协调管理多个关联项目，实现项目集层面的收益最大化"
+    - "C. 减少项目数量"
+    - "D. 简化组织架构"
+  answer: "B"
+  explanation: "项目集管理通过协同管理多个关联项目，获得单独管理无法实现的收益。"
+  knowledge_point: "项目集收益"
+  exam_year: ""
+
+
+
+- question_id: "ch19-002"
+  chapter_id: "ch19"
+  section_id: "ch19-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 1
+  stem: "项目组合管理的主要关注点是？"
+  options:
+    - "A. 单个项目的技术实现"
+    - "B. 最大化项目组合的战略价值与资源分配效率"
+    - "C. 项目团队的日常管理"
+    - "D. 具体的施工工艺"
+  answer: "B"
+  explanation: "项目组合管理从组织战略出发，选择和管理项目组合，确保资源最优配置。"
+  knowledge_point: "战略对齐"
+  exam_year: ""
+
+
+
+- question_id: "ch19-003"
+  chapter_id: "ch19"
+  section_id: "ch19-s1"
+  type: "single"
+  source: "chapter"
+  difficulty: 2
+  stem: "关于项目、项目集、项目组合的层级关系，下列说法正确的是？"
+  options:
+    - "A. 项目一定从属于某个项目集"
+    - "B. 项目集由多个相关项目组成，项目组合可以包含项目和项目集"
+    - "C. 项目组合和项目集是同一概念"
+    - "D. 项目集不包含项目"
+  answer: "B"
+  explanation: "项目集由关联项目组成，项目组合从战略层面管理多个项目集和独立项目。"
+  knowledge_point: "项目集治理"
+  exam_year: ""
+
+
+
+- question_id: "ch19-004"
+  chapter_id: "ch19"
+  section_id: "ch19-s1"
+  type: "single"
+  source: "chapter"
+  difficulty: 1
+  stem: "关于项目集与项目组合的基本概念，以下说法正确的是？"
+  options:
+    - "A. 定义就是规范，不同组织完全一致"
+    - "B. 不同行业/标准可能有差异，核心内涵一致"
+    - "C. 只适用于政府项目"
+    - "D. 不需要结合实际"
+  answer: "B"
+  explanation: "项目集与项目组合作为一个领域，不同行业、标准体系的定义可能有差异，但核心内涵是一致的。项目中应结合行业标准和组织实际理解。"
+  knowledge_point: "项目集与项目组合 基础"
+  exam_year: ""
+
+
+
+- question_id: "ch19-005"
+  chapter_id: "ch19"
+  section_id: "ch19-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 1
+  stem: "以下不属于项目集与项目组合领域实践范畴的是？"
+  options:
+    - "A. 规划与标准化"
+    - "B. 实施与运行"
+    - "C. 评估与改进"
+    - "D. 随机执行不做规划"
+  answer: "D"
+  explanation: "项目集与项目组合领域的实践应遵循规划→实施→评估→改进的 PDCA 循环。随机执行不做规划不是规范的实践方式。"
+  knowledge_point: "项目集与项目组合 基础"
+  exam_year: ""
+
+
+
+- question_id: "ch19-006"
+  chapter_id: "ch19"
+  section_id: "ch19-s2"
+  type: "single"
+  source: "real_exam"
+  difficulty: 2
+  stem: "在2024-05年高项考试中，关于项目集与项目组合的考查，以下说法正确的是？"
+  options:
+    - "A. 只考理论不考应用"
+    - "B. 以结合场景的应用考查为主，兼顾理论"
+    - "C. 只考计算题"
+    - "D. 不考案例"
+  answer: "B"
+  explanation: "高项2024-05年起基于第 4 版教材机考，考查以场景化应用为主，理论与实践结合。"
+  knowledge_point: "项目集与项目组合 真题"
+  exam_year: "2024-05"
+
+
+
+- question_id: "ch19-007"
+  chapter_id: "ch19"
+  section_id: "ch19-s2"
+  type: "single"
+  source: "real_exam"
+  difficulty: 2
+  stem: "某项目在项目集与项目组合方面做得不到位，导致项目风险加大。最可能的原因是？"
+  options:
+    - "A. 完全没有相关实践"
+    - "B. 有实践但未系统化、未对齐战略"
+    - "C. 预算太少"
+    - "D. 团队太大"
+  answer: "B"
+  explanation: "项目集与项目组合实践需要系统化、规范化、对齐组织战略。零散的、孤立的实践难以持续产生价值。"
+  knowledge_point: "项目集与项目组合 真题"
+  exam_year: "2024-05"
+
+
+
+- question_id: "ch19-008"
+  chapter_id: "ch19"
+  section_id: "ch19-s2"
+  type: "single"
+  source: "real_exam"
+  difficulty: 2
+  stem: "以下关于项目集与项目组合领域常见最佳实践的说法，正确的是？"
+  options:
+    - "A. 不需要文档"
+    - "B. 结合标准框架、文档化、持续改进"
+    - "C. 一次性做完不用更新"
+    - "D. 只靠工具不靠人"
+  answer: "B"
+  explanation: "项目集与项目组合的最佳实践：结合标准框架（如 PMBOK/PRINCE2/等保）、过程文档化、定期评估改进。"
+  knowledge_point: "项目集与项目组合 真题"
+  exam_year: "2024-05"
+
+
+
+- question_id: "ch19-009"
+  chapter_id: "ch19"
+  section_id: "ch19-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "项目集（Program）与项目（Project）的主要区别是？"
+  options:
+    - "A. 项目集规模更小"
+    - "B. 项目集是一组相关项目的协调管理，项目是临时的独特活动"
+    - "C. 两者完全相同"
+    - "D. 项目集不产出可交付成果"
+  answer: "B"
+  explanation: "项目：临时的、独特的、产出可交付成果的活动；项目集：一组相关项目的协调管理以获得单个项目无法获得的收益；项目组合：为实现战略目标而管理的项目/项目集集合。"
+  knowledge_point: "项目集与项目组合 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch19-010"
+  chapter_id: "ch19"
+  section_id: "ch19-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "项目组合管理的核心目标是？"
+  options:
+    - "A. 管理单个项目的日常活动"
+    - "B. 对齐组织战略、优化资源分配、最大化项目组合价值"
+    - "C. 只监控项目进度"
+    - "D. 管理项目团队成员"
+  answer: "B"
+  explanation: "项目组合管理（PPM）：对齐组织战略目标、优先级排序、优化资源分配、风险统一管理、最大化整体价值，不介入单个项目日常管理。"
+  knowledge_point: "项目集与项目组合 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch19-011"
+  chapter_id: "ch19"
+  section_id: "ch19-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "项目集管理标准（PgMP）关注的是？"
+  options:
+    - "A. 单个项目的技术细节"
+    - "B. 多个相关项目的协调与收益交付"
+    - "C. 只做进度压缩"
+    - "D. 只管理项目文档"
+  answer: "B"
+  explanation: "PgMP（Program Management Professional）项目集管理专业人士，关注多个相关项目的协调、依赖管理、资源共享、收益交付。"
+  knowledge_point: "项目集与项目组合 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch19-012"
+  chapter_id: "ch19"
+  section_id: "ch19-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "以下关于战略项目办公室（PMO）的说法，正确的是？"
+  options:
+    - "A. 只负责采购"
+    - "B. 建立项目管理方法论、提供支持、对齐战略、报告状态"
+    - "C. 是项目团队的直接上级"
+    - "D. 只在项目收尾时工作"
+  answer: "B"
+  explanation: "战略型 PMO：建立标准方法论、提供项目管理支持与培训、对齐组织战略、向高层汇报项目状态、推动组织级改进。"
+  knowledge_point: "项目集与项目组合 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch19-013"
+  chapter_id: "ch19"
+  section_id: "ch19-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "项目组合选择的\"评分加权模型\"中，以下哪项是错误的？"
+  options:
+    - "A. 每个评估维度设权重"
+    - "B. 每个候选项目在每个维度打分"
+    - "C. 加权求和后排序选择"
+    - "D. 权重固定不能调整"
+  answer: "D"
+  explanation: "加权评分模型：设定评估维度和权重（可根据战略调整）→ 候选项目在各维度打分 → 加权求和排序 → 选择最优。权重应随战略变化定期调整。"
+  knowledge_point: "项目集与项目组合 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch19-014"
+  chapter_id: "ch19"
+  section_id: "ch19-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "项目集与项目组合领域常见的挑战或痛点不包括？"
+  options:
+    - "A. 需求不清、职责不明"
+    - "B. 技术选型失误"
+    - "C. 没有挑战"
+    - "D. 跨部门协同困难"
+  answer: "C"
+  explanation: "项目集与项目组合实践必然面临挑战，包括需求、技术、组织、流程、资源等方面。"
+  knowledge_point: "项目集与项目组合 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch19-015"
+  chapter_id: "ch19"
+  section_id: "ch19-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "项目集与项目组合与相关领域的边界和关系，以下说法正确的是？"
+  options:
+    - "A. 与其他领域完全独立"
+    - "B. 与上下游领域紧密关联，需要协同"
+    - "C. 只竞争不合作"
+    - "D. 没有边界"
+  answer: "B"
+  explanation: "项目集与项目组合是系统工程的一部分，与上下游领域紧密关联、需要协同配合。"
+  knowledge_point: "项目集与项目组合 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch19-016"
+  chapter_id: "ch19"
+  section_id: "ch19-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "以下哪个是项目集与项目组合领域的典型工具或方法？"
+  options:
+    - "A. 拍脑袋决策"
+    - "B. 业界公认的方法论、框架或标准"
+    - "C. 完全随机"
+    - "D. 只有一种工具"
+  answer: "B"
+  explanation: "项目集与项目组合领域有成熟的方法论、框架和工具（如 PMBOK、ISO、敏捷框架等）。"
+  knowledge_point: "项目集与项目组合 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch19-017"
+  chapter_id: "ch19"
+  section_id: "ch19-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "项目集与项目组合领域的量化指标通常不包括？"
+  options:
+    - "A. 关键绩效指标（KPI）"
+    - "B. 过程度量"
+    - "C. 纯主观感觉"
+    - "D. 质量指标"
+  answer: "C"
+  explanation: "项目集与项目组合应建立可量化的指标体系（进度/质量/成本/风险等），而非主观判断。"
+  knowledge_point: "项目集与项目组合 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch19-018"
+  chapter_id: "ch19"
+  section_id: "ch19-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "以下关于项目集与项目组合风险的说法，正确的是？"
+  options:
+    - "A. 不需要识别风险"
+    - "B. 主动识别、评估、应对、监控风险"
+    - "C. 风险只靠运气"
+    - "D. 风险不可管理"
+  answer: "B"
+  explanation: "项目集与项目组合需要主动进行风险管理：识别→评估→应对→监控，形成闭环。"
+  knowledge_point: "项目集与项目组合 综合"
+  exam_year: ""
+
+
+
+- question_id: "ch19-019"
+  chapter_id: "ch19"
+  section_id: "ch19-s2"
+  type: "single"
+  source: "chapter"
+  difficulty: 3
+  stem: "项目集与项目组合实践成功的关键因素不包括？"
+  options:
+    - "A. 领导支持和资源保障"
+    - "B. 合理的流程和方法论"
+    - "C. 完全没有规划"
+    - "D. 人才和能力"
+  answer: "C"
+  explanation: "项目集与项目组合成功需要：战略对齐、领导支持、合理流程、人才保障、持续改进。"
+  knowledge_point: "项目集与项目组合 综合"
+  exam_year: ""
+
+

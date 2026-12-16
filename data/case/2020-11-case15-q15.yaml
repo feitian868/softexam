@@ -1,0 +1,39 @@
+question_id: "2020-11-case15-q15"
+source: "2020 年下半年高项案例十五第 1 问"
+stem: |
+  某跨国公司 E-HR 系统项目，涉及中国、美国、日本、德国四个国家的合规性要求。
+    项目经理刘某只依据中国的劳动合同法和数据保护法进行了设计，完全没有考虑欧盟 GDPR 和美国州级隐私法。
+    系统上线后仅 3 周，欧盟监管机构就发出"涉嫌违反 GDPR"的警告，要求立即暂停对欧盟员工的数据处理，
+    否则将按全球年营业额 4% 罚款。此时项目已投入 1200 万元，要完全重做需要再加 600 万元。
+stem_anchors:
+  - "只依据中国法律设计"
+  - "完全没有考虑 GDPR"
+  - "没有考虑美国隐私法"
+  - "欧盟监管发出警告"
+  - "暂停欧盟员工数据处理"
+  - "罚款可能 4% 年营业额"
+points:
+  - point_id: "risk_compliance_ignore"
+    error_type: "错ITTO"
+    core_terms: ["合规风险", "监管风险"]
+    logic_terms: ["忽略", "没有考虑"]
+    synonym_accept: ["合规风险评估", "多地域合规"]
+    synonym_reject: []
+    context_anchors_required: 1
+    score: 5
+  - point_id: "scope_compliance_missing"
+    error_type: "错流程"
+    core_terms: ["合规性需求", "法律审查"]
+    logic_terms: ["没有纳入", "完全没有考虑"]
+    synonym_accept: ["合规性需求", "法律审查"]
+    synonym_reject: []
+    context_anchors_required: 1
+    score: 5
+  - point_id: "requirements_multiregion"
+    error_type: "错概念"
+    core_terms: ["多地域需求", "国际化需求"]
+    logic_terms: ["只按中国", "忽略他国"]
+    synonym_accept: ["多地域需求", "国际化设计"]
+    synonym_reject: []
+    context_anchors_required: 1
+    score: 5
