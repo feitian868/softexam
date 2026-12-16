@@ -5,6 +5,7 @@ import { saveExamRecord } from '@/engine/realExam'
 import type { ChoiceQuestion } from '@/engine/choiceEngine'
 import { gradeChoice } from '@/engine/choiceEngine'
 import { reviewCard } from '@/srs/scheduler'
+import { recordChoiceWrongFromExam } from '@/engine/wrongBook'
 import type { CaseQuestion } from '@/matcher/caseMatcher'
 
 type TabKey = 'choice' | 'case' | 'essay'
@@ -52,6 +53,9 @@ export default function MockExamPage() {
       const ua = answers[q.question_id] ?? ''
       if (!gradeChoice(q, ua).correct) reviewCard(q.question_id, 'choice', 0)
     }
+
+    // 错题本埋点（模拟考交卷）
+    recordChoiceWrongFromExam({ examId: mockId, mode: 'mock', answers })
 
     const record = {
       examId: mockId,

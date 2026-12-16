@@ -13,6 +13,7 @@ import {
 } from '@/engine/chapterPractice'
 import { gradeChoice, type ChoiceQuestion, type GradeResult } from '@/engine/choiceEngine'
 import { reviewCard } from '@/srs/scheduler'
+import { addWrongItem } from '@/engine/wrongBook'
 
 type PracticeStage = 'basic' | 'real' | 'comprehensive'
 
@@ -289,6 +290,26 @@ export default function ChapterPracticePage() {
     })
     enqueueFSRS(answered)
     applyStageResult(id, practiceStage, answered)
+
+    // ---- 错题本埋点（章节练习）----
+    for (let i = 0; i < answered.length; i++) {
+      const a = answered[i]!
+      if (a.result.correct) continue
+      const q = questions[i]!
+      addWrongItem({
+        module: 'choice',
+        question_id: q.question_id,
+        chapter_id: q.chapter_id,
+        source_type: 'chapter_practice',
+        source_id: id,
+        stem_snapshot: q.stem,
+        question_snapshot: q,
+        user_answer: a.userAnswer,
+        correct_answer: q.answer,
+        explanation: q.explanation,
+      })
+    }
+
     setAnsweredResult(answered)
     setSubmitted(true)
   }

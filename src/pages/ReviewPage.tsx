@@ -4,6 +4,7 @@ import { getDueCards, reviewCard, type StoredCard } from '@/srs/scheduler'
 import { getChoiceById } from '@/dataLoader'
 import type { ChoiceQuestion } from '@/engine/choiceEngine'
 import { gradeChoice } from '@/engine/choiceEngine'
+import { addWrongItem } from '@/engine/wrongBook'
 
 type Rating = 0 | 1 | 2 | 3 // Again | Hard | Good | Easy
 
@@ -93,6 +94,22 @@ export default function ReviewPage() {
       // 如果用户选了"手动"评分，但答案明显对/错，以判分为准
       if (g.correct && rating === 0) finalRating = 2
       if (!g.correct && rating >= 2) finalRating = 1
+
+      // 错题本埋点：复习中答错的题记录
+      if (!g.correct) {
+        addWrongItem({
+          module: 'choice',
+          question_id: question.question_id,
+          chapter_id: question.chapter_id,
+          source_type: 'review',
+          source_id: question.question_id,
+          stem_snapshot: question.stem,
+          question_snapshot: question,
+          user_answer: userAnswer,
+          correct_answer: question.answer,
+          explanation: question.explanation,
+        })
+      }
     }
     reviewCard(current!.id, current!.module, finalRating)
     setDoneIds((p) => ({ ...p, [cardId]: finalRating }))

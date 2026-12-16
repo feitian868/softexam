@@ -13,6 +13,7 @@ import ReviewPage from './pages/ReviewPage'
 import EssayFormPage from './pages/EssayFormPage'
 import EssayHomePage from './pages/EssayHomePage'
 import ProjectCardPage from './pages/ProjectCardPage'
+import WrongBookPage from './pages/WrongBookPage'
 
 export default function App() {
   const loc = useLocation()
@@ -75,6 +76,14 @@ export default function App() {
             >
               📗 论文
             </Link>
+            <Link
+              to="/wrong"
+              className={`px-3 py-1.5 rounded-lg transition ${
+                loc.pathname.startsWith('/wrong') ? 'bg-white/20' : 'hover:bg-white/10'
+              }`}
+            >
+              📒 错题本
+            </Link>
           </nav>
         </div>
       </header>
@@ -105,6 +114,8 @@ export default function App() {
           <Route path="/essay/card" element={<ProjectCardPage />} />
           {/* 论文编辑器：mock 卷 / 本地草稿 两种路径 */}
           <Route path="/essay/write/:mockExamId/:essayId" element={<EssayFormPage />} />
+          {/* 错题本专区 */}
+          <Route path="/wrong" element={<WrongBookPage />} />
         </Routes>
       </main>
       <footer className="text-center text-xs text-gray-400 py-6">

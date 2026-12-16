@@ -3,6 +3,7 @@ import { useParams, useNavigate } from 'react-router-dom'
 import { listQuestions, getQuestion } from '@/dataLoader'
 import { scoreCase, type CaseQuestion, type PointFeedback } from '@/matcher/caseMatcher'
 import * as store from '@/storage/localStore'
+import { addWrongItem } from '@/engine/wrongBook'
 
 // ---------- 错题本记录（M1 暂用简单数组，后续 M2+ 迁移到 ts-fsrs） ----------
 const WRONG_KEY = 'wrong_book_v1'
@@ -119,6 +120,25 @@ export default function CasePracticePage() {
         answered_at: new Date().toISOString(),
         total: res.total,
         max: res.max,
+      })
+    }
+
+    // 新错题本引擎：逐得分点记录（verdict !== 'full'）
+    for (const fb of res.feedbacks) {
+      if (fb.verdict === 'full') continue
+      const point = question!.points?.find((p) => p.point_id === fb.point_id)
+      addWrongItem({
+        module: 'case',
+        question_id: question!.question_id,
+        point_id: fb.point_id,
+        chapter_id: 'other',
+        source_type: 'case_practice',
+        source_id: question!.question_id,
+        stem_snapshot: question!.stem,
+        question_snapshot: { question, point },
+        user_answer: answer,
+        correct_answer: point?.core_terms?.join('/') ?? point?.error_type ?? '',
+        explanation: fb.hint ?? point?.error_type ?? '',
       })
     }
   }

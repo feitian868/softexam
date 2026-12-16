@@ -9,6 +9,7 @@ import {
   type ChapterStage,
 } from '@/engine/chapterPractice'
 import { getDueCards } from '@/srs/scheduler'
+import { getWrongStats } from '@/engine/wrongBook'
 import * as store from '@/storage/localStore'
 import { downloadExport, triggerImport, type ImportResult } from '@/engine/dataIO'
 
@@ -150,6 +151,33 @@ export default function TodayPage() {
           </button>
         )}
       </section>
+
+      {/* 区块一点五：错题本入口 */}
+      {(() => {
+        const wStats = getWrongStats()
+        if (wStats.total === 0) return null
+        return (
+          <section className="bg-white rounded-xl shadow-sm border border-gray-200 p-5">
+            <h3 className="font-bold text-gray-900 mb-2 flex items-center gap-2">
+              📒 错题本
+              {wStats.unmastered > 0 && (
+                <span className="text-xs px-2 py-0.5 rounded bg-red-100 text-red-700">
+                  {wStats.unmastered} 未掌握
+                </span>
+              )}
+            </h3>
+            <p className="text-xs text-gray-500 mb-3">
+              共 {wStats.total} 道错题 · 选择 {wStats.byModule.choice} / 案例 {wStats.byModule.case} · 章节分布 {Object.keys(wStats.byChapter).length} 个
+            </p>
+            <Link
+              to="/wrong"
+              className="inline-block px-4 py-1.5 bg-red-500 text-white rounded text-sm hover:bg-red-600"
+            >
+              去错题本重做 →
+            </Link>
+          </section>
+        )
+      })()}
 
       {/* 区块二：今日章节学习 */}
       <section className="bg-white rounded-xl shadow-sm border border-gray-200 p-5">
