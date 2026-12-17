@@ -70,7 +70,7 @@
   answer: "B"
   explanation: "帕累托图按缺陷数量排序并展示累计占比，直观呈现关键少数问题。"
   knowledge_point: "帕累托图应用"
-  exam_year: "2024-05"
+  exam_year: "2020-05"
 
 
 
@@ -89,7 +89,7 @@
   answer: "B"
   explanation: "预防成本：质量培训、流程建立、供应商评估等防止质量问题发生的成本。返工是内部失败，客户投诉是外部失败，产品检验是评估成本。"
   knowledge_point: "在某真题中，以下哪项..."
-  exam_year: "2024-05"
+  exam_year: "2021-11"
 
 
 
@@ -108,7 +108,7 @@
   answer: "C"
   explanation: "PDCA 的 Act（处理）阶段：将成功的改进标准化、推广到其他地方，未解决的问题进入下一轮循环。Plan 定计划，Do 执行，Check 检查结果。"
   knowledge_point: "PDCA 循环处理阶..."
-  exam_year: "2024-05"
+  exam_year: "2023-05"
 
 
 
@@ -127,7 +127,7 @@
   answer: "C"
   explanation: "控制限（Control Limits）通常设为均值 ±3σ，由过程数据计算得出；规格限（Specification Limits）由客户/标准定义。超出控制限即过程失控，不一定要超出规格限。"
   knowledge_point: "以下关于控制图的说法..."
-  exam_year: "2024-05"
+  exam_year: "2024-11"
 
 
 
@@ -241,7 +241,7 @@
   answer: "B"
   explanation: "项目质量管理最佳实践：结合标准框架、流程文档化、定期评估、持续改进。"
   knowledge_point: "项目质量管理 真题"
-  exam_year: "2024-05"
+  exam_year: "2020-05"
 
 
 
@@ -260,7 +260,7 @@
   answer: "B"
   explanation: "项目质量管理属于 PMBOK 第 4 版指南定义的相关知识领域，有系统的过程组和工具技术。"
   knowledge_point: "项目质量管理 真题"
-  exam_year: "2024-05"
+  exam_year: "2021-11"
 
 
 

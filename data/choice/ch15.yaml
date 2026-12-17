@@ -70,7 +70,7 @@
   answer: "B"
   explanation: "蒙特卡洛模拟通过大量随机迭代，量化多风险叠加后的项目工期/成本分布。"
   knowledge_point: "蒙特卡洛分析"
-  exam_year: "2024-05"
+  exam_year: "2020-05"
 
 
 
@@ -89,7 +89,7 @@
   answer: "C"
   explanation: "蒙特卡洛模拟和决策树分析是典型的定量风险分析工具。概率影响矩阵用于定性排序；SWOT 用于风险识别；德尔菲法用于匿名专家识别风险。"
   knowledge_point: "以下哪个工具主要用于..."
-  exam_year: "2024-05"
+  exam_year: "2021-11"
 
 
 
@@ -108,7 +108,7 @@
   answer: "B"
   explanation: "规避：修改项目计划（如调整范围、改变技术方案、延长工期）来消除风险或保护项目目标免受影响。减轻是降低概率/影响；接受是不主动改变；转移是转给第三方。"
   knowledge_point: "风险应对策略\"规避\"..."
-  exam_year: "2024-05"
+  exam_year: "2023-05"
 
 
 
@@ -127,7 +127,7 @@
   answer: "B"
   explanation: "概率影响矩阵右上象限（高概率×高影响）的风险，是项目最关键的风险，应采取规避或转移策略；左下象限（低概率×低影响）的风险可以接受。"
   knowledge_point: "在概率影响矩阵中，高..."
-  exam_year: "2024-05"
+  exam_year: "2024-11"
 
 
 
@@ -241,7 +241,7 @@
   answer: "B"
   explanation: "项目风险管理最佳实践：结合标准框架、流程文档化、定期评估、持续改进。"
   knowledge_point: "项目风险管理 真题"
-  exam_year: "2024-05"
+  exam_year: "2020-05"
 
 
 
@@ -260,7 +260,7 @@
   answer: "B"
   explanation: "项目风险管理属于 PMBOK 第 4 版指南定义的相关知识领域，有系统的过程组和工具技术。"
   knowledge_point: "项目风险管理 真题"
-  exam_year: "2024-05"
+  exam_year: "2021-11"
 
 
 

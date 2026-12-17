@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react'
+import { useMemo, useState, useEffect } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { getChapterById } from '@/dataLoader'
 import {
@@ -97,6 +97,15 @@ export default function ChapterPracticePage() {
   const [answeredResult, setAnsweredResult] = useState<AnsweredItem[] | null>(null)
   const [showConfirm, setShowConfirm] = useState(false)
 
+  // === 关键修复：stage 或 chapterId 变化时彻底重置状态，避免上一阶段残留 ===
+  useEffect(() => {
+    setCurrentIdx(0)
+    setAnswers({})
+    setSubmitted(false)
+    setAnsweredResult(null)
+    setShowConfirm(false)
+  }, [id, practiceStage])
+
   if (!chapter) {
     return (
       <div className="p-8 text-center">
@@ -148,8 +157,13 @@ export default function ChapterPracticePage() {
     const correctCount = answeredResult.filter((a) => a.result.correct).length
     const answeredCount = answeredResult.filter((a) => a.userAnswer.trim() !== '').length
     const rate = total > 0 ? Math.round((correctCount / total) * 100) : 0
-    const stageResult = applyStageResult(id, practiceStage, answeredResult)
-    const allCorrect = stageResult.allCorrect
+    // 不调 applyStageResult（已在 doSubmit 里写入），直接算
+    const allCorrect = correctCount === total
+    const nextStage: PracticeStage | null =
+      practiceStage === 'basic' ? 'real' :
+      practiceStage === 'real' && allCorrect ? 'comprehensive' : null
+    // 检查 nextStage 是否已解锁
+    const nextStageUnlocked = nextStage ? isStageUnlocked(id, nextStage) : false
 
     let bannerColor = ''
     let bannerText = ''
@@ -255,7 +269,7 @@ export default function ChapterPracticePage() {
         </section>
 
         {/* 底部按钮 */}
-        <div className="flex gap-3">
+        <div className="flex gap-3 flex-wrap">
           <button
             onClick={() => navigate(`/chapters/${id}`)}
             className="px-4 py-2 bg-gray-100 text-gray-700 rounded-lg hover:bg-gray-200 text-sm"
@@ -273,6 +287,21 @@ export default function ChapterPracticePage() {
           >
             再做一遍
           </button>
+          {nextStage && nextStageUnlocked && (
+            <button
+              onClick={() => navigate(`/chapters/${id}/practice/${nextStage}`)}
+              className="px-4 py-2 bg-green-600 text-white rounded-lg hover:bg-green-700 text-sm font-medium"
+            >
+              进入{STAGE_LABEL[nextStage].label} →
+            </button>
+          )}
+          {practiceStage !== 'comprehensive' && !nextStageUnlocked && (
+            <span className="self-center text-xs text-gray-500">
+              {nextStage === 'comprehensive'
+                ? '真题全对后解锁综合题'
+                : '完成基础练习后解锁真题'}
+            </span>
+          )}
         </div>
       </div>
     )

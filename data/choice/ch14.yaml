@@ -70,7 +70,7 @@
   answer: "B"
   explanation: "沟通渠道数=n(n-1)/2=20×19/2=190条。"
   knowledge_point: "沟通渠道数计算"
-  exam_year: "2024-05"
+  exam_year: "2020-05"
 
 
 
@@ -89,7 +89,7 @@
   answer: "C"
   explanation: "沟通人数 n=8+1+2=11；渠道数 = 11×10/2 = 55 条。项目经理也应纳入计算，因为他参与和所有人的沟通。"
   knowledge_point: "项目团队有 8 名成..."
-  exam_year: "2024-05"
+  exam_year: "2021-11"
 
 
 
@@ -108,7 +108,7 @@
   answer: "B"
   explanation: "内部沟通（Internal）：项目团队、PMO、组织内部相关部门；外部沟通（External）：客户、供应商、监管机构、公众等。两者策略不同（正式程度、敏感信息处理）。"
   knowledge_point: "沟通管理计划中，\"内..."
-  exam_year: "2024-05"
+  exam_year: "2023-05"
 
 
 
@@ -127,7 +127,7 @@
   answer: "C"
   explanation: "三种沟通方法：交互式（双方实时交换，如会议、电话）、推式（发送方推送给接收方，如邮件、报告，不保证看）、拉式（接收方主动获取，如知识库、内网、文档库）。"
   knowledge_point: "以下关于沟通方法的描..."
-  exam_year: "2024-05"
+  exam_year: "2024-11"
 
 
 
@@ -241,7 +241,7 @@
   answer: "B"
   explanation: "项目沟通管理最佳实践：结合标准框架、流程文档化、定期评估、持续改进。"
   knowledge_point: "项目沟通管理 真题"
-  exam_year: "2024-05"
+  exam_year: "2020-05"
 
 
 
@@ -260,7 +260,7 @@
   answer: "B"
   explanation: "项目沟通管理属于 PMBOK 第 4 版指南定义的相关知识领域，有系统的过程组和工具技术。"
   knowledge_point: "项目沟通管理 真题"
-  exam_year: "2024-05"
+  exam_year: "2021-11"
 
 
 

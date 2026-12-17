@@ -70,7 +70,7 @@
   answer: "C"
   explanation: "RBS从资源类别开始向下分解到具体资源，不同于WBS面向交付物。"
   knowledge_point: "资源分解结构RBS"
-  exam_year: "2024-05"
+  exam_year: "2020-05"
 
 
 
@@ -89,7 +89,7 @@
   answer: "B"
   explanation: "Norming 阶段：成员接受团队目标、形成协作方式（规范）、开始相互信任。A 是 Storming；C 是 Performing；D 是 Adjourning。"
   knowledge_point: "塔克曼模型中，团队进..."
-  exam_year: "2024-05"
+  exam_year: "2021-11"
 
 
 
@@ -108,7 +108,7 @@
   answer: "A"
   explanation: "RAM（Responsibility Assignment Matrix）显示资源与工作包的对应关系，RACI 是其中最常用的形式。RAM 与 OBS/WBS 交叉；A（问责）每项任务只能一个。"
   knowledge_point: "关于责任分配矩阵 R..."
-  exam_year: "2024-05"
+  exam_year: "2023-05"
 
 
 
@@ -127,7 +127,7 @@
   answer: "C"
   explanation: "协作（Problem-Solving / Collaborate）：直面问题、集思广益、追求双赢，能产生最具创造性的解决方案。回避和强迫通常只在特定紧急情况使用。"
   knowledge_point: "冲突管理中，哪种方式..."
-  exam_year: "2024-05"
+  exam_year: "2024-11"
 
 
 
@@ -241,7 +241,7 @@
   answer: "B"
   explanation: "项目资源管理最佳实践：结合标准框架、流程文档化、定期评估、持续改进。"
   knowledge_point: "项目资源管理 真题"
-  exam_year: "2024-05"
+  exam_year: "2020-05"
 
 
 
@@ -260,7 +260,7 @@
   answer: "B"
   explanation: "项目资源管理属于 PMBOK 第 4 版指南定义的相关知识领域，有系统的过程组和工具技术。"
   knowledge_point: "项目资源管理 真题"
-  exam_year: "2024-05"
+  exam_year: "2021-11"
 
 
 

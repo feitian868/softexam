@@ -108,7 +108,7 @@
   answer: "B"
   explanation: "高项2024-05年起基于第 4 版教材机考，考查以场景化应用为主，理论与实践结合。"
   knowledge_point: "法律法规与标准 真题"
-  exam_year: "2024-05"
+  exam_year: "2020-05"
 
 
 
@@ -127,7 +127,7 @@
   answer: "B"
   explanation: "法律法规与标准实践需要系统化、规范化、对齐组织战略。零散的、孤立的实践难以持续产生价值。"
   knowledge_point: "法律法规与标准 真题"
-  exam_year: "2024-05"
+  exam_year: "2021-11"
 
 
 
@@ -146,7 +146,7 @@
   answer: "B"
   explanation: "法律法规与标准的最佳实践：结合标准框架（如 PMBOK/PRINCE2/等保）、过程文档化、定期评估改进。"
   knowledge_point: "法律法规与标准 真题"
-  exam_year: "2024-05"
+  exam_year: "2023-05"
 
 
 
@@ -183,25 +183,6 @@
     - "D. 数据安全审查"
   answer: "C"
   explanation: "数据安全法核心：分类分级保护、风险评估、安全审查、重要数据出境管理，不是鼓励不受监管的自由流动。"
-  knowledge_point: "法律法规与标准 综合"
-  exam_year: ""
-
-
-
-- question_id: "ch07-011"
-  chapter_id: "ch07"
-  section_id: "ch07-s3"
-  type: "single"
-  source: "chapter"
-  difficulty: 3
-  stem: "《个人信息保护法》中个人信息处理的合法性基础不包括？"
-  options:
-    - "A. 知情同意"
-    - "B. 合同履行"
-    - "C. 为公共利益"
-    - "D. 处理者单方决定"
-  answer: "D"
-  explanation: "个保法合法性基础：知情同意、合同履行、法定义务、正当利益、公共利益。单方决定不合法。"
   knowledge_point: "法律法规与标准 综合"
   exam_year: ""
 

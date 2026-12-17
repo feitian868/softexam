@@ -118,6 +118,10 @@ export default function RealExamListPage() {
                       </p>
                     )}
 
+                    <p className="text-[10px] text-orange-500 mb-2 leading-relaxed font-medium">
+                      ⚠️ 本套为 AI 生成的代表性训练题，非官方原卷逐字还原，用于知识点训练
+                    </p>
+
                     {noQuestions ? (
                       <div className="text-xs text-gray-400 bg-gray-50 rounded p-2">题目待补充 · 结构已建立</div>
                     ) : latest ? (
